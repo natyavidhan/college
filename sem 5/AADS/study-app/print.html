@@ -1,0 +1,632 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>AADS Class Test Sprint - Bellman-Ford + Network Flow</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+@page{size:110mm 196mm;margin:0}
+:root{--bg:#0b0d14;--bg2:#11141f;--card:#161a28;--card2:#1c2133;--line:#2a3048;--text:#e6e8f0;--muted:#8b91a8;--accent:#7c6cff;--accent2:#22d3ee;--good:#34d399;--warn:#fbbf24;--bad:#f87171;--b1:#a78bfa;--b2:#22d3ee;--b3:#34d399;--b4:#fb923c;--b5:#f472b6}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{background:var(--bg)}
+body{font-family:Inter,system-ui,sans-serif;color:var(--text);font-size:10pt;line-height:1.5}
+.pg{width:110mm;min-height:196mm;padding:7mm 6mm 8mm;break-after:page;background:var(--bg)}
+a{color:inherit;text-decoration:none}
+.c{color:var(--accent2);border-bottom:1px dashed rgba(34,211,238,.6)}
+.f{font-family:"JetBrains Mono",monospace;font-size:.9em;background:rgba(124,108,255,.15);color:#d8d2ff;padding:0 4px;border-radius:4px}
+.fb{display:block;font-family:"JetBrains Mono",monospace;font-size:8.3pt;background:#0e111b;border:1px solid var(--line);border-radius:7px;padding:7px 9px;margin:6px 0;color:#d8d2ff;white-space:pre-wrap;word-break:break-word}
+table{border-collapse:collapse;margin:6px 0;font-size:8.3pt;max-width:100%}
+th,td{border:1px solid var(--line);padding:3px 5px;text-align:center}
+th{background:var(--card2);color:var(--muted);font-weight:600;font-size:7.5pt;text-transform:uppercase}
+td{font-family:"JetBrains Mono",monospace;font-size:8pt}
+td.l{text-align:left;font-family:Inter,sans-serif}
+.hl{background:rgba(52,211,153,.16)}
+ul.b{margin:4px 0 4px 16px} ul.b li{margin:2px 0}
+b.g{color:var(--good)} b.y{color:var(--warn)} b.r{color:var(--bad)} b.p{color:#c4b5fd}
+svg.diag{display:block;margin:8px auto;max-width:100%;height:auto}
+tr,svg,.fb{break-inside:avoid}
+/* cover */
+.cover{display:flex;flex-direction:column;justify-content:center;text-align:center;background:radial-gradient(400px 300px at 80% 0%,rgba(124,108,255,.25),transparent 70%),radial-gradient(300px 300px at 0% 100%,rgba(34,211,238,.15),transparent 70%),var(--bg)}
+.cover h1{font-size:26pt;font-weight:800;letter-spacing:-.02em;line-height:1.1;background:linear-gradient(135deg,#fff,#a5b4fc 50%,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cover p{color:var(--muted);margin-top:8px;font-size:9.5pt}
+.cover .legend{margin-top:18px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:8.8pt}
+.cover .legend div{margin:3px 0}
+/* toc */
+h2.sec{font-size:15pt;font-weight:800;margin-bottom:8px}
+.tb{margin-top:10px}
+.tb-h{font-size:8pt;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:3px 0;border-bottom:1px solid var(--line);margin-bottom:3px}
+.ti{display:flex;gap:7px;align-items:center;padding:3px 0;font-size:8.8pt}
+.ti .n{flex:none;width:20px;height:20px;border-radius:6px;background:var(--card2);display:grid;place-items:center;font-size:7.5pt;font-weight:700;color:var(--muted)}
+.ti.must .n{box-shadow:0 0 0 1.3px var(--warn) inset;color:var(--warn)}
+.ti .s{color:var(--warn);font-size:7.5pt;margin-left:auto}
+/* block divider */
+.bd{display:flex;flex-direction:column;justify-content:center}
+.bd .u{font-size:9pt;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.bd h2{font-size:24pt;font-weight:800;line-height:1.1;margin:4px 0 6px}
+.bd p{color:var(--muted)}
+/* question */
+.qhead{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-bottom:2px}
+.qnum{font-size:8.5pt;font-weight:700;color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
+.tag{font-size:7pt;padding:1px 6px;border-radius:99px;background:var(--card2);color:var(--muted);font-weight:600}
+.tag.pyq{background:rgba(251,191,36,.13);color:var(--warn)}
+.tag.must{background:rgba(248,113,113,.13);color:var(--bad)}
+h3.qt{font-size:13.5pt;font-weight:800;line-height:1.2;margin:3px 0 8px;letter-spacing:-.01em}
+.qcard{background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-size:9.8pt}
+.cx{margin:7px 0 2px;font-size:7.8pt;color:var(--muted);line-height:1.9}
+.chip{display:inline-block;padding:0 7px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:#cfd3e3;margin:0 2px 2px 0}
+.hint{margin-top:7px;border:1px dashed var(--line);border-radius:8px;padding:6px 9px;color:var(--muted);font-size:8.6pt}
+.step{display:grid;grid-template-columns:20px 1fr;gap:7px;margin-top:8px}
+.bub{width:20px;height:20px;border-radius:6px;background:var(--card2);border:1px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:8pt;color:var(--accent2)}
+.body{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:7px 9px;min-width:0;overflow:hidden}
+.body h4{font-size:7.8pt;text-transform:uppercase;letter-spacing:.06em;color:var(--accent2);margin-bottom:3px;break-after:avoid}
+.final{margin-top:9px;border-radius:10px;padding:8px 11px;background:linear-gradient(135deg,rgba(52,211,153,.15),rgba(34,211,238,.08));border:1px solid rgba(52,211,153,.4);break-inside:avoid}
+.final h4{color:var(--good);font-size:7.8pt;text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px}
+.final .ans{font-weight:600}
+.tip{margin-top:8px;border-left:3px solid var(--warn);background:rgba(251,191,36,.08);padding:6px 10px;border-radius:0 8px 8px 0;font-size:9pt;break-inside:avoid}
+.tip b{color:var(--warn)}
+.nav{margin-top:10px;display:flex;justify-content:space-between;font-size:8pt;color:var(--muted)}
+.nav a{color:var(--accent2)}
+/* glossary */
+.g{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-top:8px;break-inside:avoid}
+.g h4{font-size:11pt;font-weight:800}
+.g .k{font-size:7pt;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.g h5{font-size:7pt;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-top:5px}
+.g .intu{background:rgba(124,108,255,.1);border:1px solid rgba(124,108,255,.28);border-radius:7px;padding:5px 8px}
+.g .used{margin-top:5px;font-size:7.8pt;color:var(--muted)}
+.g .used a{color:var(--accent2);margin-right:4px}
+</style></head><body><script>
+/* ===================== GRAPH DRAWING HELPER ===================== */
+function gsvg(N,E,w,h){
+  const R=17;gsvg.c=(gsvg.c||0)+1;const id="ah"+gsvg.c;
+  let s=`<svg class=diag width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="Inter" font-size="12.5"><defs><marker id="${id}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#8b91a8"/></marker><marker id="${id}h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#fbbf24"/></marker></defs>`;
+  const has=(a,b)=>E.some(e=>e[0]===a&&e[1]===b);
+  E.forEach(([a,b,l,hl])=>{
+    const [x1,y1]=N[a],[x2,y2]=N[b];const L=Math.hypot(x2-x1,y2-y1);const nx=-(y2-y1)/L,ny=(x2-x1)/L;
+    const bend=has(b,a)?20:0;const cx=(x1+x2)/2+nx*bend,cy=(y1+y2)/2+ny*bend;
+    const d1=Math.hypot(cx-x1,cy-y1),d2=Math.hypot(x2-cx,y2-cy);
+    const sx=x1+(cx-x1)/d1*R,sy=y1+(cy-y1)/d1*R,ex=x2-(x2-cx)/d2*(R+2),ey=y2-(y2-cy)/d2*(R+2);
+    const col=hl?"#fbbf24":"#8b91a8";
+    s+=`<path d="M${sx.toFixed(1)},${sy.toFixed(1)} Q${cx.toFixed(1)},${cy.toFixed(1)} ${ex.toFixed(1)},${ey.toFixed(1)}" fill="none" stroke="${col}" stroke-width="${hl?2.6:1.6}" marker-end="url(#${id}${hl?"h":""})"/>`;
+    const off=bend?10:9;const lx=.25*x1+.5*cx+.25*x2+nx*off,ly=.25*y1+.5*cy+.25*y2+ny*off+4;
+    s+=`<text x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="middle" fill="#fbbf24" font-weight="700" stroke="#0b0d14" stroke-width="4" paint-order="stroke">${l}</text>`;
+  });
+  Object.entries(N).forEach(([k,[x,y]])=>{s+=`<circle cx="${x}" cy="${y}" r="${R}" fill="#1c2133" stroke="#a78bfa" stroke-width="2"/><text x="${x}" y="${y+4.5}" text-anchor="middle" fill="#e6e8f0" font-weight="700" font-size="13">${k}</text>`;});
+  return s+"</svg>";
+}
+const G_KT71=()=>gsvg({s:[40,95],u:[170,30],v:[170,160],t:[300,95]},[["s","u","20"],["s","v","10"],["u","v","30"],["u","t","10"],["v","t","20"]],340,190);
+const G_Q6B=()=>gsvg({S:[40,110],A:[160,40],C:[160,180],B:[300,40],D:[300,180],T:[420,110]},[["S","A","10"],["S","C","10"],["A","B","4"],["A","C","2"],["A","D","8"],["B","T","10"],["C","D","9"],["D","B","6"],["D","T","10"]],460,220);
+const G_Q2B=()=>gsvg({A:[45,100],B:[195,30],C:[195,170],D:[345,100]},[["A","B","3"],["A","C","−2"],["B","D","2"],["C","B","−1"],["D","A","1"]],390,200);
+const G_PUCK=()=>gsvg({s:[40,100],"1":[160,30],"2":[160,170],"3":[300,30],"4":[300,170],t:[420,100]},[["s","1","16"],["s","2","13"],["2","1","4"],["1","3","12"],["3","2","9"],["2","4","14"],["4","3","7"],["3","t","20"],["4","t","4"]],460,200);
+const G_CLRS=()=>gsvg({s:[40,100],t:[170,30],y:[170,170],x:[320,30],z:[320,170]},[["s","t","6"],["s","y","7"],["t","x","5"],["x","t","−2"],["t","y","8"],["t","z","−4"],["y","x","−3"],["y","z","9"],["z","x","7"],["z","s","2"]],370,200);
+const G_KT623=()=>gsvg({a:[50,40],b:[210,40],c:[370,40],d:[50,190],e:[210,190],t:[370,190]},[["a","b","−4"],["a","t","−3"],["b","d","−1"],["b","e","−2"],["c","b","8"],["c","t","3"],["d","a","6"],["d","t","4"],["e","c","−3"],["e","t","2"]],420,230);
+const G_DIJ=()=>gsvg({s:[40,100],u:[170,30],t:[300,100]},[["s","t","2"],["s","u","3"],["u","t","−2"]],340,130);
+const G_BAD=()=>gsvg({s:[40,95],u:[170,30],v:[170,160],t:[300,95]},[["s","u","100"],["s","v","100"],["u","v","1"],["u","t","100"],["v","t","100"]],340,190);
+
+/* ===================== CONCEPT GLOSSARY ===================== */
+/* syntax inside any text: {{key}} or {{key|label}} -> clickable concept */
+const G = {
+sp:{t:"Shortest-Path Problem (KT 6.8)",u:5,w:"Directed graph G = (V, E) with a cost c_vw on every edge (costs may be negative). Find a minimum-cost path from s to t. KT computes the best path from every node v TO a fixed destination t.",i:"Like Google Maps, except some roads pay you to drive on them (negative cost). That one twist breaks Dijkstra and needs dynamic programming.",e:"Financial setting: c_vw = cost of buying from v and selling to w. A negative cost is a profit, and the cheapest path is the most profitable chain of trades."},
+negcost:{t:"Negative Edge Cost",u:5,w:"An edge whose cost c_vw < 0. It's allowed in Bellman-Ford but breaks Dijkstra's greedy rule.",i:"A negative edge means 'a longer detour might be cheaper'. Dijkstra assumes adding edges never makes a path cheaper, and negative edges violate exactly that."},
+negcycle:{t:"Negative Cycle",u:5,w:"A directed cycle C whose total cost Σ c_e over e ∈ C is < 0.",i:"A money machine: each lap round the loop lowers the cost, so the 'shortest' path cost → −∞ and isn't defined. Bellman-Ford assumes there are none, and can detect one: if an n-th round still changes something, there's a negative cycle.",e:"a→b 2, b→c −4, c→a 1: total −1 < 0."},
+dijkstra:{t:"Dijkstra's Algorithm",u:5,w:"A greedy single-source shortest-path algorithm: repeatedly settle the unsettled node with the smallest tentative distance. Correct only when every edge cost is ≥ 0. O(m log n) with a heap.",i:"Once a node is settled it's never revisited. With a negative edge discovered later, a 'settled' node could actually be reached more cheaply, so the answer is wrong.",e:"s→t 2, s→u 3, u→t −2: Dijkstra settles t = 2, but s→u→t = 1."},
+addconst:{t:"Adding a Constant (why it fails)",u:5,w:"Making every edge non-negative by adding a large M to each cost does NOT preserve shortest paths: a path with k edges gains kM.",i:"It punishes paths with many edges. The true shortest path often has more edges, so it loses after the shift.",e:"s→t 2 vs s→u→t 3 + (−2) = 1. Add 2: s→t = 4, s→u→t = 5 + 0 = 5, so the winner flips."},
+simple:{t:"(6.22) Simple Shortest Path ≤ n−1 Edges",u:5,w:"If G has no negative cycles, there is a shortest s–t path that is simple (no repeated nodes), and hence has at most n − 1 edges.",i:"Any repeated node means a cycle. Cutting out a cycle of cost ≥ 0 never makes the path worse. So we only need to consider paths with ≤ n − 1 edges, which is why the DP runs i = 1..n−1."},
+opt:{t:"OPT(i, v)",u:5,w:"The minimum cost of a v–t path using AT MOST i edges. Base: OPT(0, t) = 0, OPT(0, v) = ∞ for v ≠ t. Answer: OPT(n−1, s).",i:"'The best you can do from v if you're allowed only i hops.' More hops allowed can only help, so OPT(i, v) is non-increasing in i.",f:"OPT(i, v) = min( OPT(i−1, v), min_w [ c_vw + OPT(i−1, w) ] )"},
+bellman:{t:"Bellman Equation / Recurrence (6.23)",u:5,w:"For i > 0: OPT(i, v) = min( OPT(i−1, v), min over w ∈ V of [ OPT(i−1, w) + c_vw ] ).",i:"Case 1: the best path uses ≤ i−1 edges, so the value is unchanged. Case 2: it uses exactly i edges; try every first hop (v, w), then take the best w→t path with ≤ i−1 edges.",f:"OPT(i,v) = min(OPT(i−1,v), min_w (c_vw + OPT(i−1,w)))"},
+bf:{t:"Bellman-Ford Algorithm",u:5,w:"The DP that fills M[i, v] = OPT(i, v) for i = 1..n−1. Handles negative edges, assumes no negative cycles, and can detect them. O(mn) time.",i:"Instead of committing greedily like Dijkstra, it re-examines EVERY edge in every round, n − 1 times. Slower, but immune to negative edges.",f:"Time O(mn), space O(n) (single-array version)"},
+dp:{t:"Dynamic Programming",u:5,w:"Solve a problem by breaking it into polynomially many overlapping subproblems with optimal substructure, solving them in a natural order and storing the answers in a table.",i:"Bellman-Ford is DP: subproblems OPT(i, v), n² of them; optimal substructure (the rest of an optimal path is optimal); overlapping (OPT(i−1, w) is reused by every node with an edge to w)."},
+table:{t:"Table Method (round by round)",u:5,w:"Fill one column per iteration i, where each entry uses ONLY the previous column (i−1). The result doesn't depend on the order of nodes or edges.",i:"This is exactly KT's M[i, v] table. It's the safest method in an exam because there's only one correct table, and a row going up means you made a mistake."},
+inplace:{t:"In-place / Single-array Version",u:5,w:"Keep one value M[v] per node and update it immediately: M[v] = min(M[v], min_w (c_vw + M[w])). O(n) space.",i:"Updates in a round can use values already improved in the same round, so it often converges in fewer rounds. Final answers are identical, but intermediate rows depend on the order you process edges in.",f:"(6.26) M[v] is always the cost of some real v–t path, and after i rounds it's ≤ the best path with ≤ i edges"},
+relax:{t:"Relaxation (source form)",u:5,w:"For an edge (u, v) with weight w: if d[u] + w < d[v], set d[v] = d[u] + w and pred[v] = u. Source-based Bellman-Ford (CLRS/lab) relaxes every edge n − 1 times.",i:"'Can I get to v more cheaply by going through u?' It's the mirror image of KT's 'can I get from v to t more cheaply by first hopping to w?'"},
+srcdest:{t:"KT (to t) vs CLRS (from s)",u:5,w:"KT 6.8 fixes the destination t and computes the best v→t paths using edges LEAVING v. CLRS fixes the source s and computes s→v using edges ENTERING v. They're the same DP on the reversed graph.",i:"Read the question: 'from source s to all vertices' means use the source form. 'OPT(i, v)' or 'to t' means use KT. Both are O(mn)."},
+pointer:{t:"Pointer Graph / first[v]",u:5,w:"first[v] = the node w that gave the current best value for v (the next hop). The edges (v, first[v]) form the pointer graph P.",i:"Follow first[] from s to read off the actual shortest path. (6.27): a cycle in P must have negative cost. (6.28): with no negative cycles, at termination, P gives shortest paths."},
+early:{t:"Early Termination",u:5,w:"If a whole round changes no M[v] value, stop: nothing will ever change again.",i:"The worst case still needs n − 1 rounds, but on most graphs it stops much earlier. A shortest path with k edges is found within k rounds."},
+detect:{t:"Negative-Cycle Detection",u:5,w:"Run one extra (n-th) round. If any value still decreases, there's a negative cycle (reachable from s / that can reach t).",i:"Without negative cycles, (6.22) guarantees everything settles within n − 1 rounds. A value still dropping in round n can only be caused by looping round a negative cycle."},
+omn:{t:"O(mn) Running Time (6.25)",u:5,w:"Each round looks at each edge once (Σ_v outdeg(v) = m), and there are n − 1 rounds, so O(mn). The naive table version is O(n³).",i:"m can be as large as n², so O(mn) is never worse than O(n³), and it's much better on sparse graphs."},
+
+flownet:{t:"Flow Network",u:7,w:"A directed graph G = (V, E) with a capacity c_e ≥ 0 on each edge, a source s and a sink t. Other nodes are internal. KT assumes: no edge enters s, no edge leaves t, every node has an incident edge, and capacities are integers.",i:"Water pipes: capacity = pipe width, s = the pump, t = the drain."},
+flow:{t:"s–t Flow",u:7,w:"A function f : E → ℝ⁺ satisfying (i) the capacity condition 0 ≤ f(e) ≤ c_e for every edge, and (ii) the conservation condition f^in(v) = f^out(v) for every v ≠ s, t.",i:"Each pipe carries no more than it can hold, and every junction passes on exactly what it receives: nothing is created or destroyed except at s and t."},
+capcond:{t:"Capacity Condition",u:7,w:"For each e ∈ E: 0 ≤ f(e) ≤ c_e.",i:"You can't push more water through a pipe than it holds, or a negative amount."},
+conserv:{t:"Conservation Condition",u:7,w:"For each node v other than s and t: Σ_{e into v} f(e) = Σ_{e out of v} f(e), i.e. f^in(v) = f^out(v).",i:"What comes in must go out. Only the source creates flow, and only the sink absorbs it."},
+value:{t:"Value of a Flow v(f)",u:7,w:"v(f) = f^out(s) = the total flow leaving the source. By conservation it also equals f^in(t).",f:"v(f) = Σ_{e out of s} f(e)"},
+maxflow:{t:"Maximum-Flow Problem",u:7,w:"Given a flow network, find a flow of maximum possible value.",i:"How much water per second can the whole pipe network carry from s to t?"},
+greedy:{t:"Why Greedy Fails",u:7,w:"Repeatedly pushing flow along s–t paths with spare capacity in G can get stuck below the maximum (KT: stuck at 20 when the max is 30).",i:"An early choice blocks better routes, and greedy can't take it back. The fix is to allow 'undoing' flow with backward edges in the residual graph."},
+residual:{t:"Residual Graph G_f",u:7,w:"Same nodes as G. For each edge e = (u, v): if f(e) < c_e, add a forward edge (u, v) with residual capacity c_e − f(e); if f(e) > 0, add a backward edge (v, u) with residual capacity f(e). It has at most 2m edges.",i:"A map of everything you can still do: push more forward, or cancel (push back) flow that's already there.",e:"Edge 20/30 → forward u→v: 10 and backward v→u: 20."},
+fwd:{t:"Forward Edge",u:7,w:"In G_f: edge (u, v) with residual capacity c_e − f(e), present when f(e) < c_e. Augmenting along it INCREASES f(e) by the bottleneck."},
+bwd:{t:"Backward Edge",u:7,w:"In G_f: edge (v, u) with residual capacity f(e), present when f(e) > 0 for e = (u, v). Augmenting along it DECREASES f(e) by the bottleneck.",i:"'Undo': reroute flow already on (u, v). It's what lets Ford-Fulkerson fix greedy's early mistakes."},
+augpath:{t:"Augmenting Path",u:7,w:"A simple s–t path P in the residual graph G_f.",i:"A route along which you can still squeeze in extra flow, possibly by cancelling some old flow."},
+bottleneck:{t:"bottleneck(P, f)",u:7,w:"The minimum residual capacity of any edge on the augmenting path P. Always > 0, because every edge of G_f has positive residual capacity by construction.",i:"A chain is only as strong as its weakest link: you can push only as much as the tightest edge allows.",e:"Residual capacities 10, 20, 10 → bottleneck 10."},
+augment:{t:"augment(f, P)",u:7,w:"Let b = bottleneck(P, f). For each edge of P: if it's a forward edge, f(e) += b; if it's a backward edge for e = (v, u), f(e) −= b. (7.1): the result f′ is a flow.",f:"v(f′) = v(f) + bottleneck(P, f)  (7.3)"},
+ff:{t:"Ford-Fulkerson Algorithm",u:7,w:"Start with f = 0. While G_f has an s–t path P: f = augment(f, P) and update G_f. Return f.",i:"Keep finding any path in the residual graph, push its bottleneck, and repeat until no path is left.",f:"≤ C iterations; O(mC) time with integer capacities"},
+integral:{t:"(7.2) Integrality",u:7,w:"At every stage of Ford-Fulkerson, all flow values f(e) and all residual capacities are integers (when the capacities are integers).",i:"Integers ± a min of integers stay integers. So each augmentation adds ≥ 1, which gives termination."},
+capC:{t:"C = Σ capacities out of s",u:7,w:"C = Σ_{e out of s} c_e. Every flow has v(f) ≤ C. (7.4): Ford-Fulkerson terminates in at most C iterations.",i:"The source can't pump more than its outgoing pipes carry, and each round adds ≥ 1."},
+omc:{t:"O(mC) Running Time (7.5)",u:7,w:"≤ C iterations × O(m) per iteration (BFS/DFS on G_f, which has ≤ 2m edges, plus the augment) = O(mC). This is pseudo-polynomial: it depends on the numeric value C.",i:"With capacities around 10⁹ it can be hopelessly slow: the bad example needs 200 iterations instead of 2."},
+cut:{t:"s–t Cut & Capacity (KT 7.2)",u:7,w:"A partition (A, B) of V with s ∈ A, t ∈ B. c(A, B) = the sum of capacities of edges going from A to B. Every flow has v(f) ≤ c(A, B).",i:"Any 'wall' separating s from t limits the flow to the total width of the pipes crossing it from the s side."},
+mfmc:{t:"Max-Flow = Min-Cut",u:7,w:"When Ford-Fulkerson stops, let A = the nodes reachable from s in G_f. Then (A, V−A) is a cut with c(A, B) = v(f), so f is a maximum flow and (A, B) is a minimum cut.",i:"Your flow exactly fills some wall, and no flow can beat any wall. So it's optimal. This is the proof that FF really maximises."}
+};
+const UNIT_COL={5:"var(--b1)",7:"var(--b4)"};
+
+/* ===================== QUESTIONS ===================== */
+const BLOCKS=[
+ {n:1,t:"Bellman-Ford: Concepts",u:"KT 6.8",col:"var(--b1)",time:"45 min"},
+ {n:2,t:"Bellman-Ford: Numericals",u:"KT 6.8",col:"var(--b2)",time:"50 min"},
+ {n:3,t:"Network Flow: Concepts",u:"KT 7.1",col:"var(--b3)",time:"45 min"},
+ {n:4,t:"Ford-Fulkerson: Numericals",u:"KT 7.1",col:"var(--b4)",time:"50 min"},
+ {n:5,t:"Quick-fire MCQs",u:"Both",col:"var(--b5)",time:"20 min"}
+];
+const MUST=[2,4,5,6,7,11,12,17,20,21,23,24,28,29,31];
+
+const Q=[
+/* ---------------- BLOCK 1: BELLMAN-FORD CONCEPTS ---------------- */
+{b:1,title:"The shortest-path problem with negative costs",pyq:"",
+q:`State the {{sp|shortest-path problem}} that KT §6.8 solves. Why would edge costs ever be negative? Define a {{negcycle|negative cycle}}.`,
+hint:`KT's motivating example is about money: buying and selling.`,
+steps:[
+["The problem",`Directed graph <b>G = (V, E)</b>, n nodes, m edges, and a cost <b>c_vw</b> on every edge, which <b>may be negative</b>. Given nodes s and t, find a minimum-cost s–t path. (KT actually computes the best path from <b>every</b> node v <b>to t</b>.) The cost of a path is the sum of its edge costs.`],
+["Why negative costs",`KT: nodes are agents in a financial setting, and c_vw is the <b>cost of a transaction</b> in which we buy from v and sell to w. A <b>negative cost is a profit</b>. The minimum-cost path is the most profitable sequence of transactions. Other examples: currency exchange and arbitrage, energy gained or lost in chemical steps.`],
+["Negative cycle",`A directed cycle C with <b>Σ_{e∈C} c_e < 0</b>. If one lies on an s–t route, you can loop it forever, the cost → −∞, and no shortest path exists. So KT's problem assumes <b>no negative cycles</b> (detecting them is the second, related problem).`]
+],
+ans:`Find a min-cost s–t (v→t) path in a directed graph with possibly negative edge costs, assuming there are no negative cycles. Negative costs model profits, e.g. in financial transactions. A negative cycle is a directed cycle with total cost < 0.`},
+
+{b:1,title:"Why Dijkstra fails with negative edges",pyq:"DAA 2017, 2024",must:1,
+q:`Does {{dijkstra|Dijkstra's algorithm}} give shortest paths when edge weights can be negative? If not, give an example.`,
+hint:`Dijkstra "finalises" a node the moment it's the closest. What if a cheaper route turns up later via a negative edge?`,
+steps:[
+["Answer: No",`Dijkstra is <b>greedy</b>. When it extracts the node with the smallest tentative distance, it declares that distance <b>final</b>. That's only correct if extending a path can never make it cheaper, i.e. if all edges are ≥ 0.`],
+["Counterexample",`${G_DIJ()}Edges: s→t = 2, s→u = 3, u→t = −2.<ul class=b><li>Dijkstra from s: tentative t = 2, u = 3. It extracts <b>t = 2</b> and finalises it.</li><li>It then extracts u = 3. The edge u→t would give 3 − 2 = 1, but t is already final.</li><li>True answer: <b>s→u→t = 1 < 2</b>. Dijkstra is wrong.</li></ul>`],
+["What to use instead",`{{bf|Bellman-Ford}} (KT 6.8): dynamic programming, which re-examines every edge in each of n − 1 rounds, so it handles negative edges in O(mn).`]
+],
+ans:`No. Dijkstra's greedy finalisation breaks with negative edges. Example: s→t 2, s→u 3, u→t −2. Dijkstra gives d(t) = 2, but s→u→t = 1. Use Bellman-Ford.`,
+tip:`Always draw the 3-node counterexample. It's the fastest way to get full marks.`},
+
+{b:1,title:"Why not just add a constant to every edge?",pyq:"",
+q:`To remove negative costs, someone adds a large constant M to every edge cost and then runs Dijkstra. Why doesn't this work? Give an example.`,
+hint:`How much does a path with k edges change by?`,
+steps:[
+["The flaw",`A path with k edges gets <b>+kM</b> added. Paths with <b>more edges are penalised more</b>, so their relative order changes, and so can the shortest path. ({{addconst}})`],
+["Example",`Same graph: s→t 2, s→u 3, u→t −2. Originally the best is s→u→t = 1 (vs 2). Add M = 2: s→t = 4, s→u = 5, u→t = 0. Now s→t = <b>4</b> and s→u→t = <b>5</b>, so the shortest path <b>flips</b> to s→t. Wrong.`]
+],
+ans:`Adding M changes a k-edge path's cost by kM, which favours paths with fewer edges, so shortest paths aren't preserved (example above).`},
+
+{b:1,title:"Shortest paths with a negative cycle",pyq:"2025 Q2(b)",must:1,
+q:`Can we find the shortest path in a graph if it contains a {{negcycle|negative cycle}}? Support your answer with proper arguments. <i>(3 marks, 2025)</i>`,
+hint:`Go round the cycle again. What happens to the cost?`,
+steps:[
+["No: the argument",`Suppose a negative cycle C (c(C) < 0) is reachable from s and can reach t. Take any s–t path P that touches C. Going round C k extra times gives a walk of cost c(P) + k·c(C), which → <b>−∞</b> as k → ∞. For any candidate path there's always a cheaper one, so <b>no minimum exists</b> and the shortest path is undefined.`],
+["Contrast: no negative cycle",`By {{simple|(6.22)}}, if there's no negative cycle then some shortest path is simple, with ≤ n − 1 edges, so the minimum exists and Bellman-Ford finds it in n − 1 rounds.`],
+["How Bellman-Ford detects it",`{{detect|Run an n-th round}}: if any distance still decreases, there's a negative cycle, so report it instead of an answer. (Also (6.27): a cycle in the pointer graph has negative cost.)`],
+["Fine print (bonus line)",`If a negative cycle exists but isn't reachable from s (or can't reach t), the s–t shortest path is still well defined. And restricting to simple paths makes the problem NP-hard, which is why we don't.`]
+],
+ans:`No. Looping round a negative cycle decreases the cost without bound (→ −∞), so no shortest path exists. Bellman-Ford detects this when an n-th iteration still improves some value.`},
+
+{b:1,title:"Prove (6.22): ≤ n − 1 edges suffice",pyq:"",must:1,
+q:`Prove: if G has no negative cycles, there is a shortest s–t path that is simple, and so has at most n − 1 edges. Why does this matter for the algorithm?`,
+hint:`Pick the shortest path with the fewest edges, and suppose it repeats a node.`,
+steps:[
+["Set up",`Among all minimum-cost s–t paths, choose P with the <b>fewest edges</b>. Suppose P repeats some node v. Then P contains a cycle C from v back to v.`],
+["Cut the cycle",`No negative cycles means c(C) ≥ 0. Removing C gives an s–t path P′ with c(P′) = c(P) − c(C) ≤ c(P), and with <b>fewer edges</b>.<ul class=b><li>If c(C) > 0: P′ is cheaper, which contradicts P being shortest.</li><li>If c(C) = 0: P′ is just as cheap with fewer edges, which contradicts our choice of P.</li></ul>So P is simple. ∎`],
+["Count edges",`A simple path visits at most n distinct nodes, so it has <b>≤ n − 1 edges</b>.`],
+["Why it matters",`We only need paths with up to n − 1 edges, so the DP index i runs 1..n−1 and the answer is <b>OPT(n − 1, s)</b>.`]
+],
+ans:`Take the fewest-edge shortest path. Any repeated node gives a cycle of cost ≥ 0, which can be removed without increasing the cost, a contradiction. So it's simple, with ≤ n − 1 edges, and the answer is OPT(n−1, s).`},
+
+{b:1,title:"Define OPT(i, v) and derive the recurrence",pyq:"",must:1,
+q:`Define the subproblem {{opt|OPT(i, v)}} used in KT §6.8 and derive the {{bellman|recurrence}} (6.23). State the base case and the final answer.`,
+hint:`Two cases: the best path uses fewer than i edges, or exactly i edges. In the second case, look at the first edge.`,
+steps:[
+["Subproblem",`<b>OPT(i, v)</b> = the minimum cost of a <b>v–t path using at most i edges</b>.`],
+["Base case",`i = 0: <b>OPT(0, t) = 0</b>; <b>OPT(0, v) = ∞</b> for all v ≠ t (you can't reach t with zero edges).`],
+["Case analysis",`Let P be an optimal path for OPT(i, v).<ul class=b><li><b>Case 1</b>: P uses ≤ i − 1 edges, so OPT(i, v) = OPT(i − 1, v).</li><li><b>Case 2</b>: P uses exactly i edges. Let (v, w) be its first edge. The rest is a w–t path with ≤ i − 1 edges and must be optimal, so OPT(i, v) = c_vw + OPT(i − 1, w).</li></ul>`],
+["Recurrence (6.23)",`<span class=fb>OPT(i, v) = min( OPT(i−1, v),  min_{w ∈ V} [ OPT(i−1, w) + c_vw ] )</span>`],
+["Answer",`<b>OPT(n − 1, s)</b>, by {{simple|(6.22)}}. In fact OPT(n − 1, v) gives the shortest v→t distance for every v.`]
+],
+ans:`OPT(i, v) = min cost of a v–t path with ≤ i edges. OPT(0, t) = 0, OPT(0, v ≠ t) = ∞. OPT(i, v) = min(OPT(i−1, v), min_w [c_vw + OPT(i−1, w)]). Answer OPT(n−1, s).`,
+tip:`Say "at most i edges", not "exactly". Examiners check this.`},
+
+{b:1,title:"The algorithm and its running time",pyq:"",must:1,
+q:`Write KT's Shortest-Path (Bellman-Ford) pseudocode. Show it runs in O(n³), and then explain how to get {{omn|O(mn)}}.`,
+hint:`Count the table entries and the work per entry. Then: which w's actually matter for M[i, v]?`,
+steps:[
+["Pseudocode",`<span class=fb>Shortest-Path(G, s, t)
+  n = number of nodes
+  Array M[0..n−1, V]
+  M[0, t] = 0;  M[0, v] = ∞ for all other v
+  For i = 1 to n − 1
+    For v ∈ V (in any order)
+      M[i, v] = min( M[i−1, v],
+                     min_{w∈V} ( M[i−1, w] + c_vw ) )
+  Return M[n−1, s]</span>`],
+["(6.24): O(n³)",`The table has n × n entries, and each one takes a min over up to n nodes w, so O(n) each. That's <b>O(n³)</b> overall. It's correct for any graph with no negative cycles (by the recurrence and (6.22)).`],
+["(6.25): O(mn)",`M[i, v] only needs the w with an edge (v, w), i.e. n_v = outdeg(v) of them. One full round costs Σ_v n_v = <b>m</b>, and there are n − 1 rounds, so <b>O(mn)</b>. Since m ≤ n², this is never worse than O(n³).`]
+],
+ans:`Fill M[i, v] for i = 1..n−1 using the recurrence. That's O(n³) naively, and O(mn) by scanning only out-edges (Σ outdeg = m per round).`},
+
+{b:1,title:"Saving memory: the single-array version",pyq:"",
+q:`How can Bellman-Ford use only O(n) memory? State (6.26). When can the algorithm stop early?`,
+hint:`Do we really need all the old columns?`,
+steps:[
+["One array",`Keep a single value <b>M[v]</b> per node and update it in place: <span class=fb>M[v] = min( M[v],  min_w ( c_vw + M[w] ) )</span>That's O(n) extra space instead of O(n²). ({{inplace}})`],
+["(6.26)",`Throughout the algorithm, <b>M[v] is the length of some v–t path</b>, and after i rounds, <b>M[v] ≤ the length of the shortest v–t path using ≤ i edges</b>.`],
+["Why '≤' and not '='",`Within a round, M[v] may use a neighbour value that was already improved in the <i>same</i> round, so it can be ahead of the table. That's never wrong, because it's always a real path's cost, and it often converges faster.`],
+["Early stop",`If a whole round changes nothing, stop ({{early}}). The worst case is still n − 1 rounds.`]
+],
+ans:`Use one array M[v], updated in place: O(n) space and still O(mn) time. (6.26): M[v] is always the cost of a real path and is ≤ OPT(i, v) after i rounds. Stop when a round changes nothing.`},
+
+{b:1,title:"Recovering paths: the pointer graph",pyq:"",
+q:`How do we find the actual shortest path, not just its cost? What is the {{pointer|pointer graph}}, and what do (6.27) and (6.28) say?`,
+hint:`Remember which neighbour w gave the minimum.`,
+steps:[
+["first[v]",`Whenever M[v] improves through the edge (v, w), set <b>first[v] = w</b> (the first hop on the current best path from v).`],
+["Pointer graph P",`The graph on V with edges {(v, first[v])}. Follow v → first[v] → first[first[v]] → … → t to read the path.`],
+["(6.27)",`If the pointer graph P contains a cycle C, then <b>C must have negative cost</b>. (So with no negative cycles, P is acyclic: a tree pointing towards t.)`],
+["(6.28)",`If G has no negative cycles, then at termination, <b>for each v the path in P from v to t is a shortest v–t path</b> in G.`]
+],
+ans:`Store first[v] = the minimising neighbour. The pointer graph's v→t paths are the shortest paths (6.28), and any cycle in it has negative cost (6.27).`},
+
+{b:1,title:"Bellman-Ford vs Dijkstra; why is it DP?",pyq:"",
+q:`Compare {{bf|Bellman-Ford}} with {{dijkstra|Dijkstra}}. Why is Bellman-Ford called a {{dp|dynamic programming}} algorithm?`,
+hint:`Paradigm, negative edges, negative cycles, time complexity.`,
+steps:[
+["Comparison",`<table><tr><th></th><th>Dijkstra</th><th>Bellman-Ford</th></tr><tr><td class=l>Paradigm</td><td>Greedy</td><td>Dynamic programming</td></tr><tr><td class=l>Negative edges</td><td>✗ may be wrong</td><td>✓</td></tr><tr><td class=l>Negative cycles</td><td>✗</td><td>✓ detects them</td></tr><tr><td class=l>Time</td><td>O(m log n)</td><td>O(mn)</td></tr><tr><td class=l>Idea</td><td>Finalise the closest node</td><td>Allow 1..n−1 edges and re-examine every edge each round</td></tr><tr><td class=l>Used in</td><td>Road maps (link-state)</td><td>Distance-vector routing, finance</td></tr></table>`],
+["Why DP",`<ul class=b><li><b>Subproblems</b>: OPT(i, v), only n² of them</li><li><b>Optimal substructure</b>: after the first edge (v, w), the rest of an optimal path is an optimal w–t path with ≤ i − 1 edges</li><li><b>Overlapping subproblems</b>: OPT(i−1, w) is reused by every v with an edge to w</li><li><b>An order</b>: increasing i, so each column depends only on the previous one</li></ul>`]
+],
+ans:`Dijkstra is greedy, O(m log n), and needs non-negative edges. Bellman-Ford is DP, O(mn), handles negative edges and detects negative cycles. It's DP because of the OPT(i, v) subproblems with optimal substructure and overlap, filled in increasing i.`},
+
+/* ---------------- BLOCK 2: BELLMAN-FORD NUMERICALS ---------------- */
+{b:2,title:"⭐ 2025 paper: shortest path A → D",pyq:"2025 Q2(b)",must:1,
+q:`Edges: A→B (3), A→C (−2), B→D (2), C→B (−1), D→A (1). Use the Bellman-Ford algorithm to find the shortest path from vertex A to D. <i>(5 marks)</i>${G_Q2B()}`,
+hint:`n = 4, so 3 rounds. Source A. Each column uses only the previous column.`,
+steps:[
+["Set up",`n = 4, so <b>n − 1 = 3</b> iterations. d₀: A = 0, others ∞. Rule ({{table|table method}}): d_i[v] = min( d_{i−1}[v], min over edges u→v of d_{i−1}[u] + w(u, v) ).`],
+["Iteration 1",`B = A + 3 = <b>3</b>; C = A − 2 = <b>−2</b>; D: B→D gives ∞ + 2, so D stays ∞.`],
+["Iteration 2",`B = min(3, C + (−1) = −2 − 1) = <b>−3</b>; D = min(∞, B + 2 = 3 + 2) = <b>5</b> (using the previous column's B = 3).`],
+["Iteration 3",`D = min(5, B + 2 = −3 + 2) = <b>−1</b>. Nothing else changes.<table><tr><th>v</th><th>i=0</th><th>1</th><th>2</th><th>3</th></tr><tr><td>A</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>B</td><td>∞</td><td>3</td><td>−3</td><td>−3</td></tr><tr><td>C</td><td>∞</td><td>−2</td><td>−2</td><td>−2</td></tr><tr><td>D</td><td>∞</td><td>∞</td><td>5</td><td>−1</td></tr></table>`],
+["Path + check",`Predecessors: D ← B ← C ← A, so the path is <b>A → C → B → D = −2 − 1 + 2 = −1</b>. Negative-cycle check: A→B→D→A = 6 and A→C→B→D→A = 0, both ≥ 0, so a 4th round changes nothing and the answer is valid.`]
+],
+ans:`Shortest path A → C → B → D with cost −1.`,
+tip:`Write the table and the predecessor of each node. If they say "KT style", the same answer comes from OPT(3, A) = −1 with t = D.`},
+
+{b:2,title:"KT Figure 6.23: fill the OPT table",pyq:"",must:1,
+q:`For the graph below (t is the destination), fill the table M[i, v] = OPT(i, v) for i = 0..5 and find the shortest paths to t from a, b and d.<br>Edges: a→b −4, a→t −3, b→d −1, b→e −2, c→b 8, c→t 3, d→a 6, d→t 4, e→c −3, e→t 2.${G_KT623()}`,
+hint:`Each M[i, v] looks at v's OUT-edges (v→w) and the previous column's M[i−1, w].`,
+steps:[
+["Column 1",`Only direct edges to t count: a = −3 (a→t), c = 3, d = 4, e = 2, b = ∞ (no b→t).`],
+["Column 2",`b = min(b→d: −1 + 4, b→e: −2 + 2) = <b>0</b>; d = min(4, d→a: 6 − 3) = <b>3</b>; e = min(2, e→c: −3 + 3) = <b>0</b>.`],
+["Column 3",`a = min(−3, a→b: −4 + 0) = <b>−4</b>; b = min(0, b→e: −2 + 0) = <b>−2</b>.`],
+["Columns 4 and 5",`i = 4: a = −4 + (−2) = <b>−6</b>; d = 6 + (−4) = <b>2</b>. i = 5: d = 6 + (−6) = <b>0</b>.<table><tr><th>v</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th></tr><tr><td>t</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>a</td><td>∞</td><td>−3</td><td>−3</td><td>−4</td><td>−6</td><td>−6</td></tr><tr><td>b</td><td>∞</td><td>∞</td><td>0</td><td>−2</td><td>−2</td><td>−2</td></tr><tr><td>c</td><td>∞</td><td>3</td><td>3</td><td>3</td><td>3</td><td>3</td></tr><tr><td>d</td><td>∞</td><td>4</td><td>3</td><td>3</td><td>2</td><td>0</td></tr><tr><td>e</td><td>∞</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></table>`],
+["Paths",`a → b → e → c → t = −4 − 2 − 3 + 3 = <b>−6</b>; b → e → c → t = <b>−2</b>; d → a → b → e → c → t = <b>0</b> (5 edges = n − 1, which is why column 5 was needed).`]
+],
+ans:`Final column: t 0, a −6, b −2, c 3, d 0, e 0. Shortest paths as above.`,
+tip:`Rows must be non-increasing from left to right. If a value goes up, recheck it.`},
+
+{b:2,title:"Source version on a 5-node graph (CLRS)",pyq:"",
+q:`Run Bellman-Ford from source <b>s</b>. Give d[v] and the shortest-path tree.<br>Edges: s→t 6, s→y 7, t→x 5, t→y 8, t→z −4, x→t −2, y→x −3, y→z 9, z→x 7, z→s 2.${G_CLRS()}`,
+hint:`This is the {{srcdest|source form}}: look at edges ENTERING each vertex. n = 5, so 4 rounds.`,
+steps:[
+["Round 1",`t = 6 (s→t), y = 7 (s→y). Everything else stays ∞ except s = 0.`],
+["Round 2",`x = min(t + 5 = 11, y − 3 = 4) = <b>4</b>; z = min(t − 4 = 2, y + 9 = 16) = <b>2</b>.`],
+["Round 3",`t = min(6, x − 2 = 2) = <b>2</b>.`],
+["Round 4",`z = min(2, t − 4 = −2) = <b>−2</b>.<table><tr><th>v</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><td>s</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>t</td><td>∞</td><td>6</td><td>6</td><td>2</td><td>2</td></tr><tr><td>x</td><td>∞</td><td>∞</td><td>4</td><td>4</td><td>4</td></tr><tr><td>y</td><td>∞</td><td>7</td><td>7</td><td>7</td><td>7</td></tr><tr><td>z</td><td>∞</td><td>∞</td><td>2</td><td>2</td><td>−2</td></tr></table>`],
+["Tree",`pred: y ← s, x ← y, t ← x, z ← t. Tree: <b>s → y → x → t → z</b>. Check for a negative cycle: the only cycles through s go via z→s 2 (e.g. s→y→x→t→z→s = 7 − 3 − 2 − 4 + 2 = 0), and t↔x = 5 − 2 = 3. None is negative.`]
+],
+ans:`d: s 0, t 2, x 4, y 7, z −2. Tree s→y→x→t→z.`},
+
+{b:2,title:"Detect a negative cycle",pyq:"",
+q:`Edges: s→a 3, a→b 2, b→c −4, c→a 1, c→t 2. Run Bellman-Ford from s (relaxing edges in this order) for n − 1 passes, then one more. What do you conclude?`,
+hint:`n = 5. Look at the cycle a → b → c → a.`,
+steps:[
+["Passes 1–4",`<table><tr><th>after pass</th><th>a</th><th>b</th><th>c</th><th>t</th></tr><tr><td>1</td><td>2</td><td>5</td><td>1</td><td>3</td></tr><tr><td>2</td><td>1</td><td>4</td><td>0</td><td>2</td></tr><tr><td>3</td><td>0</td><td>3</td><td>−1</td><td>1</td></tr><tr><td>4</td><td>−1</td><td>2</td><td>−2</td><td>0</td></tr></table>(Pass 1: a = 3, then b = 5, c = 1, then c→a gives a = 2, t = 3. The values drop by 1 every pass.)`],
+["Extra pass 5",`a→b: −1 + 2 = 1 < 2, so <b>b still decreases</b>.`],
+["Conclusion",`A value improved in round n, so there's a {{negcycle|negative cycle}}: a→b→c→a = 2 − 4 + 1 = <b>−1</b>. Shortest paths to a, b, c and t are undefined (−∞).`]
+],
+ans:`Round 5 still improves a value, so there's a negative cycle (a→b→c→a, cost −1) and no shortest paths exist.`},
+
+{b:2,title:"Practice on a DAA past-paper graph (+ squaring)",pyq:"DAA 2021 Q2, 2018 Q6(a)",
+q:`Edges (minutes): A→B 8, A→X 3, X→B 2, B→C 2, X→C 9, X→Y 4, C→Y 3, C→Z 6, Y→Z 7. Use Bellman-Ford from A. Then square every edge weight: do the routes stay the same? Is that always true?`,
+hint:`n = 6, so 5 rounds (it'll stabilise sooner). For the "always?" part, compare a 2-edge path with a 1-edge path.`,
+steps:[
+["Table",`<table><tr><th>v</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><td>B</td><td>∞</td><td>8</td><td>5</td><td>5</td><td>5</td></tr><tr><td>C</td><td>∞</td><td>∞</td><td>10</td><td>7</td><td>7</td></tr><tr><td>X</td><td>∞</td><td>3</td><td>3</td><td>3</td><td>3</td></tr><tr><td>Y</td><td>∞</td><td>∞</td><td>7</td><td>7</td><td>7</td></tr><tr><td>Z</td><td>∞</td><td>∞</td><td>∞</td><td>14</td><td>13</td></tr></table>Round 5 changes nothing, so stop early.`],
+["Routes",`B: A→X→B = 5; C: A→X→B→C = 7; X = 3; Y: A→X→Y = 7; Z: A→X→B→C→Z = 13.`],
+["Squared weights",`Rerunning with squared weights gives B 13 (A→X→B), C 17, X 9, Y 25 (A→X→Y), Z 53 (via C). <b>The same routes here.</b>`],
+["Not always",`Counterexample: s→t 3 vs s→a 2, a→t 2. Originally 3 < 4, so s→t. Squared: 9 vs 4 + 4 = 8, so now s→a→t. Squaring changes the relative costs of paths with different numbers of edges, so routes <b>can change</b>.`]
+],
+ans:`B 5, C 7, X 3, Y 7, Z 13 (routes above). Squaring keeps these routes in this graph, but not in general (e.g. 3 vs 2 + 2).`},
+
+{b:2,title:"Does the order of edges matter?",pyq:"",
+q:`On the 2025 graph (A→B 3, A→C −2, B→D 2, C→B −1, D→A 1), compare the values after <b>iteration 1</b> using (a) the table method and (b) in-place relaxation in the order A→B, A→C, B→D, C→B, D→A. Do the final answers differ?`,
+hint:`In place, a value updated earlier in the pass is used immediately.`,
+steps:[
+["(a) Table",`After iteration 1: B = 3, C = −2, D = ∞ (each value uses only column 0).`],
+["(b) In place",`A→B: B = 3. A→C: C = −2. B→D: D = 3 + 2 = 5 (uses the new B). C→B: B = −2 − 1 = −3. D→A: 5 + 1 > 0, no change. After pass 1: <b>B = −3, C = −2, D = 5</b>. Pass 2 gives D = −1.`],
+["Conclusion",`Intermediate values <b>depend on the order</b> (in place is ahead, consistent with (6.26)'s "≤"), but the <b>final answers are identical</b>: D = −1. In the exam, say which method you're using.`]
+],
+ans:`Table: (B, C, D) = (3, −2, ∞); in place: (−3, −2, 5) after pass 1. Both end with D = −1.`},
+
+/* ---------------- BLOCK 3: FLOW CONCEPTS ---------------- */
+{b:3,title:"Flow network, flow, value",pyq:"",must:1,
+q:`Define a {{flownet|flow network}}, an s–t {{flow|flow}} and its {{value|value}}. State KT's simplifying assumptions and the {{maxflow|Maximum-Flow Problem}}.`,
+hint:`Two conditions on a flow: one per edge, one per node.`,
+steps:[
+["Flow network",`A directed graph G = (V, E) with a <b>capacity c_e ≥ 0</b> on each edge, a <b>source s</b> and a <b>sink t</b>; every other node is internal.`],
+["Assumptions (KT)",`<ul class=b><li>No edge enters s, and no edge leaves t</li><li>At least one edge is incident to each node</li><li>All capacities are integers</li></ul>`],
+["Flow",`f : E → ℝ⁺ with<br>(i) {{capcond|Capacity}}: <b>0 ≤ f(e) ≤ c_e</b> for every e;<br>(ii) {{conserv|Conservation}}: <b>f^in(v) = f^out(v)</b> for every v ≠ s, t, where f^in(v) = Σ_{e into v} f(e) and f^out(v) = Σ_{e out of v} f(e).`],
+["Value and problem",`<b>v(f) = f^out(s)</b>. Max-Flow Problem: find a flow of maximum possible value.`]
+],
+ans:`Network: a digraph with capacities, a source and a sink. Flow: 0 ≤ f(e) ≤ c_e and conservation at internal nodes. v(f) = f^out(s). Goal: maximise v(f).`},
+
+{b:3,title:"Is this a valid flow?",pyq:"",
+q:`Network: s→u 20, s→v 10, u→v 30, u→t 10, v→t 20. Check whether each of these is a valid flow and give its value: (a) f = (s→u 20, s→v 10, u→v 10, u→t 10, v→t 20); (b) the same but with u→v = 15.${G_KT71()}`,
+hint:`Check the capacities on every edge, then in = out at u and v.`,
+steps:[
+["(a) Capacities",`20 ≤ 20, 10 ≤ 10, 10 ≤ 30, 10 ≤ 10, 20 ≤ 20 ✓`],
+["(a) Conservation",`u: in = 20, out = u→v + u→t = 10 + 10 = 20 ✓. v: in = s→v + u→v = 10 + 10 = 20, out = v→t = 20 ✓. <b>Valid, v(f) = 20 + 10 = 30.</b>`],
+["(b)",`u: in = 20, out = 15 + 10 = 25 ✗, so conservation fails (and at v: in = 25, out = 20 ✗). <b>Not a flow</b>, even though every edge is within capacity.`]
+],
+ans:`(a) Valid, value 30 (in fact the maximum). (b) Invalid: conservation fails at u and v.`},
+
+{b:3,title:"Why the greedy approach fails",pyq:"",
+q:`Using the same network (s→u 20, s→v 10, u→v 30, u→t 10, v→t 20), show that "repeatedly push flow along any s–t path with spare capacity" can get stuck below the maximum. What's the fix?`,
+hint:`What happens if greedy picks s→u→v→t first?`,
+steps:[
+["Greedy run",`Push along s→u→v→t: bottleneck min(20, 30, 20) = <b>20</b>. Now s→u = 20/20 and v→t = 20/20.`],
+["Stuck",`Any s–t path in G must use s→u (full), or s→v followed by v→t (full). There's no path with spare capacity, so greedy <b>stops at 20</b>.`],
+["The optimum is 30",`s→u→t 10, s→u→v→t 10, s→v→t 10. Value <b>30</b>.`],
+["The fix",`Allow flow to be <b>undone</b>: push 10 back along u→v. This is the {{residual|residual graph}} with {{bwd|backward edges}}, which is exactly what Ford-Fulkerson does.`]
+],
+ans:`Greedy pushes 20 on s→u→v→t and gets stuck at 20, but the max is 30. The fix is residual graphs with backward edges, which let us undo flow.`},
+
+{b:3,title:"Build the residual graph",pyq:"",must:1,
+q:`Define the {{residual|residual graph G_f}}. Draw G_f for the network above after pushing 20 units along s→u→v→t, and find an augmenting path in it.`,
+hint:`Each edge gives a forward edge (spare capacity) if it isn't full, and a backward edge (the flow on it) if it isn't empty.`,
+steps:[
+["Definition",`Same nodes. For each edge e = (u, v): if f(e) < c_e, a <b>forward edge (u, v)</b> with residual capacity <b>c_e − f(e)</b>; if f(e) > 0, a <b>backward edge (v, u)</b> with residual capacity <b>f(e)</b>. At most 2m edges.`],
+["Apply it",`<table><tr><th>Edge</th><th>f/c</th><th>Forward</th><th>Backward</th></tr><tr><td>s→u</td><td>20/20</td><td>none</td><td>u→s : 20</td></tr><tr><td>s→v</td><td>0/10</td><td>s→v : 10</td><td>none</td></tr><tr><td>u→v</td><td>20/30</td><td>u→v : 10</td><td>v→u : 20</td></tr><tr><td>u→t</td><td>0/10</td><td>u→t : 10</td><td>none</td></tr><tr><td>v→t</td><td>20/20</td><td>none</td><td>t→v : 20</td></tr></table>`],
+["Augmenting path",`<b>s → v → u → t</b> (it uses the backward edge v→u). Bottleneck = min(10, 20, 10) = <b>10</b>. Afterwards u→v = 20 − 10 = 10, and v(f) = <b>30</b>.`]
+],
+ans:`G_f: u→s 20, s→v 10, u→v 10, v→u 20, u→t 10, t→v 20. Augmenting path s→v→u→t with bottleneck 10 gives value 30.`},
+
+{b:3,title:"⭐ 2025: bottleneck > 0, v(f′) > v(f), capacity holds",pyq:"2025 Q1(d)",must:1,
+q:`Given a residual graph G_f with flow f, and an augmenting path P with {{bottleneck|bottleneck(P, f)}} = the minimum residual capacity on P. (a) Argue that bottleneck(P, f) is always greater than zero. (b) Given v(f′) = v(f) + bottleneck(P, f), prove that v(f′) > v(f) and that the capacity condition holds for f′. <i>(2 + 3)</i>`,
+hint:`(a) When is an edge put into G_f at all? (b) Two cases: forward and backward edges.`,
+steps:[
+["(a) bottleneck > 0",`An edge enters G_f <b>only</b> if its residual capacity is positive: a forward edge needs c_e − f(e) > 0, and a backward edge needs f(e) > 0. P is a path in G_f with at least one edge, so every edge on it has residual capacity > 0, and their minimum is <b>> 0</b> (≥ 1 for integer capacities).`],
+["(b) v(f′) > v(f)",`v(f′) = v(f) + bottleneck(P, f), and bottleneck > 0 by (a), so <b>v(f′) > v(f)</b>. (Why the value formula holds: the first edge of P leaves s, and since no edge of G enters s it must be a <b>forward</b> edge, so f^out(s) rises by exactly b. P is simple, so it doesn't return to s.)`],
+["(b) capacity: forward edge",`Let b = bottleneck(P, f). For a forward edge e: f′(e) = f(e) + b. Since b ≤ c_e − f(e), we get <b>0 ≤ f(e) ≤ f′(e) ≤ f(e) + (c_e − f(e)) = c_e</b> ✓`],
+["(b) capacity: backward edge",`For a backward edge (corresponding to e): f′(e) = f(e) − b. Since b ≤ f(e), we get <b>c_e ≥ f(e) ≥ f′(e) ≥ f(e) − f(e) = 0</b> ✓. Edges not on P are unchanged. So 0 ≤ f′(e) ≤ c_e for every e.`]
+],
+ans:`(a) Every edge of G_f has positive residual capacity by definition, so the min is > 0. (b) v(f′) = v(f) + b > v(f), and for forward edges f(e) + b ≤ c_e, for backward edges f(e) − b ≥ 0.`,
+tip:`This is KT's (7.1) and (7.3), almost word for word. Learn both conditions.`},
+
+{b:3,title:"augment() and conservation: (7.1)",pyq:"",
+q:`Write the {{augment|augment(f, P)}} procedure. Prove that the result f′ satisfies the {{conserv|conservation condition}}.`,
+hint:`An internal node v on P has one edge of P entering it and one leaving it. There are 4 forward/backward combinations.`,
+steps:[
+["Procedure",`<span class=fb>augment(f, P)
+  b = bottleneck(P, f)
+  For each edge (u, v) ∈ P
+    If (u, v) is a forward edge: f(e) += b in G
+    Else ((u, v) is backward; e = (v, u)): f(e) −= b in G
+  Return f</span>`],
+["Conservation: set up",`Nodes not on P are unaffected. Take an internal node v on P: P arrives at v on one edge of G_f and leaves on another. We must show f^in(v) − f^out(v) doesn't change.`],
+["The 4 cases",`<ul class=b><li>fwd in, fwd out: f^in +b, f^out +b ✓</li><li>fwd in, bwd out: the bwd edge leaving v in G_f is an edge INTO v in G, losing b. So f^in gains b and loses b ✓</li><li>bwd in, fwd out: the bwd edge entering v in G_f is an edge OUT of v in G, losing b. So f^out loses b and gains b ✓</li><li>bwd in, bwd out: f^out −b, f^in −b ✓</li></ul>In all four cases the balance stays 0. Combined with the capacity proof, f′ is a flow. ∎`]
+],
+ans:`augment adds b on forward edges and subtracts b on backward edges. At each internal node of P the net change is 0 in all 4 cases, so conservation holds and f′ is a flow (7.1).`},
+
+{b:3,title:"Ford-Fulkerson and why it terminates",pyq:"",must:1,
+q:`Write the {{ff|Ford-Fulkerson}} algorithm. Prove that with integer capacities it terminates in at most C iterations, where C = Σ_{e out of s} c_e.`,
+hint:`Three facts: everything stays an integer; the value goes up every iteration; the value is bounded.`,
+steps:[
+["Algorithm",`<span class=fb>Max-Flow
+  f(e) = 0 for all e
+  While there is an s–t path in G_f
+    Let P be a simple s–t path in G_f
+    f′ = augment(f, P)
+    f = f′;  update G_f
+  Return f</span>`],
+["(7.2) Integrality",`By induction, all f(e) and residual capacities stay <b>integers</b>: they start as 0 and c_e, the bottleneck is a min of integers, and ± an integer keeps them integers. ({{integral}})`],
+["(7.3) Strict increase",`v(f′) = v(f) + bottleneck(P, f), and the bottleneck is a positive integer, so the value rises by <b>≥ 1</b> each iteration.`],
+["(7.4) Bound",`Every flow has v(f) ≤ C ({{capC}}). Starting from 0 and rising by ≥ 1, there are at most <b>C iterations</b>. ∎`]
+],
+ans:`FF: start at 0 and augment along s–t paths in G_f until none remain. With integer capacities, values stay integers, each step adds ≥ 1, and v ≤ C, so there are ≤ C iterations.`},
+
+{b:3,title:"Running time O(mC) and the bad example",pyq:"",must:1,
+q:`Show that Ford-Fulkerson runs in {{omc|O(mC)}}. Why is this called pseudo-polynomial? Give a network where a bad choice of paths makes it slow.`,
+hint:`Cost per iteration × number of iterations. Then try alternating through a capacity-1 middle edge.`,
+steps:[
+["Per iteration",`G_f has ≤ 2m edges. Finding an s–t path with BFS/DFS takes O(m + n) = <b>O(m)</b> (m ≥ n/2, since every node has an incident edge). augment takes O(n), and rebuilding G_f takes O(m).`],
+["(7.5) Total",`≤ C iterations × O(m) = <b>O(mC)</b>.`],
+["Pseudo-polynomial",`C is a <b>number</b> in the input, not its size. Writing C takes only about log C bits, so O(mC) can be exponential in the input length.`],
+["Bad example",`${G_BAD()}s→u 100, s→v 100, u→v 1, u→t 100, v→t 100. If FF alternates s→u→v→t and s→v→u→t (using the backward edge u→v), each step pushes only <b>1</b>, so it takes <b>200 iterations</b>. Choosing s→u→t and s→v→t takes <b>2</b>. (Better path choices are covered in KT 7.3.)`]
+],
+ans:`O(m) per iteration × ≤ C iterations = O(mC). It's pseudo-polynomial because it depends on the magnitude of C. Bad example: a capacity-1 middle edge forces 200 augmentations instead of 2.`},
+
+{b:3,title:"How does FF guarantee a maximum? (cuts)",pyq:"2025 Q6(b) part",
+q:`"How does the Ford-Fulkerson algorithm ensure that the flow is maximized?" Answer using an s–t {{cut|cut}}.`,
+hint:`When FF stops, which nodes can s still reach in G_f?`,
+steps:[
+["Progress",`Each augmentation keeps f a valid flow (7.1) and strictly increases v(f) (7.3). The {{bwd|backward edges}} let it undo bad earlier choices (unlike greedy).`],
+["Stopping state",`FF stops when G_f has <b>no s–t path</b>. Let A = the nodes reachable from s in G_f, and B = V − A (t ∈ B).`],
+["Why it's optimal",`Every edge A→B in G is <b>saturated</b> (otherwise there'd be a forward residual edge leaving A), and every edge B→A carries <b>0</b> (otherwise there'd be a backward residual edge leaving A). So v(f) = Σ c(A→B) = <b>c(A, B)</b>. But <b>every</b> flow has v ≤ every cut's capacity. So f is maximum, and (A, B) is a minimum cut ({{mfmc|max-flow = min-cut}}, KT 7.2).`]
+],
+ans:`It strictly increases a valid flow until G_f has no s–t path. Then the reachable set A gives a cut with c(A, B) = v(f), and since no flow exceeds any cut, f is maximum.`},
+
+{b:3,title:"Physical meaning of backward edges",pyq:"",
+q:`Explain in words what pushing flow along a {{bwd|backward edge}} means in the original network, using the KT example (s→v→u→t after the first 20 units).`,
+hint:`Where do the 10 units arriving at v end up, and where do the 10 units at u go instead?`,
+steps:[
+["Before",`20 units go s→u→v→t. Edge v→t is full, so the 10 units that could enter at s→v have nowhere to go.`],
+["Augment s→v→u→t",`<ul class=b><li>s→v: 10 new units reach v.</li><li>v→u (backward): we <b>cancel</b> 10 units on u→v (20 → 10). Those 10 units are now "freed" at u.</li><li>u→t: the freed 10 units go to t directly.</li><li>At v, the 10 new units from s replace the 10 that no longer come from u, so v→t still carries 20.</li></ul>`],
+["Meaning",`A backward edge = <b>rerouting</b>. "Send the new flow into v in place of some of u's flow, and send u's flow somewhere else." Nothing physically flows backwards.`]
+],
+ans:`Pushing on v→u cancels 10 units of u→v. The new s→v flow replaces them at v, and u reroutes its 10 units to t. Total 30.`},
+
+/* ---------------- BLOCK 4: FF NUMERICALS ---------------- */
+{b:4,title:"KT example: full Ford-Fulkerson run",pyq:"",
+q:`Run Ford-Fulkerson on s→u 20, s→v 10, u→v 30, u→t 10, v→t 20, taking s→u→v→t as the first augmenting path. Show G_f at each step.${G_KT71()}`,
+hint:`After step 1, look for a path that uses a backward edge.`,
+steps:[
+["Iteration 1",`G_f = G. Path s→u→v→t: bottleneck min(20, 30, 20) = <b>20</b>. Now v(f) = 20.`],
+["G_f after iteration 1",`Forward: s→v 10, u→v 10, u→t 10. Backward: u→s 20, v→u 20, t→v 20.`],
+["Iteration 2",`Path <b>s→v→u→t</b>: min(10, 20, 10) = <b>10</b>. s→v = 10, u→v = 20 − 10 = 10, u→t = 10. Now v(f) = 30.`],
+["Stop",`G_f now: from s, s→u is full (only u→s backward) and s→v is full (only v→s backward), so <b>no edge leaves s</b>. No s–t path, so stop. <b>Max flow = 30</b>. Min cut ({s}, rest) = 20 + 10 = 30 ✓.`]
+],
+ans:`20 (s→u→v→t) + 10 (s→v→u→t, backward edge) = 30. Final flow: s→u 20, s→v 10, u→v 10, u→t 10, v→t 20.`},
+
+{b:4,title:"⭐ 2025 paper: max flow S → T",pyq:"2025 Q6(b)",must:1,
+q:`Edges: S→A 10, S→C 10, A→B 4, A→C 2, A→D 8, B→T 10, C→D 9, D→B 6, D→T 10. Apply the Ford-Fulkerson algorithm to find the maximum flow from S to T. <i>(8 marks)</i>${G_Q6B()}`,
+hint:`Try S→A→B→T first. Track each edge's f/c in a table.`,
+steps:[
+["Augmentation 1",`S→A→B→T: bottleneck min(10, 4, 10) = <b>4</b>. v = 4. (A→B is now full.)`],
+["Augmentation 2",`S→A→D→T: min(10 − 4 = 6, 8, 10) = <b>6</b>. v = 10. (S→A is now full.)`],
+["Augmentation 3",`S→C→D→T: min(10, 9, 10 − 6 = 4) = <b>4</b>. v = 14. (D→T is now full.)`],
+["Augmentation 4",`S→C→D→B→T: min(10 − 4 = 6, 9 − 4 = 5, 6, 10 − 4 = 6) = <b>5</b>. v = 19. (C→D is now full.)`],
+["Stop",`G_f: S→A is full, so from S only S→C (residual 1) is available. C→D is full, and C→A is only a backward edge if A→C carries flow (it carries 0). So the reachable set is {S, C} and there's <b>no S–T path</b>.<table><tr><th>Edge</th><th>f/c</th></tr><tr><td>S→A</td><td>10/10</td></tr><tr><td>S→C</td><td>9/10</td></tr><tr><td>A→B</td><td>4/4</td></tr><tr><td>A→C</td><td>0/2</td></tr><tr><td>A→D</td><td>6/8</td></tr><tr><td>C→D</td><td>9/9</td></tr><tr><td>D→B</td><td>5/6</td></tr><tr><td>B→T</td><td>9/10</td></tr><tr><td>D→T</td><td>10/10</td></tr></table>`],
+["Verify",`Conservation: A in 10 = out 4 + 0 + 6 ✓; C in 9 = out 9 ✓; D in 15 = out 5 + 10 ✓; B in 9 = out 9 ✓. Cut ({S, C} | {A, B, D, T}) = S→A 10 + C→D 9 = <b>19</b> = v(f), so it's maximum.`]
+],
+ans:`Maximum flow = 19 (4 + 6 + 4 + 5). Min cut {S, C} | rest with capacity 19.`,
+tip:`The second half of the question ("how does FF ensure the max?") is Q25: no augmenting path ⇒ the reachable set gives a cut equal to the flow.`},
+
+{b:4,title:"6-node network with a backward edge (CLRS)",pyq:"",must:1,
+q:`Edges: s→1 16, s→2 13, 2→1 4, 1→3 12, 3→2 9, 2→4 14, 4→3 7, 3→t 20, 4→t 4. Run Ford-Fulkerson using these augmenting paths in order: s→1→3→2→4→t, s→2→4→3→t, s→1→3→t, then find one more path.${G_PUCK()}`,
+hint:`For the last path, 3→2 carries flow from step 1, so 2→3 exists as a backward edge.`,
+steps:[
+["Path 1",`s→1→3→2→4→t: min(16, 12, 9, 14, 4) = <b>4</b>. v = 4.`],
+["Path 2",`s→2→4→3→t: min(13, 14 − 4 = 10, 7, 20) = <b>7</b>. v = 11.`],
+["Path 3",`s→1→3→t: min(16 − 4 = 12, 12 − 4 = 8, 20 − 7 = 13) = <b>8</b>. v = 19. (1→3 is now full: 12/12.)`],
+["Path 4 (backward)",`s→2→<b>3</b>→t, where 2→3 is the <b>backward</b> edge of 3→2 (which carries 4): min(13 − 7 = 6, 4, 20 − 15 = 5) = <b>4</b>. This cancels 3→2 (4 → 0). v = <b>23</b>.`],
+["Stop",`Reachable from s in G_f: {s, 1, 2, 4}. Cut edges 1→3 (12) + 4→3 (7) + 4→t (4) = <b>23</b> = v(f), so it's maximum.<br>Final: s→1 12, s→2 11, 2→1 0, 1→3 12, 3→2 0, 2→4 11, 4→3 7, 3→t 19, 4→t 4.`]
+],
+ans:`Max flow = 23 (4 + 7 + 8 + 4). The last augmentation uses the backward edge 2→3. Min cut {s, 1, 2, 4} | {3, t}.`},
+
+{b:4,title:"Count iterations: bad vs good path choices",pyq:"",
+q:`Network: s→u 100, s→v 100, u→v 1, u→t 100, v→t 100. (a) How many FF iterations if the paths alternate s→u→v→t, s→v→u→t, …? (b) With the best choice? (c) What's C, and what bound does (7.4) give?${G_BAD()}`,
+hint:`Each alternating path has bottleneck 1 because of the middle edge.`,
+steps:[
+["(a) Alternating",`s→u→v→t has bottleneck 1 (u→v). Then s→v→u→t uses the backward edge v→u (residual 1), so its bottleneck is 1. Each iteration adds 1, and the max flow is 200, so <b>200 iterations</b>.`],
+["(b) Best",`s→u→t (100) and then s→v→t (100): <b>2 iterations</b>, value 200.`],
+["(c) Bound",`C = 100 + 100 = 200, so (7.4) gives ≤ <b>200</b> iterations, which the bad choice actually reaches. That's why O(mC) is only pseudo-polynomial.`]
+],
+ans:`(a) 200, (b) 2, (c) C = 200, so ≤ 200 iterations, and the bound is tight here.`},
+
+{b:4,title:"Find the min cut from the final residual graph",pyq:"",must:1,
+q:`For the 2025 network (Q28), use the final residual graph to find a minimum cut. Verify that its capacity equals the max flow. Why can't any flow do better?`,
+hint:`Find every node reachable from S in G_f.`,
+steps:[
+["Reachable set",`From S: S→A is full (residual 0); S→C has residual 1, so we reach <b>C</b>. From C: C→D has residual 0, and the backward C→A needs flow on A→C (which is 0). So <b>A = {S, C}</b>.`],
+["Capacity",`Edges from A to B = {A, B, D, T}: S→A 10 + C→D 9 = <b>19</b>. (A→C goes from B to A, so it doesn't count.)`],
+["Why optimal",`Any flow must cross this cut, so v(f) ≤ c(A, B) = 19 for <b>every</b> flow. Our flow has value 19, so it's maximum, and the cut is a minimum cut.`]
+],
+ans:`Min cut ({S, C}, {A, B, D, T}) with capacity 10 + 9 = 19 = max flow.`},
+
+/* ---------------- BLOCK 5: MCQs ---------------- */
+{b:5,title:"MCQ: Bellman-Ford complexity",pyq:"",
+q:`The efficient implementation of Bellman-Ford (KT 6.8) runs in: (a) O(n²) (b) O(m log n) (c) O(mn) (d) O(n³)`,
+hint:`n − 1 rounds × each edge once.`,
+steps:[["Answer",`<b>(c) O(mn)</b>: n − 1 rounds, O(m) each. (O(n³) is the naive table version; O(m log n) is Dijkstra.)`]],
+ans:`(c) O(mn)`},
+{b:5,title:"MCQ: number of iterations",pyq:"",
+q:`For a graph with n vertices and no negative cycles, Bellman-Ford needs at most how many iterations to guarantee correct distances? (a) n (b) n − 1 (c) m (d) log n`,
+hint:`(6.22)`,
+steps:[["Answer",`<b>(b) n − 1</b>: a simple shortest path has ≤ n − 1 edges.`]],
+ans:`(b) n − 1`},
+{b:5,title:"MCQ: OPT(i, v)",pyq:"",
+q:`In KT's DP, OPT(i, v) is the minimum cost of a v–t path using: (a) exactly i edges (b) at most i edges (c) at least i edges (d) i vertices`,
+hint:`That's why one of the cases is OPT(i−1, v).`,
+steps:[["Answer",`<b>(b) at most i edges</b>.`]],
+ans:`(b)`},
+{b:5,title:"MCQ: paradigm",pyq:"",
+q:`Bellman-Ford is an example of: (a) greedy (b) divide and conquer (c) dynamic programming (d) backtracking`,
+hint:`It fills a table of subproblems.`,
+steps:[["Answer",`<b>(c) dynamic programming</b>. Dijkstra is the greedy one.`]],
+ans:`(c)`},
+{b:5,title:"MCQ: the n-th iteration",pyq:"",
+q:`If some distance still decreases in the n-th iteration of Bellman-Ford, then: (a) the graph is disconnected (b) there is a negative cycle (c) all edges are negative (d) the algorithm needs n + 1 rounds`,
+hint:`Without a negative cycle, everything settles in n − 1 rounds.`,
+steps:[["Answer",`<b>(b) there is a negative cycle</b>.`]],
+ans:`(b)`},
+{b:5,title:"MCQ: pointer graph cycle",pyq:"",
+q:`If the pointer graph (first[v] edges) contains a cycle, that cycle: (a) has zero cost (b) has positive cost (c) must have negative cost (d) is impossible`,
+hint:`(6.27)`,
+steps:[["Answer",`<b>(c) must have negative cost</b> (6.27).`]],
+ans:`(c)`},
+{b:5,title:"MCQ: space of single-array BF",pyq:"",
+q:`The extra space of the single-array Bellman-Ford is: (a) O(1) (b) O(n) (c) O(n²) (d) O(mn)`,
+hint:`One value M[v] (and first[v]) per node.`,
+steps:[["Answer",`<b>(b) O(n)</b>.`]],
+ans:`(b)`},
+{b:5,title:"MCQ: which is NOT a flow condition",pyq:"",
+q:`Which is NOT required for an s–t flow f? (a) 0 ≤ f(e) ≤ c_e (b) f^in(v) = f^out(v) for internal v (c) f^in(s) = f^out(s) (d) f(e) ≥ 0`,
+hint:`The source creates flow.`,
+steps:[["Answer",`<b>(c)</b>: conservation applies only to nodes other than s and t. (In fact f^in(s) = 0 by KT's assumption, while f^out(s) = v(f).)`]],
+ans:`(c)`},
+{b:5,title:"MCQ: value of a flow",pyq:"",
+q:`The value v(f) of a flow is defined as: (a) Σ of all f(e) (b) f^out(s) (c) max f(e) (d) Σ c_e out of s`,
+hint:`Measured at the source.`,
+steps:[["Answer",`<b>(b) f^out(s)</b>, which also equals f^in(t). (d) is C, an upper bound.`]],
+ans:`(b)`},
+{b:5,title:"MCQ: residual capacities",pyq:"",
+q:`An edge (u, v) has c = 10 and f = 7. In G_f, the forward edge (u, v) and the backward edge (v, u) have residual capacities: (a) 7 and 3 (b) 3 and 7 (c) 10 and 7 (d) 3 and 10`,
+hint:`Forward = spare room, backward = what can be undone.`,
+steps:[["Answer",`<b>(b) 3 and 7</b>: forward c − f = 3, backward f = 7.`]],
+ans:`(b)`},
+{b:5,title:"MCQ: size of residual graph",pyq:"",
+q:`The residual graph G_f has at most: (a) m edges (b) 2m edges (c) n² edges (d) m + n edges`,
+hint:`Each original edge contributes ≤ 1 forward and ≤ 1 backward edge.`,
+steps:[["Answer",`<b>(b) 2m</b>.`]],
+ans:`(b)`},
+{b:5,title:"MCQ: bottleneck",pyq:"",
+q:`An augmenting path has residual capacities 5, 3, 8, 6. Its bottleneck is: (a) 22 (b) 8 (c) 3 (d) 5.5`,
+hint:`The weakest link.`,
+steps:[["Answer",`<b>(c) 3</b>: the minimum.`]],
+ans:`(c)`},
+{b:5,title:"MCQ: FF running time",pyq:"",
+q:`With integer capacities and C = Σ capacities out of s, Ford-Fulkerson runs in: (a) O(m + n) (b) O(mC) (c) O(m²n) (d) O(C log m)`,
+hint:`(7.5)`,
+steps:[["Answer",`<b>(b) O(mC)</b>: pseudo-polynomial.`]],
+ans:`(b)`},
+{b:5,title:"MCQ: augmenting a backward edge",pyq:"",
+q:`When augmenting along a path that uses a backward edge corresponding to the original edge e, the flow f(e): (a) increases by the bottleneck (b) decreases by the bottleneck (c) becomes 0 (d) becomes c_e`,
+hint:`Backward = undo.`,
+steps:[["Answer",`<b>(b) decreases by the bottleneck</b>.`]],
+ans:`(b)`},
+{b:5,title:"MCQ: when FF stops",pyq:"",
+q:`Ford-Fulkerson terminates when: (a) every edge is saturated (b) there's no s–t path in G (c) there's no s–t path in the residual graph G_f (d) after n − 1 iterations`,
+hint:`It loops on paths in G_f.`,
+steps:[["Answer",`<b>(c) there's no s–t path in G_f</b>. (Not every edge needs to be saturated, and there's still an s–t path in G.)`]],
+ans:`(c)`}
+];
+
+
+/* ===================== ENGINE ===================== */
+
+const $=s=>document.querySelector(s);
+function lk(s){return s.replace(/\{\{(\w+)(?:\|([^}]+))?\}\}/g,(m,k,l)=>{const g=G[k];if(!g)return l||k;return `<a class="c" href="#g-${k}">${l||g.t}</a>`;});}
+function conceptsOf(q){const all=[q.q,q.hint||"",...q.steps.map(s=>s[1]),q.tip||""].join(" ");const ks=[];all.replace(/\{\{(\w+)/g,(m,k)=>{if(G[k]&&!ks.includes(k))ks.push(k)});return ks;}
+const usedIn={};Q.forEach((q,i)=>conceptsOf(q).forEach(k=>(usedIn[k]=usedIn[k]||[]).push(i+1)));
+let h="";
+h+=`<section class="pg cover"><div style="font-size:30pt">🕸️</div><h1>AADS Class Test<br>Sprint</h1><p>46 questions · step-by-step solutions<br>Bellman-Ford (KT 6.8) + Network Flows (KT 7.1)<br>DSC-13 Algorithms &amp; Advanced Data Structures · DU · Sem 5</p>
+<div class="legend"><div><b style="color:var(--warn)">★ PYQ</b> asked in a past DU paper</div><div><b style="color:var(--bad)">MUST-DO</b> top 15 if you're short on time</div><div><a class="c">Underlined terms</a> are tappable: they jump to the glossary</div><div>Tap a question in the <a href="#toc" class="c">Contents</a> to jump to it. Each question has ↩ Contents at the end.</div><div style="margin-top:6px;color:var(--muted)">Try each question first. Cover the steps, then check.</div></div></section>`;
+h+=`<section class="pg" id="toc"><h2 class="sec">Contents</h2>`;
+BLOCKS.forEach(B=>{h+=`<div class="tb"><div class="tb-h" style="color:${B.col}"><a href="#b${B.n}">Block ${B.n} · ${B.t} · ${B.u} · ${B.time}</a></div>`;
+ Q.forEach((q,i)=>{if(q.b!==B.n)return;const n=i+1;h+=`<a href="#q${n}" class="ti${MUST.includes(n)?" must":""}"><span class="n">${n}</span><span>${q.title}</span>${q.pyq?`<span class="s">★</span>`:""}</a>`;});h+=`</div>`;});
+h+=`<div class="tb"><div class="tb-h" style="color:var(--accent2)"><a href="#gloss">Glossary · ${Object.keys(G).length} concepts</a></div></div></section>`;
+BLOCKS.forEach(B=>{
+ const qs=Q.map((q,i)=>[q,i]).filter(([q])=>q.b===B.n);
+ h+=`<section class="pg bd" id="b${B.n}" style="background:radial-gradient(300px 250px at 90% 10%,color-mix(in srgb,${B.col} 22%,transparent),transparent 70%),var(--bg)"><div class="u" style="color:${B.col}">Block ${B.n} · ${B.u}</div><h2>${B.t}</h2><p>⏱ ${B.time} · Questions ${qs[0][1]+1}–${qs[qs.length-1][1]+1}</p></section>`;
+ qs.forEach(([q,i])=>{const n=i+1;
+  h+=`<section class="pg" id="q${n}"><div class="qhead"><span class="qnum" style="color:${B.col}">Q${n} · Block ${B.n}</span>${q.pyq?`<span class="tag pyq">★ PYQ ${q.pyq}</span>`:""}${MUST.includes(n)?`<span class="tag must">MUST-DO</span>`:""}</div>
+  <h3 class="qt">${q.title}</h3><div class="qcard">${lk(q.q)}</div>`;
+  const cs=conceptsOf(q);if(cs.length)h+=`<div class="cx">Concepts: ${cs.map(k=>`<a class="chip" href="#g-${k}">${G[k].t}</a>`).join("")}</div>`;
+  if(q.hint)h+=`<div class="hint">💡 <b>Hint:</b> ${lk(q.hint)}</div>`;
+  q.steps.forEach((s,j)=>{h+=`<div class="step"><div class="bub">${j+1}</div><div class="body"><h4>${s[0]}</h4><div>${lk(s[1])}</div></div></div>`;});
+  h+=`<div class="final"><h4>✓ Final answer</h4><div class="ans">${lk(q.ans)}</div></div>`;
+  if(q.tip)h+=`<div class="tip"><b>Exam tip:</b> ${lk(q.tip)}</div>`;
+  h+=`<div class="nav"><a href="#toc">↩ Contents</a>${n<Q.length?`<a href="#q${n+1}">Next: Q${n+1} →</a>`:`<a href="#gloss">Glossary →</a>`}</div></section>`;});
+});
+h+=`<section class="pg" id="gloss"><h2 class="sec">Glossary</h2><p style="color:var(--muted);font-size:8.5pt">Grouped by unit. "Used in" links take you back to the questions.</p>`;
+const UN={5:"Unit 5 · Bellman-Ford (KT 6.8)",7:"Unit 7 · Network Flows (KT 7.1)"};
+[5,7].forEach(u=>{const ks=Object.keys(G).filter(k=>G[k].u===u);if(!ks.length)return;
+ h+=`<div class="tb-h" style="color:${UNIT_COL[u]};margin-top:14px">${UN[u]}</div>`;
+ ks.forEach(k=>{const g=G[k];h+=`<div class="g" id="g-${k}"><div class="k" style="color:${UNIT_COL[u]}">Unit ${u}</div><h4>${g.t}</h4>
+ <h5>What it is</h5><div>${lk(g.w)}</div>${g.f?`<h5>Formula</h5><span class="fb">${g.f}</span>`:""}${g.i?`<h5>💡 Intuition</h5><div class="intu">${lk(g.i)}</div>`:""}${g.e?`<h5>Example</h5><div>${lk(g.e)}</div>`:""}
+ ${usedIn[k]?`<div class="used">Used in: ${usedIn[k].map(n=>`<a href="#q${n}">Q${n}</a>`).join("")}</div>`:""}</div>`;});});
+h+=`<div class="nav"><a href="#toc">↩ Contents</a></div></section>`;
+document.body.innerHTML=h;
+
+</script></body></html>

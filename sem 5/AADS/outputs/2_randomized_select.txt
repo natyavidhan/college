@@ -1,0 +1,7 @@
+INPUT:
+8
+12 3 5 7 4 19 26 1
+3
+
+OUTPUT:
+Enter number of elements: Enter the elements: Enter i: 3th smallest element is: 4

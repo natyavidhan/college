@@ -270,6 +270,18 @@
 
 # Unit 3: Data Link and MAC Layer
 
+20. What are the three *flow control/Error recovery protocols* used for a noisy channel, and how do Go-Back-N ARQ and Selective Repeat ARQ compare?
+21. Consider a *selective repeat sliding window protocol* that uses a frame size of 1 KB on a 1.5 Mbps link with a latency of 50 msec; to achieve 60% link utilization, what is the minimum number of bits required to represent the sequence number field?
+22. Consider a *Go-Back-N ARQ protocol* (window size 4, sequence 0-7) where frames 0-3 are received and ACKed, but frame 4 is lost; explain how the sender and receiver handle the loss and calculate the valid sequence numbers.
+23. Suppose character encoding uses A: 11010111, B: 11101101, FLAG: 01111110, ESC: 10100011; show the transmitted bit sequence for the frame A B ESC B ESC ESC FLAG using *byte stuffing*.
+24. If a bit string 111011111011111101 is to be transmitted, what is the string actually transmitted after *bit stuffing*?
+25. A 12-bit even-parity *Hamming code* (111001001111) arrives at a receiver; what was the original message value assuming no more than 1 bit is in error?
+26. Generate the even parity *Hamming Code* for data bits 1100100 and show the steps.
+27. A message M(x) = 1101101101 is transmitted using the *CRC method* with generator polynomial $x^3 + 1$; compute the transmitted bit string and show how an error is detected if the fifth bit is inverted.
+28. Two CSMA/CD stations are trying to transmit long files and contend for the channel; explain the functionality of the *binary exponential backoff algorithm* used here.
+29. What is the bit pattern of the *preamble* used in an Ethernet frame, and what are the reasons for choosing a minimum data size of 46 bytes?
+30. Name the protocols used to map an *IP address to a MAC address* and a MAC address to an IP address.
+
 ## Framing, Flow Control, and Error Recovery Protocols
 
 1. What is the importance of flow control in the context of network communication? Suggest any one technique used to handle the issue of flow control. **Source:**
@@ -439,6 +451,20 @@
 ---
 
 # Unit 4: Network Layer
+
+31. Explain the difference between *packet switching and circuit switching*; for a 10000-byte message on a 10 kbps network (packet size 1000 bytes, header 100 bytes), how many packets will be formed?
+32. Give any three differences between a *virtual circuit and a datagram subnet*.
+33. What is the use of the *options field* in the Internet Protocol (IP) Header?
+34. Suppose a 9000-byte IP packet is forwarded across a link with a 1500-byte *Maximum Transmission Unit (MTU)*; how many fragments will be created and what are their lengths?
+35. Explain the significance of the following *special IP addresses*: (i) 127.0.0.0 (ii) 255.255.255.255 (iii) 0.0.0.0.
+36. Consider the *IP address* 184.86.92.182; find its class, its subnet mask if divided into 8 subnets, the network address, and the CIDR prefix length.
+37. Given the IP address 192.168.0.0/24, create two subnets (Subnet 1: 50 hosts, Subnet 2: 30 hosts) and provide the first/last IP, *subnet mask*, and number of host/network bits for each.
+38. What is the result of applying *zero compression* on the IPv6 address FE80:0000:0000:0000:0000:BC21:0000:FFFF?
+39. Consider a subnet using *distance vector routing* where router C receives delay vectors from B, D, and E; give the new routing table for C given the measured delays to those neighbors.
+40. What is the *Count to infinity problem*, and can you explain it briefly with a suitable example?
+41. Using *Dijkstra’s algorithm*, illustrate the step-by-step process of determining the shortest path from router A to router E in a given network graph.
+42. A router has *CIDR entries* (e.g., 135.46.56.0/22 to Interface 0); find the next hop selected by the router for specific incoming IP addresses like 135.46.63.10.
+
 
 ## Switching, Addressing, and Subnetting
 

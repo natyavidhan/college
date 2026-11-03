@@ -61,7 +61,7 @@
 - 4803 / 2023 / IV
 - Question 1(c)
 
-2. Give EER diagram illustrating each of the following : (i) total-disjoint specialization and (ii) partial-disjoint specialization **Source:**
+1. Give EER diagram illustrating each of the following : (i) total-disjoint specialization and (ii) partial-disjoint specialization **Source:**
 
 - 2210 / 2019 / IV
 - Question 1(i)

@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ML Sprint · 45 Questions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0d14; --bg2:#11141f; --card:#161a28; --card2:#1c2133; --line:#262c42;
+  --text:#e6e8f0; --muted:#8b91a8; --accent:#7c6cff; --accent2:#22d3ee; --good:#34d399; --warn:#fbbf24; --bad:#f87171;
+  --b1:#a78bfa; --b2:#22d3ee; --b3:#34d399; --b4:#fb923c; --b5:#f472b6;
+  --radius:16px; --ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow:hidden;
+  background-image:radial-gradient(1200px 600px at 85% -10%,rgba(124,108,255,.12),transparent 60%),radial-gradient(900px 500px at -10% 110%,rgba(34,211,238,.08),transparent 60%);}
+.app{display:grid;grid-template-columns:320px 1fr;height:100vh}
+/* Sidebar */
+aside{background:rgba(17,20,31,.85);backdrop-filter:blur(12px);border-right:1px solid var(--line);display:flex;flex-direction:column;min-height:0}
+.brand{padding:22px 22px 14px}
+.brand h1{font-size:20px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
+.brand h1 .logo{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;font-size:15px;box-shadow:0 6px 20px rgba(124,108,255,.4)}
+.brand p{color:var(--muted);font-size:12.5px;margin-top:4px}
+.progress-wrap{padding:0 22px 16px}
+.progress-meta{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:6px}
+.progress-meta b{color:var(--text)}
+.bar{height:8px;background:var(--card2);border-radius:99px;overflow:hidden}
+.bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:99px;transition:width .6s var(--ease)}
+.search{margin:0 22px 12px;position:relative}
+.search input{width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px 9px 34px;color:var(--text);font:inherit;font-size:13px;outline:none;transition:border .2s}
+.search input:focus{border-color:var(--accent)}
+.search span{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:13px}
+.qlist{overflow-y:auto;flex:1;padding:0 12px 20px}
+.qlist::-webkit-scrollbar,.main::-webkit-scrollbar,.modal-body::-webkit-scrollbar{width:8px}
+.qlist::-webkit-scrollbar-thumb,.main::-webkit-scrollbar-thumb,.modal-body::-webkit-scrollbar-thumb{background:var(--line);border-radius:8px}
+.blk{margin-top:14px}
+.blk-h{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);padding:6px 10px;display:flex;justify-content:space-between;align-items:center}
+.blk-h .dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:8px}
+.qi{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:10px;cursor:pointer;font-size:13px;color:#c5c9d8;transition:background .15s,transform .15s;position:relative}
+.qi:hover{background:var(--card);transform:translateX(2px)}
+.qi.active{background:linear-gradient(90deg,rgba(124,108,255,.18),rgba(124,108,255,.04));color:#fff}
+.qi.active::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:3px;border-radius:3px;background:var(--accent)}
+.qi .n{flex:none;width:26px;height:26px;border-radius:8px;background:var(--card2);display:grid;place-items:center;font-size:11.5px;font-weight:700;color:var(--muted);transition:all .3s}
+.qi.done .n{background:var(--good);color:#06281c}
+.qi .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.qi .star{color:var(--warn);font-size:11px}
+.must .n{box-shadow:0 0 0 1.5px var(--warn) inset}
+/* Main */
+.main{overflow-y:auto;min-height:0;scroll-behavior:smooth}
+.topbar{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:14px 40px;background:rgba(11,13,20,.75);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.crumb{font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:center}
+.crumb .pill{padding:3px 10px;border-radius:99px;font-weight:600;font-size:12px}
+.timer{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--muted);display:flex;align-items:center;gap:10px}
+.timer button{background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:8px;padding:4px 10px;cursor:pointer;font:inherit;font-size:12px}
+.content{max-width:880px;margin:0 auto;padding:36px 40px 140px}
+.qhead{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.qnum{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.06em;text-transform:uppercase}
+.tag{font-size:11px;padding:3px 9px;border-radius:99px;background:var(--card2);color:var(--muted);font-weight:600}
+.tag.pyq{background:rgba(251,191,36,.12);color:var(--warn)}
+.tag.must{background:rgba(248,113,113,.12);color:var(--bad)}
+h2.qtitle{font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.25;margin:4px 0 18px}
+.qcard{background:linear-gradient(180deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;font-size:16px;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+.qcard p+p{margin-top:10px}
+.concepts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.concepts .lbl{font-size:12px;color:var(--muted);margin-right:4px;align-self:center}
+.chip{font-size:12.5px;padding:5px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:#cfd3e3;cursor:pointer;transition:all .2s var(--ease)}
+.chip:hover{border-color:var(--accent);color:#fff;transform:translateY(-2px);box-shadow:0 6px 18px rgba(124,108,255,.25)}
+.hint-box{margin-top:18px;border:1px dashed var(--line);border-radius:12px;padding:12px 16px;color:var(--muted);font-size:14px;display:none}
+.hint-box.show{display:block;animation:fadeUp .4s var(--ease)}
+.steps{margin-top:26px;display:flex;flex-direction:column;gap:14px;position:relative}
+.step{display:grid;grid-template-columns:38px 1fr;gap:16px;opacity:0;transform:translateY(16px);animation:fadeUp .55s var(--ease) forwards}
+.step .bubble{width:38px;height:38px;border-radius:12px;background:var(--card2);border:1px solid var(--line);display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--accent2)}
+.step .body{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;font-size:15.5px}
+.step .body h4{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent2);margin-bottom:6px}
+.final{margin-top:18px;border-radius:16px;padding:20px 24px;background:linear-gradient(135deg,rgba(52,211,153,.14),rgba(34,211,238,.08));border:1px solid rgba(52,211,153,.35);opacity:0;transform:scale(.97);animation:pop .6s var(--ease) forwards}
+.final h4{color:var(--good);font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+.final .ans{font-size:17px;font-weight:600}
+.exam-tip{margin-top:14px;border-left:3px solid var(--warn);background:rgba(251,191,36,.07);padding:12px 16px;border-radius:0 12px 12px 0;font-size:14.5px;opacity:0;animation:fadeUp .5s .25s var(--ease) forwards}
+.exam-tip b{color:var(--warn)}
+.controls{position:fixed;bottom:22px;left:calc(320px + (100vw - 320px)/2);transform:translateX(-50%);display:flex;gap:10px;z-index:10;background:rgba(22,26,40,.85);backdrop-filter:blur(14px);border:1px solid var(--line);padding:8px;border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.btn{font:inherit;font-size:14px;font-weight:600;border:none;border-radius:11px;padding:10px 16px;cursor:pointer;background:var(--card2);color:var(--text);transition:all .2s var(--ease);display:flex;align-items:center;gap:8px;white-space:nowrap}
+.btn:hover{background:#262c44;transform:translateY(-1px)}
+.btn.primary{background:linear-gradient(135deg,var(--accent),#5b8cff);color:#fff;box-shadow:0 8px 22px rgba(124,108,255,.35)}
+.btn.primary:hover{filter:brightness(1.1)}
+.btn.good{background:rgba(52,211,153,.15);color:var(--good)}
+.btn.good.on{background:var(--good);color:#06281c}
+.btn:disabled{opacity:.4;cursor:not-allowed;transform:none}
+.kbd{font-family:"JetBrains Mono",monospace;font-size:10.5px;padding:1px 6px;border-radius:5px;background:rgba(255,255,255,.08);color:var(--muted)}
+.step-count{font-size:12.5px;color:var(--muted);align-self:center;padding:0 8px;font-family:"JetBrains Mono",monospace}
+/* Content typography */
+.c{color:var(--accent2);border-bottom:1.5px dashed rgba(34,211,238,.5);cursor:pointer;transition:all .15s;padding:0 1px;border-radius:3px}
+.c:hover{background:rgba(34,211,238,.12);border-bottom-style:solid}
+.f{font-family:"JetBrains Mono",monospace;font-size:.92em;background:rgba(124,108,255,.12);color:#d8d2ff;padding:2px 7px;border-radius:6px;white-space:nowrap}
+.fb{display:block;font-family:"JetBrains Mono",monospace;font-size:14.5px;background:#0e111b;border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:10px 0;color:#d8d2ff;overflow-x:auto;white-space:pre}
+table{border-collapse:collapse;margin:10px 0;font-size:14px;width:auto}
+th,td{border:1px solid var(--line);padding:6px 12px;text-align:center}
+th{background:var(--card2);color:var(--muted);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em}
+td{font-family:"JetBrains Mono",monospace;font-size:13.5px}
+td.l{text-align:left;font-family:Inter,sans-serif}
+.hl{background:rgba(52,211,153,.14)}
+ul.b{margin:6px 0 6px 20px} ul.b li{margin:3px 0}
+b.g{color:var(--good)} b.y{color:var(--warn)} b.r{color:var(--bad)} b.p{color:#c4b5fd}
+svg.diag{display:block;margin:12px auto;max-width:100%}
+/* Modal */
+.overlay{position:fixed;inset:0;background:rgba(5,6,10,.65);backdrop-filter:blur(6px);z-index:50;display:none;align-items:center;justify-content:center;padding:30px}
+.overlay.show{display:flex;animation:fade .25s ease}
+.modal{width:min(640px,100%);max-height:85vh;display:flex;flex-direction:column;background:linear-gradient(180deg,#1b2033,#141826);border:1px solid #303755;border-radius:20px;box-shadow:0 40px 100px rgba(0,0,0,.6);animation:modalIn .4s var(--ease)}
+.modal-h{padding:22px 26px 10px;display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.modal-h .k{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2)}
+.modal-h h3{font-size:24px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.x{background:var(--card2);border:1px solid var(--line);color:var(--muted);width:34px;height:34px;border-radius:10px;cursor:pointer;font-size:16px;flex:none;transition:all .2s}
+.x:hover{color:#fff;transform:rotate(90deg)}
+.modal-body{padding:6px 26px 24px;overflow-y:auto;font-size:15px}
+.modal-body .sec{margin-top:14px}
+.modal-body .sec h5{font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:4px}
+.modal-body .intu{background:rgba(124,108,255,.09);border:1px solid rgba(124,108,255,.25);border-radius:12px;padding:12px 14px}
+.modal-nav{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
+.back{font-size:12.5px;color:var(--muted);cursor:pointer;margin-bottom:6px;display:none}
+.back.show{display:inline-block}
+/* Welcome */
+.welcome{text-align:center;padding:50px 0}
+.welcome h2{font-size:40px;font-weight:800;letter-spacing:-.03em;background:linear-gradient(135deg,#fff,#a5b4fc 50%,var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.welcome p{color:var(--muted);max-width:560px;margin:12px auto}
+.grid5{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:30px 0}
+.bcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:left;cursor:pointer;transition:all .25s var(--ease)}
+.bcard:hover{transform:translateY(-4px);border-color:var(--accent)}
+.bcard .bn{font-size:12px;font-weight:700}
+.bcard .bt{font-size:15px;font-weight:700;margin:4px 0}
+.bcard .bm{font-size:12px;color:var(--muted)}
+.keys{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-top:18px}
+.toast{position:fixed;top:20px;right:20px;background:var(--good);color:#06281c;font-weight:700;padding:10px 18px;border-radius:12px;z-index:60;transform:translateY(-80px);transition:transform .4s var(--ease)}
+.toast.show{transform:none}
+@keyframes fadeUp{to{opacity:1;transform:none}}
+@keyframes pop{to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}}
+@keyframes modalIn{from{opacity:0;transform:translateY(24px) scale(.96)}}
+@keyframes slideIn{from{opacity:0;transform:translateX(30px)}}
+.content.anim{animation:slideIn .45s var(--ease)}
+.confetti{position:fixed;width:9px;height:14px;top:-20px;z-index:70;border-radius:2px;animation:fall linear forwards;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.menu-btn{display:none}
+@media (max-width:900px){
+  .app{grid-template-columns:1fr}
+  aside{position:fixed;inset:0 auto 0 0;width:300px;z-index:40;transform:translateX(-100%);transition:transform .3s var(--ease)}
+  aside.open{transform:none}
+  .controls{left:50%}
+  .content{padding:24px 18px 140px}
+  .topbar{padding:12px 16px}
+  .menu-btn{display:inline-flex}
+  .grid5{grid-template-columns:1fr 1fr}
+  h2.qtitle{font-size:22px}
+  .btn .lab{display:none}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside id="side">
+    <div class="brand">
+      <h1><span class="logo">🧠</span> ML Sprint</h1>
+      <p>DSC-17 · 45 questions · step-by-step</p>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-meta"><span>Progress</span><span><b id="doneCount">0</b> / 45 done</span></div>
+      <div class="bar"><i id="barFill"></i></div>
+    </div>
+    <div class="search"><span>⌕</span><input id="search" placeholder="Search questions or concepts…"></div>
+    <div class="qlist" id="qlist"></div>
+  </aside>
+  <div class="main" id="main">
+    <div class="topbar">
+      <div class="crumb"><button class="btn menu-btn" onclick="document.getElementById('side').classList.toggle('open')">☰</button><span id="crumb">Welcome</span></div>
+      <div class="timer"><span id="timer">00:00</span><button id="timerBtn">⏸</button><button onclick="openGlossary()">📖 Glossary</button></div>
+    </div>
+    <div class="content" id="content"></div>
+  </div>
+</div>
+<div class="controls" id="controls" style="display:none">
+  <button class="btn" id="prevBtn" title="Previous question (P)">← <span class="lab">Prev</span></button>
+  <button class="btn" id="hintBtn" title="Hint (H)">💡 <span class="lab">Hint</span></button>
+  <button class="btn primary" id="stepBtn" title="Reveal next step (Space)">Reveal step <span class="kbd">Space</span></button>
+  <span class="step-count" id="stepCount">0/0</span>
+  <button class="btn" id="allBtn" title="Reveal all (A)">⇊ <span class="lab">All</span></button>
+  <button class="btn good" id="doneBtn" title="Mark done (D)">✓ <span class="lab">Done</span></button>
+  <button class="btn" id="nextBtn" title="Next question (N)"><span class="lab">Next</span> →</button>
+</div>
+<div class="overlay" id="overlay">
+  <div class="modal">
+    <div class="modal-h"><div><span class="back" id="backBtn">← back</span><div class="k" id="mKind">Concept</div><h3 id="mTitle"></h3></div><button class="x" id="mClose">✕</button></div>
+    <div class="modal-body" id="mBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ===================== CONCEPT GLOSSARY ===================== */
+/* syntax inside any text: {{key}} or {{key|label}} -> clickable concept */
+const G = {
+ml:{t:"Machine Learning",u:1,w:"A field of AI where computers learn patterns from data instead of being explicitly programmed with rules.",i:"Traditional programming: rules + data → answers. ML: data + answers → rules. You show the computer examples and it figures out the rule itself.",e:"Instead of hand-writing 500 'if' rules to detect spam, you show the model 10,000 labelled emails and it learns what spam looks like."},
+mitchell:{t:"Mitchell's Definition",u:1,w:"\"A computer program is said to learn from experience E with respect to some class of tasks T and performance measure P, if its performance at tasks in T, as measured by P, improves with experience E.\"",i:"Three ingredients: a Task (what it does), a Performance measure (how we score it), an Experience (the data it learns from). Learning = score goes up as data goes up.",e:"Checkers: T = playing checkers, P = % games won, E = games played against itself."},
+supervised:{t:"Supervised Learning",u:1,w:"Learning from labelled data: every training example comes with the correct answer (x, y). The model learns a mapping x → y.",i:"Like studying with an answer key. You see the question AND the answer, and learn the pattern.",f:"Two types: Regression (y continuous), Classification (y categorical)",e:"Predicting house price from area (regression); spam vs not-spam (classification)."},
+unsupervised:{t:"Unsupervised Learning",u:1,w:"Learning from unlabelled data: only x is given. The model finds hidden structure or patterns on its own.",i:"Like being handed a pile of photos with no captions and sorting them into groups that 'look alike'.",e:"Customer segmentation (clustering), PCA (dimensionality reduction), market-basket analysis (association rules)."},
+rl:{t:"Reinforcement Learning",u:1,w:"An agent learns by interacting with an environment: it takes actions, receives rewards or penalties, and learns a policy that maximises total long-term reward.",i:"Like training a dog: no one tells it the 'correct answer' at each step; it tries things and gets a treat (reward) or nothing. Rewards are often delayed.",f:"Return R = r₀ + γr₁ + γ²r₂ + …   (0 ≤ γ < 1 is the discount factor)",e:"AlphaGo, robots learning to walk, game-playing agents, self-driving cars."},
+agent:{t:"Agent / Environment / State / Action / Reward",u:1,w:"Agent = the learner/decision maker. Environment = the world it acts in. State s = the current situation. Action a = what the agent does. Reward r = a numeric feedback signal after an action.",i:"Video game: you (agent) see the screen (state), press a button (action), score changes (reward), the game is the environment."},
+policy:{t:"Policy (π)",u:1,w:"The agent's strategy: a mapping from states to actions, π(s) → a. RL's goal is to find the optimal policy that maximises cumulative reward.",i:"A rulebook that says 'in this situation, do this'."},
+exploration:{t:"Exploration vs Exploitation",u:1,w:"Exploitation = choose the action you currently believe is best. Exploration = try other actions to discover possibly better ones. RL must balance both.",i:"Do you go to your favourite restaurant again (exploit) or try a new one that might be even better (explore)?"},
+regression:{t:"Regression",u:3,w:"A supervised task where the output y is a continuous numeric value.",i:"Answering 'how much?' or 'how many?'.",e:"House price, temperature, number of book copies sold, salary."},
+classification:{t:"Classification",u:4,w:"A supervised task where the output y is a discrete category/class.",i:"Answering 'which one?' or 'yes/no?'.",e:"Spam/not spam, diabetes type 1/2/gestational, pass/fail, digit 0–9."},
+hypothesis:{t:"Hypothesis & Hypothesis Space",u:1,w:"A hypothesis h is one candidate function mapping inputs to outputs. The hypothesis space H is the set of ALL hypotheses the learning algorithm is allowed to consider.",i:"If you decide to only use straight lines, H = all possible lines y = β₀ + β₁x. Learning = searching H for the best line.",e:"Linear regression's H = all linear functions; decision tree's H = all possible trees."},
+inductivebias:{t:"Inductive Bias",u:1,w:"The set of assumptions a learner uses to predict outputs for inputs it has never seen. Without some bias, generalisation is impossible.",i:"From finite examples, infinitely many functions fit. Bias is the 'tie-breaker' that picks one.",e:"Linear regression assumes linearity; ID3 prefers shorter trees with high-gain attributes near the root (Occam's razor); kNN assumes nearby points share labels."},
+parameter:{t:"Parameter vs Hyperparameter",u:1,w:"Parameters are learned from data during training (weights, β, θ). Hyperparameters are set by you BEFORE training and control the learning process.",i:"Parameters = what the student learns. Hyperparameters = how the teacher sets up the class.",e:"Parameters: β₀, β₁, NN weights. Hyperparameters: learning rate α, k in kNN, λ in ridge, tree depth, number of clusters k."},
+residual:{t:"Residual",u:3,w:"The error for one data point: eᵢ = yᵢ − ŷᵢ (actual minus predicted). Geometrically, the vertical distance from the point to the fitted line.",i:"How far off your prediction was for that specific point. Positive = point above the line."},
+leastsquares:{t:"Least Squares Method",u:3,w:"Choose β₀, β₁ to minimise RSS = Σ(yᵢ − ŷᵢ)². Setting derivatives to zero gives closed-form formulas.",f:"β₁ = Σ(x−x̄)(y−ȳ) / Σ(x−x̄)²\nβ₀ = ȳ − β₁·x̄",i:"We square so that positive and negative errors don't cancel, and big errors are punished more. The line always passes through (x̄, ȳ)."},
+mse:{t:"MSE: Mean Squared Error",u:3,w:"Average of squared errors.",f:"MSE = (1/n) Σ (yᵢ − ŷᵢ)²",i:"Squaring punishes big mistakes heavily: one error of 10 counts as much as 100 errors of 1. Units are y²."},
+mae:{t:"MAE: Mean Absolute Error",u:3,w:"Average of absolute errors.",f:"MAE = (1/n) Σ |yᵢ − ŷᵢ|",i:"'On average, I'm off by this much.' Same units as y, robust to outliers."},
+rmse:{t:"RMSE: Root Mean Squared Error",u:3,w:"Square root of MSE: brings the error back to the same units as y.",f:"RMSE = √MSE"},
+r2:{t:"R² (Coefficient of Determination)",u:3,w:"Proportion of variance in y explained by the model.",f:"R² = 1 − RSS/TSS\nRSS = Σ(y − ŷ)²,  TSS = Σ(y − ȳ)²",i:"Compare your model to the dumbest model: always predicting the mean ȳ. R² = 1 is perfect; R² = 0 means no better than the mean; can be negative on test data.",e:"R² = 0.6 → the model explains 60% of the variation in y."},
+adjr2:{t:"Adjusted R²",u:3,w:"R² penalised for the number of predictors p. Plain R² never decreases when you add a feature, even a useless one.",f:"Adj R² = 1 − (1 − R²)(n − 1)/(n − p − 1)"},
+costfn:{t:"Cost / Loss Function",u:3,w:"A function measuring how wrong the model is over the training data. Training = minimising it.",f:"Linear regression:  J(θ) = (1/2m) Σ (h(xᵢ) − yᵢ)²",i:"The 1/2 is just to make the derivative cleaner (the 2 from the square cancels)."},
+gd:{t:"Gradient Descent",u:3,w:"An iterative optimisation algorithm: repeatedly move parameters in the direction of steepest decrease of the cost function.",f:"θⱼ := θⱼ − α · ∂J/∂θⱼ     (update all θ simultaneously)\nLinear reg:  ∂J/∂θⱼ = (1/m) Σ (h(xᵢ) − yᵢ)·xᵢⱼ",i:"Blindfolded on a hill, you feel the slope under your feet and take a step downhill. Repeat until you're in the valley. α is your step size.",e:"Variants: Batch (all data per step), Stochastic (1 example), Mini-batch (b examples)."},
+lr:{t:"Learning Rate (α)",u:3,w:"Step size in gradient descent: a hyperparameter.",i:"Too small → tiny steps, takes forever. Too large → you overshoot the valley, bounce around, and can diverge (cost increases). Plot J vs iterations to check: it should decrease every iteration."},
+partial:{t:"Partial Derivative",u:3,w:"The derivative of a multi-variable function with respect to ONE variable, treating all others as constants. Written ∂J/∂θ.",i:"How steep is the hill if I move only in the θ₁ direction?",e:"For J = (θ₀ + θ₁x − y)², ∂J/∂θ₁ = 2(θ₀ + θ₁x − y)·x (chain rule)."},
+multireg:{t:"Multiple Linear Regression",u:3,w:"Linear regression with several input features.",f:"ŷ = β₀ + β₁x₁ + β₂x₂ + … + βₚxₚ  =  Xβ\nNormal equation:  β = (XᵀX)⁻¹Xᵀy",i:"βⱼ = average change in y for a one-unit increase in xⱼ, holding all other features constant."},
+polyreg:{t:"Polynomial Regression",u:3,w:"Fits a curve by adding powers of x as features: ŷ = β₀ + β₁x + β₂x² + … + β_d x^d.",i:"It's still LINEAR regression because the model is linear in the parameters β; x² is just treated as a new feature. Higher degree → more flexible → risk of overfitting."},
+overfit:{t:"Overfitting",u:3,w:"The model learns the training data too well, including noise, so it performs great on training data but poorly on unseen data.",i:"A student who memorises past-paper answers word for word but fails when the question is slightly changed.",e:"Fixes: more data, regularisation, fewer features, cross-validation, simpler model, early stopping, pruning (trees), dropout (NN)."},
+underfit:{t:"Underfitting",u:3,w:"The model is too simple to capture the underlying pattern: poor on BOTH training and test data (high bias).",i:"Fitting a straight line to clearly curved data.",e:"Fixes: more features, polynomial terms, a more complex model, less regularisation."},
+biasvar:{t:"Bias-Variance Trade-off",u:3,w:"Expected test error = Bias² + Variance + Irreducible error. Bias = error from wrong/simplistic assumptions. Variance = sensitivity to the particular training set.",i:"Dartboard: High bias = darts tightly grouped but off-centre. High variance = darts scattered all around the centre. Increasing model complexity ↓bias ↑variance; test error is U-shaped.",e:"k=1 kNN: low bias, high variance. Linear model on curved data: high bias, low variance."},
+regularization:{t:"Regularisation",u:3,w:"Adding a penalty on large parameter values to the cost function, to discourage overly complex models and reduce overfitting.",f:"Linear:   J = (1/2m)[Σ(h(x) − y)² + λ Σⱼ θⱼ²]\nLogistic: J = −(1/m)Σ[y log h + (1−y) log(1−h)] + (λ/2m) Σⱼ θⱼ²\n(θ₀ is NOT penalised)",i:"λ is the strength. λ = 0 → no regularisation (may overfit). λ very large → all θ ≈ 0 → model is just a flat line (underfit). Choose λ by cross-validation."},
+ridge:{t:"Ridge Regression (L2)",u:3,w:"Least squares plus an L2 penalty: minimise RSS + λΣβⱼ².",i:"Shrinks all coefficients toward zero but never exactly to zero. Good when many features each have a small effect, or there's multicollinearity."},
+lasso:{t:"Lasso Regression (L1)",u:3,w:"Least squares plus an L1 penalty: minimise RSS + λΣ|βⱼ|.",i:"Can shrink some coefficients EXACTLY to zero → automatic feature selection. Why: the L1 constraint region is a diamond with corners on the axes; the RSS ellipse usually touches it at a corner, where some β = 0."},
+cv:{t:"Cross-Validation",u:3,w:"A technique to estimate how well a model generalises, by repeatedly training on part of the data and testing on the held-out part.",i:"Used to compare models and choose hyperparameters (λ, k, depth) without touching the final test set."},
+holdout:{t:"Hold-out Method",u:3,w:"Split the data once into training (e.g. 70%) and test (30%) sets.",i:"Fast and simple, but the estimate depends heavily on which points land in the test set (high variance), and it wastes data."},
+kfold:{t:"k-Fold Cross-Validation",u:3,w:"Split the data into k equal folds. For each of k rounds, train on k−1 folds and test on the remaining one. Final score = average of the k scores (or total correct / n).",i:"Every point gets tested exactly once. k = 5 or 10 is a good bias-variance compromise.",e:"45 tuples, 5-fold → 5 rounds, each trains on 36 and tests on 9."},
+loocv:{t:"Leave-One-Out CV (LOOCV)",u:3,w:"k-fold with k = n: each round trains on n−1 points and tests on 1.",i:"Low bias (trains on almost all data) but HIGH variance (the n training sets are nearly identical, so the errors are highly correlated) and expensive (n model fits)."},
+minmax:{t:"Min-Max Normalisation",u:2,w:"Rescales a feature to the range [0, 1] (or [a, b]).",f:"x' = (x − min) / (max − min)\nto [a,b]:  x' = a + (x − min)(b − a)/(max − min)",i:"Sensitive to outliers: one huge value squashes all others near 0."},
+zscore:{t:"Z-score Standardisation",u:2,w:"Rescales a feature to mean 0 and standard deviation 1.",f:"x' = (x − μ) / σ",i:"'How many standard deviations from the mean is this value?' More robust to outliers than min-max."},
+scaling:{t:"Feature Scaling",u:2,w:"Bringing all features to comparable ranges.",i:"Needed by distance-based methods (kNN, k-means, SVM), gradient descent (faster convergence), PCA and regularisation. NOT needed by decision trees (they split one feature at a time)."},
+featsel:{t:"Feature Selection",u:2,w:"Choosing a SUBSET of the original features and discarding irrelevant/redundant ones.",i:"Benefits: less overfitting, faster training, better interpretability, beats the curse of dimensionality. Three families: filter, wrapper, embedded."},
+filter:{t:"Filter Methods",u:2,w:"Score each feature using a statistical measure, independent of any model, and keep the top-scoring ones.",e:"Correlation coefficient, chi-square, information gain / mutual information, variance threshold, ANOVA F-test.",i:"✅ Fast, model-agnostic. ❌ Disadvantage: evaluates features individually, so it ignores feature interactions and the actual model; may keep redundant features."},
+wrapper:{t:"Wrapper Methods",u:2,w:"Evaluate SUBSETS of features by actually training a model and measuring its performance.",e:"Forward selection, backward elimination, recursive feature elimination (RFE), exhaustive best subset (2ᵖ models).",i:"✅ Accurate, captures interactions. ❌ Computationally expensive, risk of overfitting."},
+embedded:{t:"Embedded Methods",u:2,w:"Feature selection happens as part of model training.",e:"Lasso (L1) zeroes out coefficients; decision-tree feature importance.",i:"A balance between filter speed and wrapper accuracy."},
+featext:{t:"Feature Extraction",u:2,w:"Creating NEW features by combining/transforming the original ones (vs selection, which keeps a subset).",e:"PCA creates principal components as linear combinations of all original features."},
+cartesian:{t:"Cartesian Product (Feature Construction)",u:2,w:"Building a new feature whose values are all combinations (pairs) of values from two existing features. Size = |A| × |B|.",i:"Advantage: captures INTERACTIONS between features (e.g. 'high income AND clerk' may behave differently). Disadvantage: the number of values explodes → sparse data, curse of dimensionality."},
+cursedim:{t:"Curse of Dimensionality",u:2,w:"As the number of features grows, data becomes extremely sparse, distances become less meaningful, and you need exponentially more data.",i:"With few samples and many features, the model can always find spurious patterns → overfitting. In high dimensions, every point is roughly equally far from every other (bad for kNN)."},
+pca:{t:"PCA: Principal Component Analysis",u:2,w:"An unsupervised dimensionality-reduction technique that finds new orthogonal axes (principal components) along which the data varies the most, then keeps only the top few.",f:"1. Standardise / mean-centre the data\n2. Covariance matrix C\n3. Eigenvalues & eigenvectors of C\n4. Sort by eigenvalue (descending)\n5. Choose top k (by % variance explained)\n6. Project: Z = X_centred · V_k",i:"Rotate your view of the data cloud to look at it from its widest angle. PC1 = direction of max spread; PC2 ⊥ PC1 with the next most spread… Drop the thin directions → fewer dimensions, little info lost."},
+covariance:{t:"Covariance & Covariance Matrix",u:2,w:"cov(x,y) measures how two variables vary together. The covariance matrix holds the variances on the diagonal and covariances off the diagonal.",f:"cov(x,y) = Σ(x − x̄)(y − ȳ) / (n − 1)\nC = [[var(x₁), cov(x₁,x₂)], [cov(x₂,x₁), var(x₂)]]",i:"Positive → they increase together; negative → one up, other down; ≈ 0 → no linear relation."},
+eigen:{t:"Eigenvalues & Eigenvectors",u:2,w:"For a square matrix C, a non-zero vector v is an eigenvector if Cv = λv; λ is its eigenvalue. Find λ by solving det(C − λI) = 0.",i:"An eigenvector is a direction the matrix only stretches (doesn't rotate). In PCA, eigenvectors of the covariance matrix = principal directions; eigenvalues = variance along them.",f:"2×2: λ² − (a + d)λ + (ad − bc) = 0"},
+pve:{t:"Proportion of Variance Explained (PVE)",u:2,w:"How much of the total variance a principal component captures.",f:"PVE(PCⱼ) = λⱼ / Σλ",i:"Keep enough PCs to reach ~90–95% cumulative PVE, or use the elbow of the scree plot."},
+confusion:{t:"Confusion Matrix",u:4,w:"A table comparing actual vs predicted classes.",f:"              Pred +    Pred −\nActual +       TP        FN\nActual −       FP        TN",i:"TP = correctly caught positives. FN = missed positives (Type II error). FP = false alarms (Type I error). TN = correctly rejected negatives. ⚠ Always check whether rows are actual or predicted!"},
+accuracy:{t:"Accuracy",u:4,w:"Fraction of all predictions that are correct.",f:"Accuracy = (TP + TN) / (TP + TN + FP + FN)",i:"Misleading for imbalanced data: if 99% of emails are not spam, always predicting 'not spam' gives 99% accuracy but catches zero spam."},
+precision:{t:"Precision",u:4,w:"Of everything predicted positive, how much was actually positive?",f:"Precision = TP / (TP + FP)",i:"'When the model shouts positive, can I trust it?' Important when false positives are costly (spam filter binning real mail)."},
+recall:{t:"Recall / Sensitivity / TPR",u:4,w:"Of all actual positives, how many did the model catch?",f:"Recall = TPR = TP / (TP + FN)",i:"'Did we miss any?' Important when false negatives are costly (cancer screening, Covid tests)."},
+specificity:{t:"Specificity / TNR",u:4,w:"Of all actual negatives, how many were correctly identified?",f:"Specificity = TN / (TN + FP)"},
+fpr:{t:"False Positive Rate (FPR)",u:4,w:"Of all actual negatives, how many were wrongly flagged positive?",f:"FPR = FP / (FP + TN) = 1 − Specificity",i:"The x-axis of the ROC curve."},
+f1:{t:"F1-Score",u:4,w:"Harmonic mean of precision and recall: a single number balancing both.",f:"F1 = 2·P·R / (P + R)",i:"The harmonic mean is dragged down by the smaller value, so F1 is high only if BOTH precision and recall are high."},
+jaccard:{t:"Jaccard Index",u:4,w:"Similarity between two sets: size of the intersection divided by size of the union.",f:"J(A,B) = |A ∩ B| / |A ∪ B|\nFor a classifier (positive class): J = TP / (TP + FP + FN)",i:"1 = perfect overlap, 0 = no overlap. Some textbooks treat the label vectors as sets of (index,label) pairs: J = matches / (n + n − matches)."},
+knn:{t:"k-Nearest Neighbours (kNN)",u:4,w:"An instance-based classifier: to classify a new point, find the k closest training points and take a majority vote (or the mean, for regression).",i:"'Tell me who your neighbours are and I'll tell you who you are.' No training phase at all: a lazy learner that just stores data. Needs scaled features. Small k → noisy/overfit; large k → oversmooth/underfit. Use odd k for binary problems to avoid ties."},
+lazy:{t:"Lazy vs Eager Learner",u:4,w:"A lazy learner (kNN) does no work at training time and defers all computation to prediction time. An eager learner (decision tree, logistic regression) builds a model upfront.",i:"Lazy: fast training, slow prediction O(n·d) per query."},
+euclidean:{t:"Euclidean Distance (L2)",u:5,w:"Straight-line distance.",f:"d(x,y) = √Σ(xᵢ − yᵢ)²",e:"(1,2) to (4,6): √(9 + 16) = 5"},
+manhattan:{t:"Manhattan Distance (L1)",u:5,w:"Sum of absolute differences: distance walking along a city grid.",f:"d(x,y) = Σ|xᵢ − yᵢ|",e:"(1,2) to (4,6): 3 + 4 = 7"},
+chebyshev:{t:"Chebyshev Distance (L∞)",u:5,w:"The largest single coordinate difference.",f:"d(x,y) = max |xᵢ − yᵢ|",e:"(1,2) to (4,6): max(3,4) = 4. Like a king moving on a chessboard."},
+minkowski:{t:"Minkowski Distance (Lp)",u:5,w:"Generalisation of distances.",f:"d(x,y) = (Σ|xᵢ − yᵢ|ᵖ)^(1/p)\np=1 Manhattan, p=2 Euclidean, p→∞ Chebyshev"},
+dtree:{t:"Decision Tree",u:4,w:"A flowchart-like model: internal nodes test an attribute, branches are outcomes of the test, leaves hold class labels.",i:"Like the game '20 questions'. Learning = choosing which question to ask at each node: pick the one that makes the child groups purest. Interpretable, needs no scaling, but overfits easily → pruning."},
+entropy:{t:"Entropy",u:4,w:"A measure of impurity/uncertainty in a set of examples.",f:"Entropy(S) = −Σ pᵢ log₂ pᵢ\nlog₂x = ln x / 0.6931",i:"0 = pure (all one class, no surprise). 1 = maximum for 2 classes (50/50, coin flip). Handy values: E(9+,5−) = 0.940, E(3+,2−) = 0.971, E(4+,1−) = 0.722, E(2+,1−) = 0.918, E(3+,1−) = 0.811."},
+infogain:{t:"Information Gain",u:4,w:"The reduction in entropy achieved by splitting on an attribute.",f:"Gain(S, A) = Entropy(S) − Σᵥ (|Sᵥ|/|S|) · Entropy(Sᵥ)",i:"Entropy before the split minus the weighted-average entropy after. ID3 picks the attribute with the HIGHEST gain. Bias: favours attributes with many values → C4.5 uses gain ratio."},
+id3:{t:"ID3 Algorithm",u:4,w:"Top-down greedy algorithm to build a decision tree using information gain.",f:"1. If all examples same class → leaf\n2. If no attributes left → leaf (majority class)\n3. A ← attribute with highest Gain\n4. For each value v of A: branch, recurse on Sᵥ (without A)",i:"Greedy hill-climbing with no backtracking. Inductive bias: prefers shorter trees with high-gain attributes near the root."},
+gini:{t:"Gini Index",u:4,w:"Alternative impurity measure used by CART.",f:"Gini = 1 − Σ pᵢ²",i:"0 = pure, 0.5 = max for 2 classes. No logarithm, so faster to compute than entropy."},
+bayes:{t:"Bayes' Theorem",u:4,w:"Updates the probability of a hypothesis given evidence.",f:"P(h | D) = P(D | h) · P(h) / P(D)\nposterior = likelihood × prior / evidence",i:"Start with a belief (prior), see evidence, update it (posterior). MAP hypothesis = argmax P(D|h)P(h); P(D) can be ignored since it's the same for all h."},
+prior:{t:"Prior, Likelihood, Posterior",u:4,w:"Prior P(h): belief before seeing data. Likelihood P(D|h): how probable the data is if h is true. Posterior P(h|D): updated belief after the data.",e:"Car theft: prior P(Yes) = 5/10; likelihood P(Red|Yes) = 3/5."},
+naivebayes:{t:"Naive Bayes Classifier",u:4,w:"A probabilistic classifier applying Bayes' theorem with the 'naive' assumption that features are conditionally independent given the class.",f:"c_NB = argmax_c  P(c) · Π P(xᵢ | c)",i:"'Naive' because features are rarely truly independent, but it works surprisingly well (spam filtering, text classification). Fast, needs little data."},
+laplace:{t:"Laplace Smoothing (Zero-Frequency Problem)",u:4,w:"If a feature value never occurs with a class in training, P(xᵢ|c) = 0 and the whole product becomes 0. Laplace (add-1) smoothing fixes this.",f:"P(xᵢ | c) = (count + 1) / (n_c + k)\nk = number of possible values of that feature"},
+sigmoid:{t:"Sigmoid Function",u:4,w:"Squashes any real number into (0, 1).",f:"σ(z) = 1 / (1 + e⁻ᶻ)\nσ'(z) = σ(z)·(1 − σ(z))\nσ(0) = 0.5",i:"S-shaped curve. Large positive z → ≈1, large negative z → ≈0. Used in logistic regression and as a neuron activation. Bipolar sigmoid: (1 − e⁻ᶻ)/(1 + e⁻ᶻ), range (−1, 1)."},
+logistic:{t:"Logistic Regression",u:4,w:"A classification algorithm that models P(y=1|x) by passing a linear combination through the sigmoid.",f:"h(x) = σ(θ₀ + θ₁x₁ + … + θₙxₙ)\nPredict 1 if h(x) ≥ 0.5  ⇔  θᵀx ≥ 0",i:"Despite the name, it's for CLASSIFICATION. The decision boundary θᵀx = 0 is linear. Linear in the log-odds: log(p/(1−p)) = θᵀx."},
+logloss:{t:"Log-Loss / Cross-Entropy Cost",u:4,w:"The cost function for logistic regression.",f:"J(θ) = −(1/m) Σ [ yᵢ log h(xᵢ) + (1 − yᵢ) log(1 − h(xᵢ)) ]\nGradient: ∂J/∂θⱼ = (1/m) Σ (h(xᵢ) − yᵢ)·xᵢⱼ",i:"If y=1 and h→0, cost → ∞ (confidently wrong = huge penalty). MSE isn't used because with the sigmoid it is NON-CONVEX (many local minima); log-loss is convex."},
+odds:{t:"Odds & Log-Odds",u:4,w:"Odds = p/(1−p). Log-odds (logit) = log(p/(1−p)).",i:"p = 0.8 → odds = 4 ('4 to 1'). In logistic regression, a one-unit increase in xⱼ multiplies the odds by e^θⱼ."},
+perceptron:{t:"Perceptron",u:4,w:"The simplest artificial neuron: weighted sum of inputs plus bias, passed through a step function.",f:"o = 1 if w₁x₁ + … + wₙxₙ + b > 0, else 0\nLearning rule:  wᵢ ← wᵢ + η(t − o)xᵢ",i:"It draws a single straight line (hyperplane) to separate classes. Converges if the data is linearly separable (perceptron convergence theorem)."},
+linsep:{t:"Linear Separability",u:4,w:"A dataset is linearly separable if a single straight line (hyperplane in higher dimensions) can perfectly separate the classes.",e:"AND, OR, NAND, NOR: separable. XOR: NOT separable."},
+xor:{t:"The XOR Problem",u:4,w:"XOR outputs 1 when exactly one input is 1: (0,0)→0, (0,1)→1, (1,0)→1, (1,1)→0. Its positive points sit on opposite corners, so no single line separates them.",i:"This limitation (Minsky & Papert, 1969) showed single perceptrons are weak → multilayer networks with hidden layers are needed. XOR = AND(OR, NAND)."},
+mlp:{t:"Multilayer Perceptron (MLP)",u:4,w:"A neural network with an input layer, one or more hidden layers, and an output layer, using non-linear activations.",i:"Hidden layers learn intermediate features. With non-linear activations, even one hidden layer can approximate any continuous function (universal approximation theorem). Without non-linearity, stacked layers collapse into one linear layer."},
+activation:{t:"Activation Function",u:4,w:"A function applied to a neuron's weighted sum to introduce non-linearity.",f:"Step:     1 if z > 0 else 0\nSigmoid:  1/(1 + e⁻ᶻ)       (0,1)\nTanh:     (eᶻ − e⁻ᶻ)/(eᶻ + e⁻ᶻ)  (−1,1)\nReLU:     max(0, z)\nSoftmax:  e^zᵢ / Σ e^zⱼ   (multi-class output)",i:"Sigmoid/tanh cause vanishing gradients in deep nets; ReLU fixes this. The step function isn't differentiable, so it can't be used with backprop."},
+forward:{t:"Forward Pass",u:4,w:"Computing the network output layer by layer: for each neuron, net = Σwᵢxᵢ + b, then output = f(net).",i:"Information flows input → hidden → output. Each layer's outputs are the next layer's inputs."},
+backprop:{t:"Backpropagation",u:4,w:"The algorithm for training MLPs: gradient descent where the chain rule propagates the error backward from the output layer to compute every weight's gradient.",f:"Output unit k:  δₖ = oₖ(1 − oₖ)(tₖ − oₖ)\nHidden unit h:  δₕ = oₕ(1 − oₕ) Σₖ wₖₕ δₖ\nUpdate:         wⱼᵢ ← wⱼᵢ + η · δⱼ · xⱼᵢ",i:"1) Forward pass → outputs. 2) Compute the output error. 3) Send 'blame' backward: each hidden unit is blamed in proportion to its weights into the erroneous outputs. 4) Update all weights. Repeat for many epochs."},
+svm:{t:"Support Vector Machine (SVM)",u:4,w:"A classifier that finds the hyperplane separating the classes with the MAXIMUM margin.",f:"Hyperplane: w·x + b = 0\nMargin width = 2/‖w‖\nmin ½‖w‖²  s.t.  yᵢ(w·xᵢ + b) ≥ 1",i:"Many lines separate the data. SVM picks the one with the widest 'street' between the classes: more robust, better generalisation."},
+supportvec:{t:"Support Vectors",u:4,w:"The training points closest to the decision boundary, lying exactly on the margin planes (w·x + b = ±1). They alone determine the hyperplane.",i:"Remove any other point and the boundary doesn't change. Remove a support vector and it might."},
+margin:{t:"Margin / Marginal Distance",u:4,w:"The perpendicular distance between the two margin planes w·x + b = +1 and w·x + b = −1. Equal to 2/‖w‖.",i:"Why 2/‖w‖: the distance from a point to the hyperplane is |w·x + b|/‖w‖. Support vectors have |w·x + b| = 1, so each side is 1/‖w‖; total 2/‖w‖. Maximising the margin ⇔ minimising ‖w‖."},
+softmargin:{t:"Soft Margin & Parameter C",u:4,w:"Allows some points to violate the margin (or be misclassified) using slack variables ξᵢ ≥ 0.",f:"min ½‖w‖² + C Σξᵢ   s.t.  yᵢ(w·xᵢ + b) ≥ 1 − ξᵢ",i:"Large C = heavy penalty on violations → narrow margin, low bias, high variance. Small C = wide margin, tolerates errors, more bias. (ISLR defines a budget C the opposite way.)"},
+kernel:{t:"Kernel Trick",u:4,w:"Implicitly maps data into a higher-dimensional space where it becomes linearly separable, by replacing dot products xᵢ·xⱼ with a kernel K(xᵢ, xⱼ), without ever computing the mapping.",f:"Linear:     K = xᵢ·xⱼ\nPolynomial: K = (1 + xᵢ·xⱼ)^d\nRBF:        K = exp(−γ‖xᵢ − xⱼ‖²)",e:"1D points −2(+), −1(−), 1(−), 2(+) aren't separable; map x → (x, x²) and a horizontal line separates them."},
+ovo:{t:"Multi-class SVM: OvO / OvA",u:4,w:"One-vs-One: train a classifier for every pair of classes, K(K−1)/2 in total, and take a majority vote. One-vs-All (Rest): K classifiers, each class vs all others; pick the one with the largest w·x + b."},
+clustering:{t:"Clustering",u:5,w:"Unsupervised grouping of data so that points in the same cluster are similar (high intra-cluster similarity) and points in different clusters are dissimilar (low inter-cluster similarity).",i:"Different from classification: there are no labels; the groups are discovered."},
+clusterapproach:{t:"Approaches to Clustering",u:5,w:"Partitioning (k-means, k-medoids): flat split into k groups. Hierarchical (agglomerative/divisive): tree of nested clusters. Density-based (DBSCAN): dense regions are clusters, sparse points are noise; finds arbitrary shapes. Grid-based (STING). Model-based (Gaussian Mixture Models + EM)."},
+kmeans:{t:"K-Means Clustering",u:5,w:"Partitions data into k clusters by minimising the within-cluster sum of squared distances to the centroids.",f:"1. Choose k initial centroids\n2. Assign each point to its nearest centroid\n3. Recompute each centroid = mean of its points\n4. Repeat 2–3 until assignments don't change\nObjective: Σₖ Σ_{x∈Cₖ} ‖x − μₖ‖²",i:"Always converges, but possibly to a LOCAL optimum depending on initialisation. Needs k in advance, assumes spherical clusters, sensitive to outliers and scaling. Fixes: k-means++, multiple restarts, k-medoids."},
+centroid:{t:"Centroid",u:5,w:"The mean point of a cluster: average each coordinate over all points in the cluster.",e:"Points (2,4), (4,6), (6,8) → centroid ((2+4+6)/3, (4+6+8)/3) = (4, 6)."},
+elbow:{t:"Elbow Method / Silhouette",u:5,w:"Elbow: plot WCSS against k; choose the k where the curve bends (adding more clusters stops helping much). Silhouette s = (b − a)/max(a, b), in [−1, 1]; higher is better (a = mean intra-cluster distance, b = mean distance to the nearest other cluster)."},
+hier:{t:"Hierarchical Clustering",u:5,w:"Builds a hierarchy of clusters. Agglomerative (bottom-up): start with each point as its own cluster and repeatedly merge the two closest. Divisive (top-down): start with one cluster and split recursively.",i:"No need to choose k beforehand: build the dendrogram and cut it at any height. Deterministic, but O(n²) memory, so it doesn't scale to huge data."},
+linkage:{t:"Linkage Criteria",u:5,w:"How to measure the distance between two CLUSTERS.",f:"Single:   min distance between any two points (one from each)\nComplete: max distance between any two points\nAverage:  mean of all pairwise distances\nCentroid: distance between centroids",i:"Single → chaining effect (long, stringy clusters). Complete → compact, roughly equal-sized clusters, sensitive to outliers. Average is a compromise."},
+dendrogram:{t:"Dendrogram",u:5,w:"A tree diagram showing the order and height (distance) at which clusters were merged in hierarchical clustering.",i:"The y-axis is the merge distance. Cut horizontally at height h → the number of vertical lines you cross = the number of clusters. Similarity is judged by merge HEIGHT, not by horizontal closeness."},
+gradstep:{t:"One GD Iteration (recipe)",u:3,w:"Compute predictions with the current θ → compute errors (h − y) → compute the gradients (the average of the errors, and the average of error × x) → θ_new = θ − α × gradient. Update ALL θ using the OLD values (simultaneous update)."}
+};
+const UNIT_COL={1:"var(--b1)",2:"var(--b3)",3:"var(--b2)",4:"var(--b4)",5:"var(--b5)"};
+
+/* ===================== QUESTIONS ===================== */
+const BLOCKS=[
+ {n:1,t:"Foundations",u:"Unit 1",col:"var(--b1)",time:"20 min"},
+ {n:2,t:"Regression",u:"Unit 3",col:"var(--b2)",time:"50 min"},
+ {n:3,t:"Preprocessing + PCA",u:"Unit 2",col:"var(--b3)",time:"30 min"},
+ {n:4,t:"Classification",u:"Unit 4",col:"var(--b4)",time:"95 min"},
+ {n:5,t:"Clustering",u:"Unit 5",col:"var(--b5)",time:"35 min"}
+];
+const MUST=[2,7,11,15,22,23,25,28,31,33,34,35,37,42,44];
+
+const Q=[
+/* ---------------- BLOCK 1 ---------------- */
+{b:1,title:"Mitchell's definition & the spam filter",pyq:"",
+q:`State Mitchell's definition of {{ml|machine learning}}. Identify <b>T</b>, <b>P</b> and <b>E</b> for a spam filter.`,
+hint:`Ask yourself: what is the system <i>doing</i>, how would you <i>score</i> it, and what <i>data</i> does it learn from?`,
+steps:[
+["The definition (write it word for word)",`{{mitchell|Mitchell}}: <i>"A computer program is said to <b>learn</b> from experience <b class=p>E</b> with respect to some class of tasks <b class=p>T</b> and performance measure <b class=p>P</b>, if its performance at tasks in T, as measured by P, improves with experience E."</i>`],
+["Unpack it",`Three ingredients: a <b>Task</b> (what the program does), a <b>Performance measure</b> (a number that scores it), and <b>Experience</b> (the data it learns from). "Learning" just means the score goes up as it sees more data.`],
+["Apply it to the spam filter",`<table><tr><th>Symbol</th><th>Spam filter</th></tr><tr><td>T</td><td class=l>Classifying incoming emails as <b>spam</b> or <b>not spam</b> (a {{classification}} task)</td></tr><tr><td>P</td><td class=l>Percentage of emails correctly classified ({{accuracy}}), or {{precision}}/{{recall}} on spam</td></tr><tr><td>E</td><td class=l>A database of past emails <b>labelled</b> by users as spam / not spam</td></tr></table>`]
+],
+ans:`Definition as above. T = classify emails as spam/not spam; P = % correctly classified; E = a set of human-labelled emails.`,
+tip:`A bonus example earns easy marks. Checkers: T = playing checkers, P = % of games won, E = games played against itself.`},
+
+{b:1,title:"Supervised vs Unsupervised vs Reinforcement",pyq:"2019, 2023",
+q:`Differentiate {{supervised|supervised}}, {{unsupervised|unsupervised}} and {{rl|reinforcement}} learning in a table, with an example of each.`,
+hint:`Think about what kind of feedback each one gets: the full answer, no answer, or just a score.`,
+steps:[
+["Core idea of each",`<ul class=b><li><b>Supervised</b>: learns from <b>labelled</b> pairs (x, y), like studying with an answer key.</li><li><b>Unsupervised</b>: only x, <b>no labels</b>; it finds hidden structure.</li><li><b>Reinforcement</b>: an {{agent}} acts in an environment and learns from <b>rewards</b> (trial and error).</li></ul>`],
+["The comparison table (draw this in the exam)",`<table><tr><th></th><th>Supervised</th><th>Unsupervised</th><th>Reinforcement</th></tr>
+<tr><td class=l><b>Data</b></td><td class=l>Labelled (x, y)</td><td class=l>Unlabelled x</td><td class=l>States, actions, rewards</td></tr>
+<tr><td class=l><b>Feedback</b></td><td class=l>Correct answer for every input</td><td class=l>None</td><td class=l>Delayed scalar reward</td></tr>
+<tr><td class=l><b>Goal</b></td><td class=l>Predict y for new x</td><td class=l>Discover groups/patterns</td><td class=l>Learn a {{policy}} maximising total reward</td></tr>
+<tr><td class=l><b>Tasks</b></td><td class=l>{{regression|Regression}}, {{classification}}</td><td class=l>{{clustering|Clustering}}, {{pca|PCA}}, association</td><td class=l>Control, game playing</td></tr>
+<tr><td class=l><b>Algorithms</b></td><td class=l>Linear/logistic reg., {{dtree|trees}}, {{svm|SVM}}, {{knn|kNN}}</td><td class=l>{{kmeans|k-means}}, hierarchical, PCA</td><td class=l>Q-learning</td></tr>
+<tr><td class=l><b>Example</b></td><td class=l>Spam detection, house price</td><td class=l>Customer segmentation</td><td class=l>AlphaGo, robot walking</td></tr></table>`]
+],
+ans:`The table above. Key line: supervised = learning with labels, unsupervised = finding structure without labels, RL = learning from rewards through interaction.`,
+tip:`For 6 marks, add one line on RL's special issues: delayed reward (the credit assignment problem) and {{exploration|exploration vs exploitation}}.`},
+
+{b:1,title:"Classification or Regression?",pyq:"2023",
+q:`Classification or regression? (i) A publishing house predicting the <b>number of copies</b> a book will sell, from the author's popularity rating and the success index of their previous books. (ii) A model identifying the <b>type of diabetes</b> (type 1, type 2, gestational) from blood-test reports. Justify both.`,
+hint:`Is the output a number on a continuous scale, or one of a fixed set of categories?`,
+steps:[
+["The rule",`{{regression|Regression}} → the output is a <b>continuous numeric</b> value ("how much?"). {{classification|Classification}} → the output is a <b>discrete category</b> ("which one?").`],
+["(i) Book copies",`The output (number of copies sold) is a <b>numeric quantity</b> that can take a wide range of values. So it's <b class=g>Regression</b>. The inputs (popularity rating, success index, one other variable) make it a <b>multiple</b> regression: ŷ = β₀ + β₁x₁ + β₂x₂ + β₃x₃.`],
+["(ii) Diabetes type",`The output is one of <b>3 fixed categories</b>: type 1, type 2 or gestational. So it's <b class=g>Classification</b>, and specifically <b>multi-class</b> classification because there are more than 2 classes.`]
+],
+ans:`(i) Regression: a continuous numeric output. (ii) Multi-class classification: the output is one of 3 discrete labels.`,
+tip:`The magic word in your justification is "continuous vs discrete/categorical". Always name the output variable explicitly.`},
+
+{b:1,title:"Hypothesis space, inductive bias, parameters",pyq:"2023",
+q:`Define {{hypothesis|hypothesis space}} and {{inductivebias|inductive bias}}. What's the difference between a {{parameter|parameter and a hyperparameter}}?`,
+hint:`If a learner could choose ANY function at all, could it ever generalise from finite data?`,
+steps:[
+["Hypothesis & hypothesis space",`A <b>hypothesis</b> h is one candidate function mapping inputs to outputs. The <b>hypothesis space H</b> is the set of <b>all</b> hypotheses the algorithm is allowed to consider. Learning = <b>searching H</b> for the h that best fits the training data.<br><br>Example: in linear regression, H = all lines y = β₀ + β₁x. In ID3, H = all possible decision trees over the attributes.`],
+["Inductive bias",`The set of <b>assumptions</b> a learner makes so it can predict outputs for inputs it has <b>never seen</b>. Infinitely many functions fit the training data perfectly; the bias is what makes the learner prefer one.<br><br>Examples: linear regression assumes the relationship is <b>linear</b>. {{id3|ID3}} prefers <b>shorter trees</b> with high-gain attributes near the root (Occam's razor). {{knn|kNN}} assumes <b>nearby points have similar labels</b>.<br>Without inductive bias, a learner can only memorise; it can't generalise.`],
+["Parameter vs hyperparameter",`<table><tr><th></th><th>Parameter</th><th>Hyperparameter</th></tr><tr><td class=l>Set by</td><td class=l>Learned from data during training</td><td class=l>Chosen by you <b>before</b> training</td></tr><tr><td class=l>Examples</td><td class=l>β₀, β₁, θ, neural-network weights, SVM's w and b</td><td class=l>{{lr|Learning rate α}}, k in kNN, λ in {{ridge|ridge}}, tree depth, k in k-means</td></tr><tr><td class=l>Tuned by</td><td class=l>Gradient descent / closed form</td><td class=l>{{cv|Cross-validation}}</td></tr></table>`]
+],
+ans:`H = the set of all candidate functions the learner can pick from. Inductive bias = the assumptions used to generalise beyond the training data. Parameters are learned; hyperparameters are set beforehand.`},
+
+{b:1,title:"Reinforcement learning, explained",pyq:"",
+q:`Explain {{rl|reinforcement learning}} using agent, state, action, reward and policy. What is {{exploration|exploration vs exploitation}}?`,
+hint:`Picture a video game.`,
+steps:[
+["The loop",`At each time step the {{agent|agent}} observes the current <b>state s</b>, picks an <b>action a</b>, and the <b>environment</b> returns a <b>reward r</b> and a new state s′. This repeats.<svg class=diag width="460" height="120" viewBox="0 0 460 120"><rect x="20" y="35" width="120" height="50" rx="12" fill="#1c2133" stroke="#7c6cff"/><text x="80" y="65" fill="#e6e8f0" text-anchor="middle" font-size="15" font-family="Inter">Agent</text><rect x="320" y="35" width="120" height="50" rx="12" fill="#1c2133" stroke="#22d3ee"/><text x="380" y="65" fill="#e6e8f0" text-anchor="middle" font-size="15" font-family="Inter">Environment</text><path d="M140 48 L320 48" stroke="#7c6cff" stroke-width="2" marker-end="url(#a)"/><text x="230" y="40" fill="#a5b4fc" text-anchor="middle" font-size="13" font-family="Inter">action a</text><path d="M320 74 L140 74" stroke="#22d3ee" stroke-width="2" marker-end="url(#a)"/><text x="230" y="96" fill="#67e8f9" text-anchor="middle" font-size="13" font-family="Inter">state s′, reward r</text><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#8b91a8"/></marker></defs></svg>`],
+["The goal",`Learn a {{policy|policy π(s) → a}} that maximises the <b>cumulative discounted reward</b>: <span class=f>R = r₀ + γr₁ + γ²r₂ + …</span>, where 0 ≤ γ < 1 makes future rewards count a little less.<br>Unlike supervised learning, nobody tells the agent the correct action. Rewards are often <b>delayed</b> (in chess you only find out at the end whether you won), which creates the <b>credit assignment problem</b>: which earlier move deserves the credit?`],
+["Exploration vs exploitation",`<b>Exploit</b>: take the action you currently believe is best. <b>Explore</b>: try other actions that might turn out better. Pure exploitation can get stuck on a mediocre strategy; pure exploration never cashes in. A common balance is ε-greedy: explore with a small probability ε.<br>Analogy: your favourite restaurant vs trying a new one.`],
+["Examples",`Game playing (AlphaGo, Atari), robot locomotion, self-driving cars, elevator scheduling, recommendation systems.`]
+],
+ans:`An agent observes a state, takes an action, gets a reward and a new state, and learns a policy maximising long-term reward. Exploration = try new actions; exploitation = use the best known one.`},
+
+/* ---------------- BLOCK 2 ---------------- */
+{b:2,title:"Residuals & least squares formulas",pyq:"",
+q:`What is a {{residual}}? Why do we minimise the sum of <i>squared</i> residuals? Write the formulas for β₁ and β₀.`,
+hint:`What would happen if you just added up the residuals: +5 and −5?`,
+steps:[
+["Residual",`For a point (xᵢ, yᵢ) and the fitted line ŷ = β₀ + β₁x, the residual is <span class=f>eᵢ = yᵢ − ŷᵢ</span>: the vertical distance from the point to the line. Positive means the point is above the line.`],
+["Why square?",`<ul class=b><li>The plain sum Σeᵢ lets <b>positive and negative errors cancel</b>: a terrible line could have Σe = 0.</li><li>Squaring makes every error positive and <b>punishes big errors more</b>.</li><li>The squared function is smooth and differentiable, so setting derivatives to zero gives a <b>closed-form</b> solution.</li></ul>We minimise <span class=f>RSS = Σ(yᵢ − β₀ − β₁xᵢ)²</span>. This is the {{leastsquares|least squares method}}.`],
+["The formulas",`Setting ∂RSS/∂β₀ = 0 and ∂RSS/∂β₁ = 0:<span class=fb>β₁ = Σ(xᵢ − x̄)(yᵢ − ȳ) / Σ(xᵢ − x̄)²
+β₀ = ȳ − β₁·x̄</span>Equivalent shortcut form: <span class=f>β₁ = (nΣxy − ΣxΣy) / (nΣx² − (Σx)²)</span>. Note: the line always passes through (x̄, ȳ).`]
+],
+ans:`eᵢ = yᵢ − ŷᵢ. We square to stop cancellation and to penalise large errors. β₁ = Σ(x−x̄)(y−ȳ)/Σ(x−x̄)², β₀ = ȳ − β₁x̄.`},
+
+{b:2,title:"Fit a line + compute MSE, MAE, R²",pyq:"",must:1,
+q:`Fit a least-squares line to <b>x = [1, 2, 3, 4, 5]</b>, <b>y = [2, 4, 5, 4, 5]</b>. Predict y at x = 6. Then compute {{mse|MSE}}, {{mae|MAE}} and {{r2|R²}}.`,
+hint:`Make a table with columns x, y, x−x̄, y−ȳ, their product, and (x−x̄)².`,
+steps:[
+["Means",`x̄ = 15/5 = <b>3</b>, ȳ = 20/5 = <b>4</b>`],
+["Build the table",`<table><tr><th>x</th><th>y</th><th>x−x̄</th><th>y−ȳ</th><th>(x−x̄)(y−ȳ)</th><th>(x−x̄)²</th></tr><tr><td>1</td><td>2</td><td>−2</td><td>−2</td><td>4</td><td>4</td></tr><tr><td>2</td><td>4</td><td>−1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>3</td><td>5</td><td>0</td><td>1</td><td>0</td><td>0</td></tr><tr><td>4</td><td>4</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td>5</td><td>5</td><td>2</td><td>1</td><td>2</td><td>4</td></tr><tr class=hl><td colspan=4>Σ</td><td><b>6</b></td><td><b>10</b></td></tr></table>`],
+["Coefficients",`<span class=fb>β₁ = 6 / 10 = 0.6
+β₀ = 4 − 0.6 × 3 = 2.2
+ŷ = 2.2 + 0.6x       →   at x = 6:  ŷ = 2.2 + 3.6 = 5.8</span>`],
+["Predictions & residuals",`<table><tr><th>x</th><th>y</th><th>ŷ</th><th>e = y−ŷ</th><th>|e|</th><th>e²</th><th>(y−ȳ)²</th></tr><tr><td>1</td><td>2</td><td>2.8</td><td>−0.8</td><td>0.8</td><td>0.64</td><td>4</td></tr><tr><td>2</td><td>4</td><td>3.4</td><td>0.6</td><td>0.6</td><td>0.36</td><td>0</td></tr><tr><td>3</td><td>5</td><td>4.0</td><td>1.0</td><td>1.0</td><td>1.00</td><td>1</td></tr><tr><td>4</td><td>4</td><td>4.6</td><td>−0.6</td><td>0.6</td><td>0.36</td><td>0</td></tr><tr><td>5</td><td>5</td><td>5.2</td><td>−0.2</td><td>0.2</td><td>0.04</td><td>1</td></tr><tr class=hl><td colspan=4>Σ</td><td><b>3.2</b></td><td><b>2.4</b> (RSS)</td><td><b>6</b> (TSS)</td></tr></table>`],
+["Metrics",`<span class=fb>MSE  = RSS/n = 2.4/5      = 0.48
+RMSE = √0.48              = 0.693
+MAE  = 3.2/5              = 0.64
+R²   = 1 − RSS/TSS = 1 − 2.4/6 = 0.60</span>Interpretation: the model explains <b>60%</b> of the variation in y.`]
+],
+ans:`ŷ = 2.2 + 0.6x; ŷ(6) = 5.8; MSE = 0.48, RMSE = 0.693, MAE = 0.64, R² = 0.6`,
+tip:`Always box the final equation and write one line interpreting R². It's an easy extra mark.`},
+
+{b:2,title:"Least squares on the 2024 data",pyq:"2024",
+q:`Using the least squares method, learn the regression coefficients for <b>x = [2, 4, 6, 8, 10]</b>, <b>y = [21, 27, 29, 64, 86]</b>. Predict y for x = 12.`,
+hint:`Same recipe as Q7. A shortcut for Σ(x−x̄)(y−ȳ) is Σ(x−x̄)·y, because Σ(x−x̄)·ȳ = 0.`,
+steps:[
+["Means",`x̄ = 30/5 = <b>6</b>, ȳ = 227/5 = <b>45.4</b>`],
+["Table",`<table><tr><th>x</th><th>y</th><th>x−x̄</th><th>y−ȳ</th><th>(x−x̄)(y−ȳ)</th><th>(x−x̄)²</th></tr><tr><td>2</td><td>21</td><td>−4</td><td>−24.4</td><td>97.6</td><td>16</td></tr><tr><td>4</td><td>27</td><td>−2</td><td>−18.4</td><td>36.8</td><td>4</td></tr><tr><td>6</td><td>29</td><td>0</td><td>−16.4</td><td>0</td><td>0</td></tr><tr><td>8</td><td>64</td><td>2</td><td>18.6</td><td>37.2</td><td>4</td></tr><tr><td>10</td><td>86</td><td>4</td><td>40.6</td><td>162.4</td><td>16</td></tr><tr class=hl><td colspan=4>Σ</td><td><b>334</b></td><td><b>40</b></td></tr></table>`],
+["Coefficients",`<span class=fb>β₁ = 334 / 40 = 8.35
+β₀ = 45.4 − 8.35 × 6 = 45.4 − 50.1 = −4.7
+ŷ = −4.7 + 8.35x</span>`],
+["Predict",`<span class=fb>ŷ(12) = −4.7 + 8.35 × 12 = −4.7 + 100.2 = 95.5</span>`]
+],
+ans:`β₁ = 8.35, β₀ = −4.7, ŷ = −4.7 + 8.35x, ŷ(12) = 95.5`},
+
+{b:2,title:"Multiple regression predictions + MSE",pyq:"2024",
+q:`With θ₀ = 0.2, θ₁ = 0.1 and θ₂ = 0.1, predict y for every row using {{multireg|multiple linear regression}} and compute the {{mse|MSE}}.<table><tr><th>x₁</th><th>x₂</th><th>y</th></tr><tr><td>1</td><td>2</td><td>3</td></tr><tr><td>2</td><td>4</td><td>5</td></tr><tr><td>3</td><td>8</td><td>9</td></tr><tr><td>2</td><td>1</td><td>1.5</td></tr></table>`,
+hint:`ŷ = θ₀ + θ₁x₁ + θ₂x₂. Plug each row in.`,
+steps:[
+["Model",`<span class=f>ŷ = 0.2 + 0.1x₁ + 0.1x₂</span>`],
+["Predict each row",`<table><tr><th>x₁</th><th>x₂</th><th>ŷ = 0.2 + 0.1x₁ + 0.1x₂</th><th>y</th><th>y − ŷ</th><th>(y − ŷ)²</th></tr><tr><td>1</td><td>2</td><td>0.2+0.1+0.2 = <b>0.5</b></td><td>3</td><td>2.5</td><td>6.25</td></tr><tr><td>2</td><td>4</td><td>0.2+0.2+0.4 = <b>0.8</b></td><td>5</td><td>4.2</td><td>17.64</td></tr><tr><td>3</td><td>8</td><td>0.2+0.3+0.8 = <b>1.3</b></td><td>9</td><td>7.7</td><td>59.29</td></tr><tr><td>2</td><td>1</td><td>0.2+0.2+0.1 = <b>0.5</b></td><td>1.5</td><td>1.0</td><td>1.00</td></tr><tr class=hl><td colspan=5>Σ</td><td><b>84.18</b></td></tr></table>`],
+["MSE",`<span class=fb>MSE = 84.18 / 4 = 21.045</span>The MSE is huge because these θ values are just a starting guess. Gradient descent would now improve them.`],
+["Part (i): small dataset, many features",`With few samples and many features, the model has more freedom than the data can constrain, so it <b>overfits</b>: it memorises noise and generalises poorly. Data becomes sparse in high dimensions (the {{cursedim|curse of dimensionality}}). Fixes: {{featsel|feature selection}}, {{pca|PCA}}, {{regularization|regularisation}}, or more data.`]
+],
+ans:`Predictions [0.5, 0.8, 1.3, 0.5]; MSE = 21.045. Small data with many features leads to overfitting (the curse of dimensionality).`},
+
+{b:2,title:"Cost function, GD & the derivative",pyq:"2024",
+q:`Write the {{costfn|cost function}} J and the {{gd|gradient descent}} update rule. Derive ∂J/∂θⱼ for multivariate linear regression.`,
+hint:`Chain rule: d/dθ (something)² = 2·(something)·d(something)/dθ.`,
+steps:[
+["Hypothesis & cost",`<span class=fb>h(x) = θ₀ + θ₁x₁ + … + θₙxₙ = θᵀx      (with x₀ = 1)
+J(θ) = (1/2m) Σᵢ (h(xᵢ) − yᵢ)²</span>m = number of training examples. The ½ is there so the 2 from differentiating cancels.`],
+["Derivative ({{partial|chain rule}})",`<span class=fb>∂J/∂θⱼ = (1/2m) Σ 2·(h(xᵢ) − yᵢ) · ∂h(xᵢ)/∂θⱼ
+       = (1/m) Σ (h(xᵢ) − yᵢ) · xᵢⱼ</span>because ∂(θ₀ + θ₁xᵢ₁ + … + θⱼxᵢⱼ + …)/∂θⱼ = xᵢⱼ (and for θ₀, xᵢ₀ = 1).`],
+["Update rule",`<span class=fb>Repeat until convergence {
+   θⱼ := θⱼ − α · (1/m) Σᵢ (h(xᵢ) − yᵢ) · xᵢⱼ      for j = 0..n
+}   ← update all θⱼ SIMULTANEOUSLY</span>α = {{lr|learning rate}}. Simultaneous means: compute every gradient using the old θ, then update them all together.`],
+["Algorithm summary",`1) Initialise θ (e.g. zeros). 2) Compute predictions h(xᵢ). 3) Compute the gradients. 4) Update θ. 5) Repeat until J stops decreasing. J is convex for linear regression, so this reaches the <b>global minimum</b>.`]
+],
+ans:`J = (1/2m)Σ(h − y)²; ∂J/∂θⱼ = (1/m)Σ(h(xᵢ) − yᵢ)xᵢⱼ; θⱼ := θⱼ − α·∂J/∂θⱼ, updating all θ simultaneously.`},
+
+{b:2,title:"One gradient descent iteration",pyq:"2023",must:1,
+q:`For <b>x = [1, 2, 4, 3, 5]</b>, <b>y = [1, 3, 3, 2, 5]</b>, with hypothesis h = θ₁ + θ₂x, initial θ₁ = θ₂ = 0.5 and α = 0.1, compute the next values of the coefficients using {{gd|gradient descent}}.`,
+hint:`{{gradstep|Recipe}}: predictions → errors → the average error and the average error × x → update.`,
+steps:[
+["Predictions with the current θ",`<span class=f>h = 0.5 + 0.5x</span><table><tr><th>x</th><th>y</th><th>h</th><th>h − y</th><th>(h − y)·x</th></tr><tr><td>1</td><td>1</td><td>1.0</td><td>0</td><td>0</td></tr><tr><td>2</td><td>3</td><td>1.5</td><td>−1.5</td><td>−3</td></tr><tr><td>4</td><td>3</td><td>2.5</td><td>−0.5</td><td>−2</td></tr><tr><td>3</td><td>2</td><td>2.0</td><td>0</td><td>0</td></tr><tr><td>5</td><td>5</td><td>3.0</td><td>−2</td><td>−10</td></tr><tr class=hl><td colspan=3>Σ</td><td><b>−4</b></td><td><b>−15</b></td></tr></table>`],
+["Gradients (m = 5)",`<span class=fb>∂J/∂θ₁ = (1/5)(−4)  = −0.8
+∂J/∂θ₂ = (1/5)(−15) = −3.0</span>`],
+["Update",`<span class=fb>θ₁ = 0.5 − 0.1 × (−0.8) = 0.5 + 0.08 = 0.58
+θ₂ = 0.5 − 0.1 × (−3.0) = 0.5 + 0.30 = 0.80</span>Both gradients are negative (the line was too low), so both θ <b>increase</b>. That makes sense.`]
+],
+ans:`θ₁ = 0.58, θ₂ = 0.80`,
+tip:`State your cost convention: J = (1/2m)Σ(h − y)². If your teacher uses J = (1/m)Σ… the gradient doubles. Writing the formula first protects your marks either way.`},
+
+{b:2,title:"Learning rate too small / too large",pyq:"2024",
+q:`What happens to convergence when the {{lr|learning rate}} is too small? Too large? Sketch J against the number of iterations for both.`,
+hint:`Think of step sizes on a bowl-shaped valley.`,
+steps:[
+["Too small",`Each step is tiny, so J decreases but <b>very slowly</b>. You need a huge number of iterations to converge, which wastes computation. It does still converge eventually.`],
+["Too large",`Each step <b>overshoots</b> the minimum and lands on the other side of the bowl, possibly higher than before. J <b>oscillates</b> or even <b>increases</b>, so the algorithm <b>diverges</b> and never converges.`],
+["Sketch",`<svg class=diag width="520" height="170" viewBox="0 0 520 170"><g font-family="Inter" font-size="12" fill="#8b91a8"><line x1="40" y1="140" x2="500" y2="140" stroke="#3a4160"/><line x1="40" y1="20" x2="40" y2="140" stroke="#3a4160"/><text x="270" y="162" text-anchor="middle">iterations →</text><text x="14" y="80" transform="rotate(-90 14 80)" text-anchor="middle">J(θ)</text></g><path d="M45 30 Q 200 50 490 95" stroke="#fbbf24" stroke-width="2.5" fill="none"/><text x="400" y="80" fill="#fbbf24" font-size="12" font-family="Inter">α too small: slow</text><path d="M45 30 Q 90 125 160 132 L490 134" stroke="#34d399" stroke-width="2.5" fill="none"/><text x="300" y="128" fill="#34d399" font-size="12" font-family="Inter">α just right</text><path d="M45 100 L80 85 L110 95 L140 70 L170 80 L200 50 L230 60 L260 25" stroke="#f87171" stroke-width="2.5" fill="none"/><text x="270" y="30" fill="#f87171" font-size="12" font-family="Inter">α too large: diverges</text></svg>`],
+["Practical advice",`Plot J against iterations: it should drop on <b>every</b> iteration. Try α values like 0.001, 0.003, 0.01, 0.03, 0.1… {{scaling|Feature scaling}} also helps gradient descent converge faster.`]
+],
+ans:`Too small → very slow convergence. Too large → overshooting, oscillation, divergence (J increases).`},
+
+{b:2,title:"Linear vs polynomial regression",pyq:"2024",
+q:`Differentiate linear regression from {{polyreg|polynomial regression}}. Why is polynomial regression still "linear"?`,
+hint:`Linear in what: x, or the coefficients?`,
+steps:[
+["Comparison",`<table><tr><th></th><th>Linear</th><th>Polynomial</th></tr><tr><td class=l>Model</td><td class=l>ŷ = β₀ + β₁x</td><td class=l>ŷ = β₀ + β₁x + β₂x² + … + β_d x^d</td></tr><tr><td class=l>Shape</td><td class=l>Straight line / plane</td><td class=l>Curve</td></tr><tr><td class=l>Flexibility</td><td class=l>Low: may {{underfit|underfit}} curved data</td><td class=l>High: a large degree d may {{overfit|overfit}}</td></tr><tr><td class=l>Hyperparameter</td><td class=l>none</td><td class=l>degree d (choose with {{cv|CV}})</td></tr></table>`],
+["Why it's still linear",`"Linear" refers to the <b>parameters</b>, not to x. In ŷ = β₀ + β₁x + β₂x², the model is a linear combination of the β's. Define new features z₁ = x and z₂ = x², and it becomes ordinary {{multireg|multiple linear regression}}, solved with the same least squares or gradient descent.`]
+],
+ans:`Polynomial regression adds powers of x to fit curves. It's still linear because it's linear in the coefficients β.`},
+
+{b:2,title:"Overfitting, bias & variance",pyq:"2023",
+q:`A model scores very high on training data but poorly on new data. Name the problem, draw it, and give two fixes. Also draw high bias vs high variance.`,
+hint:`The student who memorised the answer key.`,
+steps:[
+["Name it",`<b>{{overfit|Overfitting}}</b> (high variance): the model has learned the <b>noise</b> in the training data, not just the pattern.`],
+["Diagram: underfit / good / overfit",`<svg class=diag width="560" height="150" viewBox="0 0 560 150" font-family="Inter" font-size="12"><g fill="#a5b4fc"><circle cx="30" cy="110" r="4"/><circle cx="55" cy="80" r="4"/><circle cx="80" cy="72" r="4"/><circle cx="105" cy="60" r="4"/><circle cx="130" cy="64" r="4"/><circle cx="155" cy="40" r="4"/></g><line x1="20" y1="100" x2="170" y2="55" stroke="#fbbf24" stroke-width="2"/><text x="95" y="140" fill="#fbbf24" text-anchor="middle">Underfit (high bias)</text><g transform="translate(190,0)" fill="#a5b4fc"><circle cx="30" cy="110" r="4"/><circle cx="55" cy="80" r="4"/><circle cx="80" cy="72" r="4"/><circle cx="105" cy="60" r="4"/><circle cx="130" cy="64" r="4"/><circle cx="155" cy="40" r="4"/></g><path d="M210 115 Q 280 55 350 42" stroke="#34d399" stroke-width="2" fill="none"/><text x="285" y="140" fill="#34d399" text-anchor="middle">Good fit</text><g transform="translate(380,0)" fill="#a5b4fc"><circle cx="30" cy="110" r="4"/><circle cx="55" cy="80" r="4"/><circle cx="80" cy="72" r="4"/><circle cx="105" cy="60" r="4"/><circle cx="130" cy="64" r="4"/><circle cx="155" cy="40" r="4"/></g><path d="M410 110 C 420 60, 430 70, 435 80 S 455 60, 460 72 S 480 40, 485 60 S 505 75, 510 64 S 530 20, 535 40" stroke="#f87171" stroke-width="2" fill="none"/><text x="475" y="140" fill="#f87171" text-anchor="middle">Overfit (high variance)</text></svg>`],
+["Fixes (give at least two)",`<ul class=b><li>Get <b>more training data</b></li><li>{{regularization|Regularisation}} (ridge/lasso; add λΣθ²)</li><li>Reduce features ({{featsel|feature selection}}, {{pca|PCA}})</li><li>Use a <b>simpler model</b> (lower polynomial degree, prune the tree, larger k in kNN)</li><li>Use {{cv|cross-validation}} to choose the complexity; stop early</li></ul>`],
+["High bias vs high variance (dartboard)",`<svg class=diag width="420" height="160" viewBox="0 0 420 160" font-family="Inter" font-size="12"><g transform="translate(100,70)"><circle r="55" fill="none" stroke="#3a4160"/><circle r="35" fill="none" stroke="#3a4160"/><circle r="14" fill="rgba(248,113,113,.3)"/><g fill="#22d3ee"><circle cx="-30" cy="-25" r="4"/><circle cx="25" cy="-35" r="4"/><circle cx="35" cy="20" r="4"/><circle cx="-20" cy="35" r="4"/><circle cx="5" cy="-8" r="4"/><circle cx="-40" cy="10" r="4"/></g><text y="80" fill="#e6e8f0" text-anchor="middle">(i) Low bias, HIGH variance</text></g><g transform="translate(310,70)"><circle r="55" fill="none" stroke="#3a4160"/><circle r="35" fill="none" stroke="#3a4160"/><circle r="14" fill="rgba(248,113,113,.3)"/><g fill="#fbbf24"><circle cx="28" cy="-30" r="4"/><circle cx="34" cy="-24" r="4"/><circle cx="24" cy="-22" r="4"/><circle cx="31" cy="-35" r="4"/><circle cx="37" cy="-29" r="4"/></g><text y="80" fill="#e6e8f0" text-anchor="middle">(ii) HIGH bias, low variance</text></g></svg>(i) scattered around the centre: right on average but inconsistent, like an overfit model. (ii) tightly grouped but off-target: consistently wrong, like an underfit model. See {{biasvar|the bias-variance trade-off}}.`]
+],
+ans:`Overfitting. Fixes: more data, regularisation, fewer features, a simpler model, cross-validation. High variance = scattered darts; high bias = a tight cluster that misses the target.`},
+
+{b:2,title:"Regularisation, ridge & lasso",pyq:"2024",must:1,
+q:`What is {{regularization|regularisation}}? Write the regularised cost function for linear and for logistic regression. What happens when λ = 0, and when λ is very large? Ridge vs Lasso: which one sets coefficients to zero?`,
+hint:`Add a penalty term that grows with the size of θ.`,
+steps:[
+["Idea",`Regularisation adds a <b>penalty on large parameters</b> to the cost, discouraging an overly complex model, which reduces {{overfit|overfitting}}. λ controls the strength of the penalty.`],
+["Cost functions",`<span class=fb>Regularised linear regression:
+J(θ) = (1/2m) [ Σᵢ (h(xᵢ) − yᵢ)²  +  λ Σⱼ₌₁ⁿ θⱼ² ]
+
+Regularised logistic regression:
+J(θ) = −(1/m) Σᵢ [ yᵢ log h(xᵢ) + (1 − yᵢ) log(1 − h(xᵢ)) ]  +  (λ/2m) Σⱼ₌₁ⁿ θⱼ²</span>Note: the sum starts at j = 1. We <b>don't penalise θ₀</b>, the intercept.`],
+["Effect of λ",`<ul class=b><li><b>λ = 0</b>: the penalty disappears, giving the ordinary cost with <b>no regularisation</b>. The model may overfit.</li><li><b>λ very large</b>: all θⱼ are pushed to ≈ 0, so h(x) ≈ θ₀, a flat line. That's <b>underfitting</b> (high bias).</li><li>Choose λ with {{cv|cross-validation}}.</li></ul>`],
+["Ridge vs lasso",`<table><tr><th></th><th>{{ridge|Ridge (L2)}}</th><th>{{lasso|Lasso (L1)}}</th></tr><tr><td class=l>Penalty</td><td>λΣβⱼ²</td><td>λΣ|βⱼ|</td></tr><tr><td class=l>Coefficients</td><td class=l>Shrink toward 0, never exactly 0</td><td class=l><b class=g>Some become exactly 0</b></td></tr><tr><td class=l>Feature selection</td><td>No</td><td>Yes</td></tr></table><b>Lasso</b> sets coefficients to zero: its diamond-shaped constraint has corners on the axes.`]
+],
+ans:`Formulas as above. λ = 0 → plain model (may overfit); λ → ∞ → underfit. Lasso (L1) produces exactly-zero coefficients.`},
+
+{b:2,title:"Hold-out vs LOOCV vs k-fold",pyq:"2023, 2024",
+q:`Differentiate {{holdout|hold-out}}, {{loocv|LOOCV}} and {{kfold|k-fold}} cross-validation. Which one has low bias and high variance? For 5-fold CV on 45 tuples, how many rounds are there, and what are the train and test sizes in each?`,
+hint:`Bias depends on how much data each model trains on. Variance depends on how similar the training sets are to each other.`,
+steps:[
+["Table",`<table><tr><th></th><th>Hold-out</th><th>LOOCV</th><th>k-fold</th></tr><tr><td class=l>How</td><td class=l>One split, e.g. 70/30</td><td class=l>n rounds, each leaving 1 point out</td><td class=l>k rounds, each leaving 1 fold out</td></tr><tr><td class=l>Models trained</td><td>1</td><td>n</td><td>k</td></tr><tr><td class=l>Bias</td><td class=l>High (trains on less data)</td><td class=l><b>Lowest</b> (trains on n−1)</td><td class=l>Medium</td></tr><tr><td class=l>Variance</td><td class=l>High (depends on the split)</td><td class=l><b>High</b></td><td class=l>Lower</td></tr><tr><td class=l>Cost</td><td class=l>Cheapest</td><td class=l>Most expensive</td><td class=l>Moderate</td></tr></table>`],
+["Low bias, high variance = LOOCV",`Each model trains on <b>n − 1</b> points, almost the full data, so there's very little bias. But the n training sets are <b>nearly identical</b>, so the n fitted models are highly <b>correlated</b>, and averaging correlated estimates doesn't reduce variance much. Hence LOOCV has <b>high variance</b>. k = 5 or 10 is the sweet spot.`],
+["5-fold on 45 tuples",`<ul class=b><li>(i) <b>5 rounds</b> of learning</li><li>(ii) each fold = 45/5 = 9 → <b>train on 36, test on 9</b> every round</li><li>(iii) accuracy = (total correctly classified over all 5 test folds) / 45, or equivalently the average of the 5 fold accuracies</li></ul>`]
+],
+ans:`LOOCV has low bias and high variance. 5-fold on 45 tuples: 5 rounds, 36 train / 9 test each, accuracy = total correct / 45.`},
+
+/* ---------------- BLOCK 3 ---------------- */
+{b:3,title:"Min-max & z-score scaling",pyq:"",
+q:`Normalise <b>[200, 300, 400, 600, 1000]</b> with {{minmax|min-max}} scaling to [0, 1], and standardise <b>[20, 30, 50, 100]</b> with {{zscore|z-scores}}. Why do kNN and k-means need {{scaling|scaling}} but decision trees don't?`,
+hint:`Min-max: (x − min)/range. Z-score: (x − μ)/σ.`,
+steps:[
+["Min-max",`min = 200, max = 1000, range = 800<span class=fb>200 → 0/800   = 0
+300 → 100/800 = 0.125
+400 → 200/800 = 0.25
+600 → 400/800 = 0.5
+1000 → 800/800 = 1</span>`],
+["Z-score",`μ = 200/4 = 50. Deviations: −30, −20, 0, 50 → squares 900, 400, 0, 2500 → Σ = 3800<br>σ (population, ÷n) = √(3800/4) = √950 = <b>30.82</b><span class=fb>20  → −30/30.82 = −0.973
+30  → −20/30.82 = −0.649
+50  →   0       =  0
+100 →  50/30.82 =  1.622</span>(If you use the sample σ, ÷(n−1): √(3800/3) = 35.59. State which one you're using.)`],
+["Why scaling matters",`kNN and k-means use <b>distances</b>. If one feature ranges up to 100,000 (salary) and another up to 50 (age), salary completely dominates the distance and age is effectively ignored. Scaling gives every feature an equal say.<br><br>{{dtree|Decision trees}} split on <b>one feature at a time</b> using a threshold (e.g. salary > 50k). Rescaling a feature doesn't change which split is best, so trees don't care about scale.`]
+],
+ans:`Min-max: [0, 0.125, 0.25, 0.5, 1]. Z-score: [−0.973, −0.649, 0, 1.622]. Distance-based methods need scaling; trees split one feature at a time.`},
+
+{b:3,title:"Filter / wrapper / embedded feature selection",pyq:"2023",
+q:`Explain {{filter|filter}}, {{wrapper|wrapper}} and {{embedded|embedded}} feature selection. What's the disadvantage of the filter approach? {{featsel|Feature selection}} vs {{featext|feature extraction}}?`,
+hint:`Does the method use a model to judge features, or just statistics?`,
+steps:[
+["Three families",`<table><tr><th></th><th>Filter</th><th>Wrapper</th><th>Embedded</th></tr><tr><td class=l>How</td><td class=l>Statistical score per feature, no model</td><td class=l>Train a model on feature <b>subsets</b>, keep the best subset</td><td class=l>Selection happens <b>during</b> training</td></tr><tr><td class=l>Examples</td><td class=l>Correlation, chi-square, information gain, variance threshold</td><td class=l>Forward selection, backward elimination, RFE</td><td class=l>Lasso (L1), tree feature importance</td></tr><tr><td class=l>Speed</td><td>Fast</td><td>Slow</td><td>Medium</td></tr><tr><td class=l>Accuracy</td><td>Lower</td><td>High</td><td>Good</td></tr></table>`],
+["Disadvantage of filter methods",`They score features <b>individually</b> and <b>ignore the learning algorithm</b>. So they <b>miss feature interactions</b> (two features useless alone can be powerful together) and may keep <b>redundant</b> features that are highly correlated with each other. They don't optimise the actual model's performance.`],
+["Selection vs extraction",`<b>Selection</b> keeps a <b>subset of the original</b> features: interpretable, e.g. keeping age and income. <b>Extraction</b> creates <b>new features</b> as combinations of the old ones, e.g. {{pca|PCA}}'s PC1 = 0.56·age − 0.83·income. That's more compact but harder to interpret.`]
+],
+ans:`Filter = statistical, model-free; wrapper = searches subsets with a model; embedded = built into training (Lasso). Filter's drawback is that it ignores interactions and the model. Selection keeps original features; extraction creates new ones.`},
+
+{b:3,title:"Cartesian product feature construction",pyq:"2024",
+q:`Features: Income ∈ {medium, low, high, very high} and Status ∈ {SO, AO, Clerk}. Build a new feature using the {{cartesian|Cartesian product}}, list its values, and give one advantage and one disadvantage.`,
+hint:`Every pair (income, status).`,
+steps:[
+["New feature",`Income_Status = Income × Status → 4 × 3 = <b>12 values</b>:<span class=fb>(medium,SO)    (medium,AO)    (medium,Clerk)
+(low,SO)       (low,AO)       (low,Clerk)
+(high,SO)      (high,AO)      (high,Clerk)
+(very high,SO) (very high,AO) (very high,Clerk)</span>`],
+["Advantage",`It captures the <b>interaction</b> between the two features. "High income AND clerk" might behave very differently from either feature alone, and even a simple model can now learn that combination directly.`],
+["Disadvantage",`The number of values <b>explodes</b> multiplicatively (|A|×|B|). Many combinations will have very few or no examples, which means sparse data, more parameters, and the {{cursedim|curse of dimensionality}}, raising the risk of overfitting.`]
+],
+ans:`12 combined values. Advantage: captures interactions. Disadvantage: the number of values explodes, giving sparse data.`},
+
+{b:3,title:"PCA steps",pyq:"2023, 2024",
+q:`Write the steps of {{pca|PCA}}. How does it reduce dimensions?`,
+hint:`Covariance → eigenvectors → keep the top ones → project.`,
+steps:[
+["Intuition",`PCA finds new axes (the <b>principal components</b>) pointing in the directions of <b>maximum variance</b>. PC1 captures the most spread, PC2 is perpendicular to PC1 and captures the next most, and so on. The components are <b>uncorrelated</b> linear combinations of the original features. PCA is <b>unsupervised</b>: it ignores y.`],
+["Algorithm",`<span class=fb>1. Standardise the data (subtract the mean; divide by σ if the units differ)
+2. Compute the covariance matrix  C = (1/(n−1)) XᵀX
+3. Compute the eigenvalues λ and eigenvectors v of C   [det(C − λI) = 0]
+4. Sort the eigenvectors by eigenvalue, largest first
+5. Choose the top k components (e.g. ≥ 90–95% variance explained)
+6. Project the data:  Z = X_centred · [v₁ … v_k]   (n×d → n×k)</span>See {{covariance}}, {{eigen}}.`],
+["How it reduces dimensions",`Each eigenvalue = the variance along its component. The {{pve|proportion of variance}} for PCⱼ = λⱼ/Σλ. Often a few PCs hold most of the variance, so you <b>keep k ≪ d</b> components and drop the rest, losing very little information. You can choose k with a <b>scree plot</b> (look for the elbow).`],
+["Benefits & limits",`Benefits: faster training, less overfitting, removes correlated features, lets you visualise in 2D/3D. Limits: linear only, sensitive to scaling, the PCs are hard to interpret, and it ignores labels.`]
+],
+ans:`Standardise → covariance matrix → eigen-decomposition → sort → keep the top k → project. Dimensions shrink because a few high-variance PCs retain most of the information.`},
+
+{b:3,title:"PCA by hand",pyq:"",
+q:`For <b>x₁ = (4, 8, 13, 7)</b> and <b>x₂ = (11, 4, 5, 14)</b>: compute the {{covariance|covariance matrix}}, its {{eigen|eigenvalues}}, the PC1 eigenvector, and the % of variance PC1 explains.`,
+hint:`For a 2×2 matrix, solve λ² − (trace)λ + det = 0.`,
+steps:[
+["Means & centring",`x̄₁ = 32/4 = <b>8</b>, x̄₂ = 34/4 = <b>8.5</b><br>Centred: x₁ − 8 = (−4, 0, 5, −1), x₂ − 8.5 = (2.5, −4.5, −3.5, 5.5)`],
+["Covariance matrix (÷ n−1 = 3)",`<span class=fb>var(x₁)     = (16 + 0 + 25 + 1)/3              = 14
+var(x₂)     = (6.25 + 20.25 + 12.25 + 30.25)/3  = 23
+cov(x₁,x₂)  = (−10 + 0 − 17.5 − 5.5)/3          = −11
+
+C = [ 14   −11 ]
+    [ −11   23 ]</span>`],
+["Eigenvalues",`<span class=fb>det(C − λI) = (14 − λ)(23 − λ) − 121 = 0
+λ² − 37λ + 201 = 0
+λ = (37 ± √(1369 − 804)) / 2 = (37 ± 23.77) / 2
+λ₁ = 30.385,   λ₂ = 6.615</span>`],
+["Eigenvector for λ₁",`<span class=fb>(14 − 30.385)·v₁ − 11·v₂ = 0  →  v₂ = −1.4896·v₁
+v = (1, −1.4896),   ‖v‖ = √(1 + 2.219) = 1.794
+e₁ = (0.5574, −0.8303)</span>`],
+["Variance explained & projection",`<span class=fb>PVE(PC1) = 30.385 / (30.385 + 6.615) = 30.385/37 = 82.1%</span>Projections of the centred points onto e₁: e.g. point 1: 0.5574(−4) + (−0.8303)(2.5) = <b>−4.305</b>; all four: −4.305, 3.736, 5.693, −5.124. So 2D → 1D while keeping 82% of the variance.`]
+],
+ans:`C = [[14, −11], [−11, 23]]; λ = 30.385, 6.615; PC1 = (0.5574, −0.8303); PC1 explains 82.1% of the variance.`},
+
+/* ---------------- BLOCK 4 ---------------- */
+{b:4,title:"Covid confusion matrix",pyq:"2024",must:1,
+q:`6000 patients are tested for Covid. 5000 are actually negative and 1000 actually positive. The test is positive for 700 of the positives and 200 of the negatives. Build the {{confusion|confusion matrix}} and find {{recall|TPR}}, {{fpr|FPR}}, {{specificity|specificity}} and sensitivity.`,
+hint:`Fill TP and FP straight from the question, then get FN and TN by subtraction.`,
+steps:[
+["Fill the four cells",`<ul class=b><li>Actual positive = 1000; test positive for 700 → <b>TP = 700</b>, so <b>FN = 300</b></li><li>Actual negative = 5000; test positive for 200 → <b>FP = 200</b>, so <b>TN = 4800</b></li></ul>`],
+["Matrix",`<table><tr><th></th><th>Predicted +</th><th>Predicted −</th><th>Total</th></tr><tr><td class=l><b>Actual +</b></td><td class=hl>TP = 700</td><td>FN = 300</td><td>1000</td></tr><tr><td class=l><b>Actual −</b></td><td>FP = 200</td><td class=hl>TN = 4800</td><td>5000</td></tr><tr><td class=l>Total</td><td>900</td><td>5100</td><td>6000</td></tr></table>`],
+["Metrics",`<span class=fb>TPR = Sensitivity = TP/(TP+FN) = 700/1000  = 0.70
+FPR             = FP/(FP+TN) = 200/5000  = 0.04
+Specificity     = TN/(TN+FP) = 4800/5000 = 0.96   (= 1 − FPR ✓)</span>Bonus: accuracy = 5500/6000 = 0.917, precision = 700/900 = 0.778.`]
+],
+ans:`TP = 700, FN = 300, FP = 200, TN = 4800. TPR = sensitivity = 0.70, FPR = 0.04, specificity = 0.96.`,
+tip:`Sensitivity and TPR are the same thing. Write "Sensitivity = TPR = 0.70" so the examiner sees you know it.`},
+
+{b:4,title:"Confusion matrix with predicted rows",pyq:"2023",must:1,
+q:`This confusion matrix has <i>predicted</i> values on the rows. Compute {{accuracy|accuracy}}, {{precision|precision}}, {{recall|recall}} and {{f1|F1}}.<table><tr><th></th><th>Actual True</th><th>Actual False</th></tr><tr><td class=l><b>Pred True</b></td><td>10</td><td>11</td></tr><tr><td class=l><b>Pred False</b></td><td>4</td><td>20</td></tr></table>`,
+hint:`The layout is flipped from the usual one. Read each cell's labels carefully.`,
+steps:[
+["Identify the cells",`<ul class=b><li>Pred True & Actual True → <b>TP = 10</b></li><li>Pred True & Actual False → <b>FP = 11</b> (it said true, but it was false)</li><li>Pred False & Actual True → <b>FN = 4</b></li><li>Pred False & Actual False → <b>TN = 20</b></li></ul>Total = 45`],
+["Compute",`<span class=fb>Accuracy  = (TP+TN)/total = 30/45 = 0.667
+Precision = TP/(TP+FP)    = 10/21 = 0.476
+Recall    = TP/(TP+FN)    = 10/14 = 0.714
+F1        = 2PR/(P+R) = 2(0.476)(0.714)/(1.190) = 0.571</span>`],
+["Interpretation",`The classifier catches most real positives (recall 71%), but fewer than half of its positive predictions are correct (precision 48%): lots of false alarms.`]
+],
+ans:`Accuracy = 0.667, precision = 0.476, recall = 0.714, F1 = 0.571`,
+tip:`⚠ The #1 trap in these questions: always check whether the rows are actual or predicted before reading off FP and FN.`},
+
+{b:4,title:"Jaccard index",pyq:"2024",
+q:`Expected Y = [0, 0, 0, 0, 1, 1, 1] and predicted Y = [1, 0, 0, 1, 0, 1, 0]. Compute the {{jaccard|Jaccard index}}.`,
+hint:`Count TP, FP and FN for class 1.`,
+steps:[
+["Compare position by position",`<table><tr><th>i</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr><tr><th>expected</th><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><th>predicted</th><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><th>type</th><td>FP</td><td>TN</td><td>TN</td><td>FP</td><td>FN</td><td class=hl>TP</td><td>FN</td></tr></table>TP = 1, FP = 2, FN = 2, TN = 2`],
+["Jaccard (positive class)",`<span class=fb>J = |A ∩ B| / |A ∪ B| = TP / (TP + FP + FN) = 1 / (1 + 2 + 2) = 0.2</span>A = the set of positions predicted 1 = {1, 4, 6}; B = the set actually 1 = {5, 6, 7}. A ∩ B = {6}, A ∪ B = {1, 4, 5, 6, 7} → 1/5 = 0.2 ✓`],
+["Alternative definition (some textbooks)",`Treat each vector as a set of (index, label) pairs. Matches = 3 (positions 2, 3, 6).<span class=fb>J = matches / (n + n − matches) = 3 / (7 + 7 − 3) = 3/11 = 0.273</span>Write the formula you use. Either is accepted when it's clearly stated.`]
+],
+ans:`J = 0.2 (TP/(TP+FP+FN)); with the matches-based definition, 0.273.`},
+
+{b:4,title:"kNN with k = 3",pyq:"2023",must:1,
+q:`Training data: (7,7) False, (7,4) False, (3,4) True, (1,4) True. Classify (3, 7) with {{knn|kNN}}, k = 3, using {{euclidean|Euclidean distance}}. What happens with k = 1? With k = n?`,
+hint:`Compute 4 distances, sort them, take the 3 smallest, then vote.`,
+steps:[
+["Distances to X = (3, 7)",`<table><tr><th>Point</th><th>Class</th><th>Distance</th><th>Rank</th></tr><tr><td>(7,7)</td><td>F</td><td>√(16+0) = 4.000</td><td>3</td></tr><tr><td>(7,4)</td><td>F</td><td>√(16+9) = 5.000</td><td>4</td></tr><tr><td>(3,4)</td><td>T</td><td>√(0+9) = 3.000</td><td>1</td></tr><tr><td>(1,4)</td><td>T</td><td>√(4+9) = 3.606</td><td>2</td></tr></table>`],
+["Vote with k = 3",`The 3 nearest are (3,4) <b>T</b>, (1,4) <b>T</b>, (7,7) <b>F</b> → 2 True vs 1 False → <b class=g>True</b>`],
+["k = 1 vs k = n",`<b>k = 1</b>: uses only the single nearest neighbour (here (3,4), so True). Very sensitive to noise: <b>overfitting</b>, high variance, zero training error.<br><b>k = n</b>: every query sees all the points, so it always predicts the <b>majority class</b>: <b>underfitting</b>, high bias. (Here 2 vs 2 is a tie, which is another reason to use an <b>odd k</b>.) Choose k with {{cv|cross-validation}}.`]
+],
+ans:`Class = True (neighbours T, T, F). k = 1 overfits; k = n always predicts the majority class.`},
+
+{b:4,title:"kNN on student results",pyq:"2024",
+q:`Use {{knn|kNN}} with k = 3 to predict Result for CGPA = 7.6, Assessment = 60, Project = 7. Which feature dominates the distance?<table><tr><th>#</th><th>CGPA</th><th>Assess</th><th>Proj</th><th>Result</th></tr><tr><td>1</td><td>9.2</td><td>85</td><td>8</td><td>Pass</td></tr><tr><td>2</td><td>8</td><td>80</td><td>7</td><td>Pass</td></tr><tr><td>3</td><td>8.5</td><td>81</td><td>8</td><td>Pass</td></tr><tr><td>4</td><td>6</td><td>45</td><td>5</td><td>Fail</td></tr><tr><td>5</td><td>6.5</td><td>50</td><td>4</td><td>Fail</td></tr><tr><td>6</td><td>8.2</td><td>72</td><td>7</td><td>Pass</td></tr><tr><td>7</td><td>5.8</td><td>38</td><td>5</td><td>Fail</td></tr><tr><td>8</td><td>8.9</td><td>91</td><td>9</td><td>Pass</td></tr></table>`,
+hint:`d = √((ΔCGPA)² + (ΔAssess)² + (ΔProj)²)`,
+steps:[
+["Distances to (7.6, 60, 7)",`<table><tr><th>#</th><th>Squared terms</th><th>d</th><th>Result</th></tr><tr><td>1</td><td>2.56 + 625 + 1</td><td>25.07</td><td>Pass</td></tr><tr><td>2</td><td>0.16 + 400 + 0</td><td>20.00</td><td>Pass</td></tr><tr><td>3</td><td>0.81 + 441 + 1</td><td>21.04</td><td>Pass</td></tr><tr class=hl><td>4</td><td>2.56 + 225 + 4</td><td>15.22</td><td>Fail</td></tr><tr class=hl><td>5</td><td>1.21 + 100 + 9</td><td>10.50</td><td>Fail</td></tr><tr class=hl><td>6</td><td>0.36 + 144 + 0</td><td>12.02</td><td>Pass</td></tr><tr><td>7</td><td>3.24 + 484 + 4</td><td>22.16</td><td>Fail</td></tr><tr><td>8</td><td>1.69 + 961 + 4</td><td>31.09</td><td>Pass</td></tr></table>`],
+["Vote",`The 3 nearest are #5 (10.50, Fail), #6 (12.02, Pass), #4 (15.22, Fail) → 2 Fail vs 1 Pass → <b class=r>Fail</b>`],
+["Which feature dominates?",`<b>Assessment</b>. Its differences are around 10–30 (squared: 100–900), while CGPA and Project differences are around 1 (squared: about 1–9). The distance is almost entirely determined by Assessment. You should {{scaling|scale}} the features ({{minmax|min-max}} or {{zscore|z-score}}) so that each one contributes fairly.`]
+],
+ans:`Result = Fail (neighbours #5 Fail, #6 Pass, #4 Fail). Assessment dominates the distance, so scale the features.`},
+
+{b:4,title:"Entropy & information gain basics",pyq:"",
+q:`Compute the {{entropy|entropy}} of [9+, 5−], [7+, 7−] and [4+, 0−]. Then: S = [5+, 5−] is split by A into [4+, 1−] and [1+, 4−]. Find {{infogain|Gain(S, A)}}.`,
+hint:`E = −p₊log₂p₊ − p₋log₂p₋. Use log₂x = ln x / 0.6931.`,
+steps:[
+["E[9+, 5−]",`<span class=fb>p₊ = 9/14 = 0.643,  p₋ = 5/14 = 0.357
+E = −0.643·log₂(0.643) − 0.357·log₂(0.357)
+  = 0.643(0.637) + 0.357(1.486) = 0.410 + 0.530 = 0.940</span>`],
+["E[7+, 7−] and E[4+, 0−]",`[7+, 7−]: a 50/50 split → <b>E = 1</b> (maximum uncertainty).<br>[4+, 0−]: pure → <b>E = 0</b> (0·log 0 is taken as 0).`],
+["Gain(S, A)",`<span class=fb>E(S) = E[5+,5−] = 1
+E[4+,1−] = −0.8·log₂0.8 − 0.2·log₂0.2 = 0.8(0.322) + 0.2(2.322) = 0.722
+E[1+,4−] = 0.722 (symmetric)
+
+Gain = 1 − (5/10)(0.722) − (5/10)(0.722) = 1 − 0.722 = 0.278</span>`]
+],
+ans:`0.940, 1, 0. Gain(S, A) = 0.278`,
+tip:`Memorise these: E(3,2) = 0.971, E(4,1) = 0.722, E(2,1) = 0.918, E(3,1) = 0.811, E(9,5) = 0.940. They come up constantly.`},
+
+{b:4,title:"Information gain of A2",pyq:"2023",must:1,
+q:`Find the {{infogain|information gain}} if A2 is chosen as the root.<table><tr><th>A1</th><th>A2</th><th>A3</th><th>Class</th></tr><tr><td>T</td><td>Hot</td><td>High</td><td>No</td></tr><tr><td>T</td><td>Hot</td><td>High</td><td>No</td></tr><tr><td>F</td><td>Hot</td><td>High</td><td>Yes</td></tr><tr><td>F</td><td>Cool</td><td>Normal</td><td>Yes</td></tr><tr><td>F</td><td>Cool</td><td>Normal</td><td>Yes</td></tr><tr><td>T</td><td>Cool</td><td>High</td><td>No</td></tr><tr><td>T</td><td>Hot</td><td>High</td><td>No</td></tr><tr><td>T</td><td>Hot</td><td>Normal</td><td>Yes</td></tr><tr><td>F</td><td>Cool</td><td>Normal</td><td>Yes</td></tr><tr><td>F</td><td>Cool</td><td>High</td><td>Yes</td></tr></table>`,
+hint:`First the entropy of the whole set, then count Yes/No inside Hot and inside Cool.`,
+steps:[
+["Entropy of S",`Yes = 6, No = 4<span class=fb>E(S) = −0.6·log₂0.6 − 0.4·log₂0.4 = 0.6(0.737) + 0.4(1.322) = 0.442 + 0.529 = 0.971</span>`],
+["Split on A2",`<ul class=b><li><b>Hot</b> (rows 1, 2, 3, 7, 8): Yes = 2, No = 3 → E = <b>0.971</b></li><li><b>Cool</b> (rows 4, 5, 6, 9, 10): Yes = 4, No = 1 → E = <b>0.722</b></li></ul>`],
+["Gain",`<span class=fb>Gain(S, A2) = 0.971 − (5/10)(0.971) − (5/10)(0.722)
+            = 0.971 − 0.4855 − 0.361
+            = 0.125</span>`],
+["Bonus (for a full tree)",`Gain(A1): T → [1Y, 4N], E = 0.722; F → [5Y, 0N], E = 0 → Gain = 0.971 − 0.361 = <b>0.610</b>. A1 would actually be the better root. Only compute this if the question asks for the full tree.`]
+],
+ans:`Gain(S, A2) = 0.125`},
+
+{b:4,title:"Build a decision tree (sick / not sick)",pyq:"2024",
+q:`Build the full {{dtree|decision tree}} with {{id3|ID3}}, showing every step.<table><tr><th>#</th><th>A1</th><th>A2</th><th>A3</th><th>Class</th></tr><tr><td>1</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Not Sick</td></tr><tr><td>2</td><td>Yes</td><td>No</td><td>Yes</td><td>Sick</td></tr><tr><td>3</td><td>No</td><td>No</td><td>Yes</td><td>Sick</td></tr><tr><td>4</td><td>No</td><td>Yes</td><td>Yes</td><td>Not Sick</td></tr><tr><td>5</td><td>No</td><td>Yes</td><td>No</td><td>Sick</td></tr></table>`,
+hint:`Compute the gain of all three attributes at the root, then recurse on any impure branch.`,
+steps:[
+["Root entropy",`Sick = 3, Not Sick = 2 → <span class=f>E(S) = 0.971</span>`],
+["Gain of each attribute",`<table><tr><th>Attr</th><th>Value → classes</th><th>Entropies</th><th>Gain</th></tr><tr><td>A1</td><td class=l>Yes → [S, N]; No → [S, N, S]</td><td>1, 0.918</td><td>0.971 − 0.4(1) − 0.6(0.918) = <b>0.020</b></td></tr><tr class=hl><td>A2</td><td class=l>Yes → [N, N, S]; No → [S, S]</td><td>0.918, 0</td><td>0.971 − 0.6(0.918) − 0 = <b>0.420</b></td></tr><tr><td>A3</td><td class=l>Yes → [N, S, S, N]; No → [S]</td><td>1, 0</td><td>0.971 − 0.8(1) = <b>0.171</b></td></tr></table>→ <b>Root = A2</b> (highest gain)`],
+["Branches of A2",`<b>A2 = No</b> → persons 2, 3, both Sick → pure leaf: <b>Sick</b>.<br><b>A2 = Yes</b> → persons 1, 4, 5 = [N, N, S], E = 0.918, so recurse.`],
+["Recurse on A2 = Yes",`<span class=fb>A1: Yes → [N] (E=0); No → [N, S] (E=1)   → Gain = 0.918 − (2/3)(1)  = 0.252
+A3: Yes → [N, N] (E=0); No → [S] (E=0)  → Gain = 0.918 − 0         = 0.918  ✓</span>→ split on <b>A3</b>: A3 = Yes → Not Sick, A3 = No → Sick (both pure)`],
+["Final tree",`<svg class=diag width="420" height="190" viewBox="0 0 420 190" font-family="Inter" font-size="13"><rect x="175" y="10" width="70" height="32" rx="8" fill="#1c2133" stroke="#fb923c"/><text x="210" y="31" fill="#e6e8f0" text-anchor="middle">A2</text><line x1="195" y1="42" x2="110" y2="85" stroke="#3a4160"/><line x1="225" y1="42" x2="310" y2="85" stroke="#3a4160"/><text x="138" y="62" fill="#8b91a8">No</text><text x="270" y="62" fill="#8b91a8">Yes</text><rect x="60" y="85" width="100" height="32" rx="16" fill="rgba(248,113,113,.15)" stroke="#f87171"/><text x="110" y="106" fill="#f87171" text-anchor="middle">Sick</text><rect x="275" y="85" width="70" height="32" rx="8" fill="#1c2133" stroke="#fb923c"/><text x="310" y="106" fill="#e6e8f0" text-anchor="middle">A3</text><line x1="295" y1="117" x2="240" y2="150" stroke="#3a4160"/><line x1="325" y1="117" x2="375" y2="150" stroke="#3a4160"/><text x="250" y="138" fill="#8b91a8">Yes</text><text x="358" y="138" fill="#8b91a8">No</text><rect x="185" y="150" width="110" height="32" rx="16" fill="rgba(52,211,153,.15)" stroke="#34d399"/><text x="240" y="171" fill="#34d399" text-anchor="middle">Not Sick</text><rect x="335" y="150" width="80" height="32" rx="16" fill="rgba(248,113,113,.15)" stroke="#f87171"/><text x="375" y="171" fill="#f87171" text-anchor="middle">Sick</text></svg>`]
+],
+ans:`Root A2 (gain 0.42). A2 = No → Sick. A2 = Yes → split on A3: Yes → Not Sick, No → Sick.`},
+
+{b:4,title:"Bayes, the naive assumption & Laplace",pyq:"2023",
+q:`State {{bayes|Bayes' theorem}}. What's the "naive" assumption? What's the zero-frequency problem, and how does {{laplace|Laplace smoothing}} fix it?`,
+hint:`posterior ∝ likelihood × prior`,
+steps:[
+["Bayes' theorem",`<span class=fb>P(c | x) = P(x | c) · P(c) / P(x)
+posterior = likelihood × prior / evidence</span>To classify, choose the class with the highest posterior. P(x) is the same for every class, so you can ignore it: <span class=f>c* = argmax P(x|c)·P(c)</span> (the MAP rule). See {{prior|prior/likelihood/posterior}}.`],
+["The naive assumption",`{{naivebayes|Naive Bayes}} assumes all features are <b>conditionally independent given the class</b>:<span class=fb>P(x₁, x₂, …, xₙ | c) = P(x₁|c) · P(x₂|c) · … · P(xₙ|c)
+c_NB = argmax_c  P(c) · Π P(xᵢ | c)</span>It's "naive" because features are rarely truly independent (e.g. words in an email). It still works well in practice, because we only need the <b>ranking</b> of the classes to be right, not the exact probabilities.`],
+["Zero-frequency problem",`If a feature value never appears with some class in training, then P(xᵢ|c) = 0, and the <b>whole product becomes 0</b>, no matter how strongly the other features point to that class.`],
+["Laplace (add-1) smoothing",`<span class=fb>P(xᵢ = v | c) = (count(v, c) + 1) / (count(c) + k)
+k = number of distinct values the feature can take</span>Every value gets a small non-zero probability. Example: Color ∈ {Red, Yellow} (k = 2). If Red never occurs with No in 5 rows: (0 + 1)/(5 + 2) = 1/7 instead of 0.`]
+],
+ans:`P(c|x) = P(x|c)P(c)/P(x). Naive = features conditionally independent given the class. A zero count kills the product; Laplace adds 1 to every count (and k to the denominator).`},
+
+{b:4,title:"Naive Bayes: the stolen car",pyq:"2023, 2024",must:1,
+q:`Use {{naivebayes|Naive Bayes}} to classify a <b>Red Domestic SUV</b> as stolen or not.<table><tr><th>Color</th><th>Type</th><th>Origin</th><th>Stolen</th></tr><tr><td>Red</td><td>Sports</td><td>Domestic</td><td>Yes</td></tr><tr><td>Red</td><td>Sports</td><td>Domestic</td><td>No</td></tr><tr><td>Red</td><td>Sports</td><td>Domestic</td><td>Yes</td></tr><tr><td>Yellow</td><td>Sports</td><td>Domestic</td><td>No</td></tr><tr><td>Yellow</td><td>Sports</td><td>Imported</td><td>Yes</td></tr><tr><td>Yellow</td><td>SUV</td><td>Imported</td><td>No</td></tr><tr><td>Yellow</td><td>SUV</td><td>Imported</td><td>Yes</td></tr><tr><td>Yellow</td><td>SUV</td><td>Domestic</td><td>No</td></tr><tr><td>Red</td><td>SUV</td><td>Imported</td><td>No</td></tr><tr><td>Red</td><td>Sports</td><td>Imported</td><td>Yes</td></tr></table>`,
+hint:`Priors first, then 3 likelihoods per class from the rows of that class only.`,
+steps:[
+["Priors",`Yes = 5 rows, No = 5 rows → <span class=f>P(Yes) = 5/10 = 0.5</span>, <span class=f>P(No) = 0.5</span>`],
+["Likelihoods (count within each class)",`<table><tr><th>Feature</th><th>Stolen = Yes (5)</th><th>Stolen = No (5)</th></tr><tr><td>Color = Red</td><td>3/5</td><td>2/5</td></tr><tr><td>Type = SUV</td><td>1/5</td><td>3/5</td></tr><tr><td>Origin = Domestic</td><td>2/5</td><td>3/5</td></tr></table>`],
+["Multiply",`<span class=fb>P(Yes)·P(Red|Y)·P(SUV|Y)·P(Dom|Y) = 0.5 × 0.6 × 0.2 × 0.4 = 0.024
+P(No) ·P(Red|N)·P(SUV|N)·P(Dom|N) = 0.5 × 0.4 × 0.6 × 0.6 = 0.072</span>`],
+["Decide",`0.072 > 0.024 → <b class=g>Not stolen (No)</b><br>Normalised: P(No | x) = 0.072/(0.072 + 0.024) = <b>0.75</b>`]
+],
+ans:`Yes: 0.024, No: 0.072 → classified as NOT stolen.`,
+tip:`This exact table appeared in both 2023 and 2024. Write the likelihood table neatly. It's 5–8 easy marks.`},
+
+{b:4,title:"Sigmoid derivative & log-loss",pyq:"2023",
+q:`Write the {{sigmoid|sigmoid function}} and derive σ′(z) = σ(1 − σ). Explain the {{logloss|logistic cost function}} and why we don't use MSE.`,
+hint:`Write σ = (1 + e⁻ᶻ)⁻¹ and use the chain rule.`,
+steps:[
+["Sigmoid",`<span class=fb>σ(z) = 1 / (1 + e⁻ᶻ)       range (0, 1),   σ(0) = 0.5</span><svg class=diag width="320" height="120" viewBox="0 0 320 120"><line x1="10" y1="100" x2="310" y2="100" stroke="#3a4160"/><line x1="160" y1="10" x2="160" y2="110" stroke="#3a4160"/><line x1="10" y1="20" x2="310" y2="20" stroke="#3a4160" stroke-dasharray="4"/><path d="M10 99 C 110 99, 120 98, 140 85 S 175 35, 190 25 S 230 20, 310 20" stroke="#22d3ee" stroke-width="2.5" fill="none"/><text x="166" y="64" fill="#8b91a8" font-size="11" font-family="Inter">0.5</text><text x="290" y="15" fill="#8b91a8" font-size="11" font-family="Inter">1</text></svg>`],
+["Derivative",`<span class=fb>σ(z) = (1 + e⁻ᶻ)⁻¹
+σ′(z) = −1·(1 + e⁻ᶻ)⁻² · (−e⁻ᶻ) = e⁻ᶻ / (1 + e⁻ᶻ)²
+      = [1/(1 + e⁻ᶻ)] · [e⁻ᶻ/(1 + e⁻ᶻ)]
+      = σ(z) · [1 − 1/(1 + e⁻ᶻ)]        since e⁻ᶻ/(1+e⁻ᶻ) = 1 − σ
+      = σ(z)(1 − σ(z))  ∎</span>`],
+["Logistic cost (log-loss)",`<span class=fb>Cost(h, y) = −log(h)       if y = 1
+           = −log(1 − h)   if y = 0
+J(θ) = −(1/m) Σ [ y log h(x) + (1 − y) log(1 − h(x)) ]</span>If y = 1 and h → 1, the cost → 0. If y = 1 but h → 0 (confidently wrong), the cost → ∞. It heavily punishes confident mistakes.`],
+["Why not MSE?",`Plugging the sigmoid into (h − y)² makes J <b>non-convex</b>: a wavy surface with many local minima, where gradient descent can get stuck. Log-loss is <b>convex</b>, so it has a single global minimum. It also comes from <b>maximum likelihood</b> estimation.`]
+],
+ans:`σ = 1/(1 + e⁻ᶻ), σ′ = σ(1 − σ). J = −(1/m)Σ[y log h + (1 − y)log(1 − h)]. MSE with the sigmoid is non-convex.`},
+
+{b:4,title:"Logistic regression: one GD step",pyq:"2024",must:1,
+q:`Exam scores x = [50, 55, 60, 65, 70, 75, 80, 85, 90, 95] with pass/fail y = [0, 0, 0, 1, 1, 1, 1, 1, 1, 1]. Starting from θ₀ = θ₁ = 0 with learning rate 0.3, do one iteration of {{gd|gradient descent}} for {{logistic|logistic regression}}.`,
+hint:`With θ = 0, every z = 0, so every h = σ(0) = 0.5. That makes the computation easy.`,
+steps:[
+["Predictions",`θ₀ = θ₁ = 0 → z = 0 for all students → <span class=f>h = σ(0) = 0.5</span> for everyone.`],
+["Errors h − y",`For y = 0 (x = 50, 55, 60): h − y = <b>+0.5</b><br>For y = 1 (x = 65 … 95, 7 students): h − y = <b>−0.5</b>`],
+["Gradients (m = 10)",`<span class=fb>∂J/∂θ₀ = (1/10) Σ(h − y)   = (1/10)[3(0.5) + 7(−0.5)] = (1.5 − 3.5)/10 = −0.2
+
+∂J/∂θ₁ = (1/10) Σ(h − y)·x
+       = (1/10)[0.5(50+55+60) − 0.5(65+70+75+80+85+90+95)]
+       = (1/10)[0.5(165) − 0.5(560)]
+       = (82.5 − 280)/10 = −19.75</span>`],
+["Update",`<span class=fb>θ₀ = 0 − 0.3(−0.2)   = 0.06
+θ₁ = 0 − 0.3(−19.75) = 5.925</span>Without the 1/m factor: θ₀ = 0.6, θ₁ = 59.25. State which convention you're using.`],
+["Sanity check",`New z for x = 50: 0.06 + 5.925(50) = 296 → h ≈ 1, which is wrong (that student failed). The step overshot because x is unscaled (around 50–95). In practice you'd {{scaling|scale}} x first. Mention this for a bonus mark.`]
+],
+ans:`θ₀ = 0.06, θ₁ = 5.925 (using the 1/m convention).`},
+
+{b:4,title:"Perceptrons for AND and NOR",pyq:"2023, 2024",must:1,
+q:`Design {{perceptron|perceptrons}} (weights, bias, diagram) for the <b>AND</b> gate and the <b>NOR</b> gate. Verify each against its truth table.`,
+hint:`Output 1 if w₁x₁ + w₂x₂ + b > 0. For AND, the sum must cross the threshold only when both inputs are 1.`,
+steps:[
+["Perceptron model",`<span class=fb>net = w₁x₁ + w₂x₂ + b
+output = 1 if net > 0, else 0   (step activation)</span><svg class=diag width="380" height="130" viewBox="0 0 380 130" font-family="Inter" font-size="13"><circle cx="40" cy="35" r="18" fill="#1c2133" stroke="#a78bfa"/><text x="40" y="40" fill="#e6e8f0" text-anchor="middle">x₁</text><circle cx="40" cy="95" r="18" fill="#1c2133" stroke="#a78bfa"/><text x="40" y="100" fill="#e6e8f0" text-anchor="middle">x₂</text><circle cx="200" cy="65" r="28" fill="#1c2133" stroke="#22d3ee"/><text x="200" y="70" fill="#e6e8f0" text-anchor="middle">Σ | step</text><line x1="58" y1="38" x2="173" y2="58" stroke="#3a4160"/><line x1="58" y1="92" x2="173" y2="72" stroke="#3a4160"/><text x="110" y="38" fill="#fbbf24">w₁</text><text x="110" y="100" fill="#fbbf24">w₂</text><text x="200" y="20" fill="#fbbf24" text-anchor="middle">b</text><line x1="200" y1="25" x2="200" y2="37" stroke="#3a4160"/><line x1="228" y1="65" x2="330" y2="65" stroke="#3a4160"/><text x="345" y="70" fill="#e6e8f0">y</text></svg>`],
+["AND: w₁ = 1, w₂ = 1, b = −1.5",`<table><tr><th>x₁</th><th>x₂</th><th>net = x₁ + x₂ − 1.5</th><th>y</th><th>AND</th></tr><tr><td>0</td><td>0</td><td>−1.5</td><td>0</td><td>0 ✓</td></tr><tr><td>0</td><td>1</td><td>−0.5</td><td>0</td><td>0 ✓</td></tr><tr><td>1</td><td>0</td><td>−0.5</td><td>0</td><td>0 ✓</td></tr><tr><td>1</td><td>1</td><td>0.5</td><td>1</td><td>1 ✓</td></tr></table>`],
+["NOR: w₁ = −1, w₂ = −1, b = 0.5",`NOR = NOT(OR): the output is 1 only for (0,0).<table><tr><th>x₁</th><th>x₂</th><th>net = −x₁ − x₂ + 0.5</th><th>y</th><th>NOR</th></tr><tr><td>0</td><td>0</td><td>0.5</td><td>1</td><td>1 ✓</td></tr><tr><td>0</td><td>1</td><td>−0.5</td><td>0</td><td>0 ✓</td></tr><tr><td>1</td><td>0</td><td>−0.5</td><td>0</td><td>0 ✓</td></tr><tr><td>1</td><td>1</td><td>−1.5</td><td>0</td><td>0 ✓</td></tr></table>`],
+["Other gates (quick reference)",`OR: w = (1, 1), b = −0.5 · NAND: w = (−1, −1), b = 1.5 · NOT: w = −1, b = 0.5. All of these are {{linsep|linearly separable}}, so a single perceptron can represent them.<br>Learning rule, if they ask for training: <span class=f>wᵢ ← wᵢ + η(t − o)xᵢ</span>`]
+],
+ans:`AND: w₁ = w₂ = 1, b = −1.5. NOR: w₁ = w₂ = −1, b = 0.5 (step activation, output 1 if net > 0).`},
+
+{b:4,title:"XOR & the MLP solution",pyq:"2019, 2023",must:1,
+q:`Can a single-layer perceptron solve {{xor|XOR}}? Justify with a plot. Show how an {{mlp|MLP}} solves it (hidden units computing OR and NAND).`,
+hint:`Plot the 4 points. Can one straight line put (0,1) and (1,0) on one side and (0,0) and (1,1) on the other?`,
+steps:[
+["No, and here's why",`A perceptron's decision boundary is a <b>single straight line</b> (w₁x₁ + w₂x₂ + b = 0). XOR's positive points (0,1) and (1,0) sit on <b>opposite corners</b>, so no single line separates them from (0,0) and (1,1). XOR is <b>not {{linsep|linearly separable}}</b>.<svg class=diag width="200" height="170" viewBox="0 0 200 170" font-family="Inter" font-size="12"><line x1="30" y1="140" x2="190" y2="140" stroke="#3a4160"/><line x1="30" y1="10" x2="30" y2="140" stroke="#3a4160"/><circle cx="50" cy="120" r="9" fill="#f87171"/><circle cx="160" cy="30" r="9" fill="#f87171"/><circle cx="50" cy="30" r="9" fill="#34d399"/><circle cx="160" cy="120" r="9" fill="#34d399"/><text x="50" y="160" fill="#8b91a8" text-anchor="middle">0</text><text x="160" y="160" fill="#8b91a8" text-anchor="middle">1</text><text x="18" y="124" fill="#8b91a8">0</text><text x="18" y="34" fill="#8b91a8">1</text><text x="105" y="80" fill="#8b91a8" text-anchor="middle">no single line works</text></svg>Green = output 1, red = output 0.<br>Proof by contradiction: we'd need b ≤ 0 (from (0,0)), w₁ + b > 0, w₂ + b > 0, and w₁ + w₂ + b ≤ 0. Adding the middle two gives w₁ + w₂ + 2b > 0, so w₁ + w₂ + b > −b ≥ 0, a contradiction.`],
+["Key idea",`XOR(x₁, x₂) = AND( OR(x₁, x₂), NAND(x₁, x₂) ). Each piece is linearly separable, so stack them in 2 layers.`],
+["MLP weights",`<span class=fb>Hidden h₁ = OR:    w = (1, 1),   b = −0.5
+Hidden h₂ = NAND:  w = (−1, −1), b = 1.5
+Output y  = AND(h₁, h₂): w = (1, 1), b = −1.5     (all step activations)</span><svg class=diag width="420" height="150" viewBox="0 0 420 150" font-family="Inter" font-size="12"><circle cx="40" cy="40" r="17" fill="#1c2133" stroke="#a78bfa"/><text x="40" y="45" fill="#e6e8f0" text-anchor="middle">x₁</text><circle cx="40" cy="110" r="17" fill="#1c2133" stroke="#a78bfa"/><text x="40" y="115" fill="#e6e8f0" text-anchor="middle">x₂</text><circle cx="200" cy="40" r="22" fill="#1c2133" stroke="#22d3ee"/><text x="200" y="44" fill="#e6e8f0" text-anchor="middle">h₁ OR</text><circle cx="200" cy="110" r="22" fill="#1c2133" stroke="#22d3ee"/><text x="200" y="114" fill="#e6e8f0" text-anchor="middle">h₂ NAND</text><circle cx="350" cy="75" r="22" fill="#1c2133" stroke="#34d399"/><text x="350" y="79" fill="#e6e8f0" text-anchor="middle">y AND</text><g stroke="#3a4160"><line x1="57" y1="40" x2="178" y2="40"/><line x1="57" y1="45" x2="180" y2="102"/><line x1="57" y1="105" x2="180" y2="48"/><line x1="57" y1="110" x2="178" y2="110"/><line x1="222" y1="45" x2="330" y2="70"/><line x1="222" y1="105" x2="330" y2="80"/></g><g fill="#fbbf24"><text x="110" y="34">1</text><text x="80" y="64">−1</text><text x="80" y="95">1</text><text x="110" y="125">−1</text><text x="275" y="50">1</text><text x="275" y="108">1</text></g></svg>`],
+["Verify",`<table><tr><th>x₁</th><th>x₂</th><th>h₁ = OR</th><th>h₂ = NAND</th><th>y = AND(h₁, h₂)</th><th>XOR</th></tr><tr><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0 ✓</td></tr><tr><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1 ✓</td></tr><tr><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1 ✓</td></tr><tr><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0 ✓</td></tr></table>The hidden layer <b>transforms</b> the inputs into a space where the problem becomes linearly separable.`]
+],
+ans:`No: XOR is not linearly separable. An MLP with h₁ = OR, h₂ = NAND and output = AND(h₁, h₂) solves it.`},
+
+{b:4,title:"Single neuron output",pyq:"2021, 2022",
+q:`A neuron has inputs (0.8, 0.6, 0.4), weights [0.2, 0.1, −0.3] and bias 0.35. Find its output using a binary {{sigmoid|sigmoid}}.`,
+hint:`net = Σwx + b, then σ(net).`,
+steps:[
+["Net input",`<span class=fb>net = 0.8(0.2) + 0.6(0.1) + 0.4(−0.3) + 0.35
+    = 0.16 + 0.06 − 0.12 + 0.35
+    = 0.45</span>`],
+["Binary sigmoid",`<span class=fb>y = 1 / (1 + e^(−0.45)) = 1 / (1 + 0.6376) = 1 / 1.6376 = 0.611</span>`],
+["Bipolar sigmoid (often asked as well)",`<span class=fb>y = (1 − e^(−0.45)) / (1 + e^(−0.45)) = 0.3624 / 1.6376 = 0.221</span>`]
+],
+ans:`net = 0.45. Binary sigmoid output = 0.611 (bipolar = 0.221).`},
+
+{b:4,title:"Forward pass through a 2-2-2 network",pyq:"2024",must:1,
+q:`In a 2-2-2 network, x₁ = 0.3 and x₂ = 0.5. The weights are x₁→h₁ = 0.1, x₁→h₂ = 0.2, x₂→h₁ = 0.3, x₂→h₂ = 0.4, h₁→y₁ = 0.4, h₁→y₂ = 0.2, h₂→y₁ = 0.3, h₂→y₂ = 0.4. Both biases are 0.5 and every unit uses {{sigmoid|sigmoid}}. Do the {{forward|forward pass}} to find y₁ and y₂.`,
+hint:`Hidden layer first, then use h₁ and h₂ as inputs to the output layer.`,
+steps:[
+["Network",`<svg class=diag width="440" height="170" viewBox="0 0 440 170" font-family="Inter" font-size="12"><circle cx="50" cy="45" r="18" fill="#1c2133" stroke="#a78bfa"/><text x="50" y="50" fill="#e6e8f0" text-anchor="middle">x₁</text><circle cx="50" cy="125" r="18" fill="#1c2133" stroke="#a78bfa"/><text x="50" y="130" fill="#e6e8f0" text-anchor="middle">x₂</text><circle cx="220" cy="45" r="18" fill="#1c2133" stroke="#22d3ee"/><text x="220" y="50" fill="#e6e8f0" text-anchor="middle">h₁</text><circle cx="220" cy="125" r="18" fill="#1c2133" stroke="#22d3ee"/><text x="220" y="130" fill="#e6e8f0" text-anchor="middle">h₂</text><circle cx="390" cy="45" r="18" fill="#1c2133" stroke="#34d399"/><text x="390" y="50" fill="#e6e8f0" text-anchor="middle">y₁</text><circle cx="390" cy="125" r="18" fill="#1c2133" stroke="#34d399"/><text x="390" y="130" fill="#e6e8f0" text-anchor="middle">y₂</text><g stroke="#3a4160"><line x1="68" y1="45" x2="202" y2="45"/><line x1="66" y1="53" x2="204" y2="117"/><line x1="66" y1="117" x2="204" y2="53"/><line x1="68" y1="125" x2="202" y2="125"/><line x1="238" y1="45" x2="372" y2="45"/><line x1="236" y1="53" x2="374" y2="117"/><line x1="236" y1="117" x2="374" y2="53"/><line x1="238" y1="125" x2="372" y2="125"/></g><g fill="#fbbf24"><text x="130" y="38">0.1</text><text x="95" y="72">0.2</text><text x="95" y="108">0.3</text><text x="130" y="142">0.4</text><text x="300" y="38">0.4</text><text x="265" y="72">0.2</text><text x="265" y="108">0.3</text><text x="300" y="142">0.4</text></g><text x="220" y="165" fill="#8b91a8" text-anchor="middle">b₁ = 0.5</text><text x="390" y="165" fill="#8b91a8" text-anchor="middle">b₂ = 0.5</text></svg>`],
+["Hidden layer",`<span class=fb>net_h1 = 0.1(0.3) + 0.3(0.5) + 0.5 = 0.03 + 0.15 + 0.5 = 0.68
+h₁ = σ(0.68) = 1/(1 + e^−0.68) = 1/(1 + 0.5066) = 0.6637
+
+net_h2 = 0.2(0.3) + 0.4(0.5) + 0.5 = 0.06 + 0.20 + 0.5 = 0.76
+h₂ = σ(0.76) = 1/(1 + 0.4677) = 0.6814</span>`],
+["Output layer",`<span class=fb>net_y1 = 0.4(0.6637) + 0.3(0.6814) + 0.5 = 0.2655 + 0.2044 + 0.5 = 0.9699
+y₁ = σ(0.9699) = 1/(1 + 0.3791) = 0.7251
+
+net_y2 = 0.2(0.6637) + 0.4(0.6814) + 0.5 = 0.1327 + 0.2726 + 0.5 = 0.9053
+y₂ = σ(0.9053) = 1/(1 + 0.4044) = 0.7120</span>`]
+],
+ans:`h₁ = 0.6637, h₂ = 0.6814 → y₁ = 0.7251, y₂ = 0.7120`,
+tip:`Write the net input and the activation on separate lines for every neuron. The marks are given step by step.`},
+
+{b:4,title:"Backpropagation",pyq:"2023",
+q:`Explain the {{backprop|backpropagation}} algorithm step by step, and write the δ formulas for output and hidden units.`,
+hint:`Forward pass → error → δ at the output → δ at the hidden layer → update the weights.`,
+steps:[
+["Goal",`Train an {{mlp|MLP}} by minimising <span class=f>E = ½ Σₖ (tₖ − oₖ)²</span> with {{gd|gradient descent}}. The hidden units have no target values, so the <b>chain rule</b> propagates the output error <b>backward</b> to give every weight its gradient.`],
+["Algorithm",`<span class=fb>Initialise all weights to small random numbers
+Repeat for each epoch, for each training example (x, t):
+ 1. FORWARD:  compute the output of every unit, layer by layer
+ 2. Output units k:   δₖ = oₖ(1 − oₖ)(tₖ − oₖ)
+ 3. Hidden units h:   δₕ = oₕ(1 − oₕ) Σₖ wₖₕ δₖ
+ 4. UPDATE every weight:  wⱼᵢ ← wⱼᵢ + η · δⱼ · xⱼᵢ
+Until the error is small enough / max epochs</span>(oₖ(1 − oₖ) is the {{sigmoid|sigmoid derivative}}; xⱼᵢ is the input from unit i into unit j.)`],
+["Intuition",`The output error tells us how wrong each output was. Each hidden unit gets <b>blamed</b> in proportion to how strongly it's connected (wₖₕ) to the erroneous outputs. Every weight then moves a little in the direction that reduces the error.`],
+["Practical points",`<ul class=b><li>Initialise <b>randomly</b>, not to zero. With zeros, every hidden unit learns the same thing (the symmetry never breaks).</li><li>The error surface is non-convex, so training can get stuck in <b>local minima</b>. A <b>momentum</b> term helps: Δw(n) = ηδx + αΔw(n−1).</li><li>Prevent overfitting with a validation set and early stopping.</li><li>Sigmoid can cause <b>vanishing gradients</b> in deep nets, which is why ReLU is used there.</li></ul>`]
+],
+ans:`Forward pass; δₖ = oₖ(1 − oₖ)(tₖ − oₖ); δₕ = oₕ(1 − oₕ)Σwₖₕδₖ; wⱼᵢ += η·δⱼ·xⱼᵢ; repeat for many epochs.`},
+
+{b:4,title:"Support vectors & the margin",pyq:"2023, 2024",
+q:`Explain {{supportvec|support vectors}} and {{margin|marginal distance}}. Show that the margin width is 2/‖w‖. For w = (1, 1) and b = −3, find the margin and check whether (2, 2) is a support vector.`,
+hint:`The distance from a point x to the plane w·x + b = 0 is |w·x + b| / ‖w‖.`,
+steps:[
+["The picture",`<svg class=diag width="320" height="200" viewBox="0 0 320 200" font-family="Inter" font-size="11"><line x1="40" y1="190" x2="250" y2="10" stroke="#e6e8f0" stroke-width="2"/><line x1="0" y1="160" x2="190" y2="0" stroke="#7c6cff" stroke-dasharray="5"/><line x1="90" y1="200" x2="310" y2="15" stroke="#7c6cff" stroke-dasharray="5"/><g fill="#34d399"><circle cx="60" cy="60" r="6"/><circle cx="35" cy="100" r="6"/><circle cx="90" cy="30" r="6"/><circle cx="95" cy="80" r="7" stroke="#fff" stroke-width="2"/></g><g fill="#f87171"><rect x="190" y="110" width="11" height="11"/><rect x="240" y="150" width="11" height="11"/><rect x="260" y="90" width="11" height="11"/><rect x="155" y="135" width="12" height="12" stroke="#fff" stroke-width="2"/></g><text x="200" y="28" fill="#e6e8f0">w·x + b = 0</text><text x="105" y="12" fill="#a5b4fc">+1</text><text x="285" y="45" fill="#a5b4fc">−1</text><text x="100" y="98" fill="#fff">SV</text><text x="135" y="160" fill="#fff">SV</text></svg>`],
+["Definitions",`<b>Support vectors</b>: the training points closest to the decision boundary, lying exactly on the margin planes w·x + b = ±1. They alone determine the hyperplane; removing any other point changes nothing.<br><b>Marginal distance</b>: the perpendicular distance between the two margin planes. The {{svm|SVM}} chooses the hyperplane that <b>maximises</b> it, for better generalisation.`],
+["Proof: margin = 2/‖w‖",`<span class=fb>distance from x to the hyperplane = |w·x + b| / ‖w‖
+support vectors satisfy |w·x + b| = 1  →  each lies 1/‖w‖ from the hyperplane
+margin = 1/‖w‖ + 1/‖w‖ = 2/‖w‖</span>So maximising the margin ⇔ minimising ‖w‖ ⇔ <span class=f>min ½‖w‖² s.t. yᵢ(w·xᵢ + b) ≥ 1</span>`],
+["The numerical",`<span class=fb>‖w‖ = √(1² + 1²) = √2 = 1.414
+margin = 2/√2 = √2 = 1.414
+(2,2):  w·x + b = 2 + 2 − 3 = 1  → class +1, and |…| = 1  → lies ON the margin plane
+distance to the hyperplane = 1/√2 = 0.707</span>So <b class=g>(2, 2) is a support vector</b>.`]
+],
+ans:`Margin = 2/‖w‖ = 1.414. (2, 2) gives w·x + b = 1, so it lies on the margin and is a support vector.`,
+tip:`For the 2024 figure question: the support vectors are the circle and the triangle closest to the line ((2,3) and (3,2.5)). Draw dashed lines through them, parallel to the boundary.`},
+
+{b:4,title:"Soft margin, kernels, multi-class SVM",pyq:"",
+q:`Explain the {{softmargin|soft margin}} (C), the {{kernel|kernel trick}}, and how SVM handles more than 2 classes.`,
+hint:`Real data overlaps. And some data needs a curve, not a line.`,
+steps:[
+["Soft margin",`Real data is rarely perfectly separable. Slack variables ξᵢ ≥ 0 let individual points violate the margin:<span class=fb>min ½‖w‖² + C Σξᵢ   s.t.  yᵢ(w·xᵢ + b) ≥ 1 − ξᵢ</span>ξ = 0: correct side of the margin; 0 < ξ < 1: inside the margin but still correctly classified; ξ > 1: misclassified.<br><b>Large C</b> → violations are expensive → narrow margin, fits the training data closely (low bias, high variance). <b>Small C</b> → wide margin, tolerates errors (higher bias, lower variance).`],
+["Kernel trick",`When the classes need a curved boundary, map the data to a higher dimension where a flat hyperplane separates them. SVM only uses <b>dot products</b>, so replace xᵢ·xⱼ with K(xᵢ, xⱼ). The mapping is never computed explicitly.<span class=fb>Polynomial: K = (1 + xᵢ·xⱼ)^d
+RBF:        K = exp(−γ‖xᵢ − xⱼ‖²)    (large γ → wiggly boundary → overfit)</span>Example: 1D points −2(+), −1(−), 1(−), 2(+) can't be split by one threshold. Map x → (x, x²): the + points have x² = 4 and the − points have x² = 1, so the horizontal line x² = 2.5 separates them.`],
+["Multi-class",`{{ovo|One-vs-One}}: one SVM per pair of classes, K(K−1)/2 in total; predict by majority vote. <b>One-vs-All</b>: K SVMs (each class vs the rest); pick the class with the largest decision value w·x + b. E.g. K = 4 → OvO needs 6 classifiers, OvA needs 4.`]
+],
+ans:`Soft margin = slack variables with penalty C (large C → narrow margin). Kernels compute high-dimensional dot products implicitly. Multi-class via OvO (K(K−1)/2 classifiers) or OvA (K classifiers).`},
+
+/* ---------------- BLOCK 5 ---------------- */
+{b:5,title:"Distance metrics & clustering approaches",pyq:"",
+q:`For (0, 3, 4, 5) and (7, 6, 3, −1), compute the {{euclidean|Euclidean}}, {{manhattan|Manhattan}} and {{chebyshev|Chebyshev}} distances. Name 3 {{clusterapproach|approaches to clustering}}.`,
+hint:`First the absolute differences per coordinate, then apply each formula.`,
+steps:[
+["Differences",`|0−7| = 7, |3−6| = 3, |4−3| = 1, |5−(−1)| = 6`],
+["Distances",`<span class=fb>Euclidean = √(49 + 9 + 1 + 36) = √95 = 9.747
+Manhattan = 7 + 3 + 1 + 6           = 17
+Chebyshev = max(7, 3, 1, 6)         = 7
+(Minkowski p=3 = (343 + 27 + 1 + 216)^(1/3) = 587^(1/3) = 8.37)</span>Note the ordering: Chebyshev ≤ Euclidean ≤ Manhattan, always.`],
+["Approaches to clustering",`<ul class=b><li><b>Partitioning</b>: split into k flat groups ({{kmeans|k-means}}, k-medoids)</li><li><b>Hierarchical</b>: a tree of nested clusters ({{hier|agglomerative / divisive}})</li><li><b>Density-based</b>: dense regions are clusters, sparse points are noise; finds arbitrary shapes (DBSCAN)</li><li>Also: grid-based (STING), model-based (Gaussian mixtures + EM)</li></ul>`]
+],
+ans:`Euclidean = 9.747, Manhattan = 17, Chebyshev = 7. Approaches: partitioning, hierarchical, density-based.`},
+
+{b:5,title:"K-means iteration (2D, Euclidean)",pyq:"2024",must:1,
+q:`Points: O1(2, 4), O2(4, 6), O3(6, 8), O4(10, 4), O5(12, 4). Do one iteration of {{kmeans|k-means}} with O2 and O5 as the initial centres, using Euclidean distance. Give the updated {{centroid|centres}}.`,
+hint:`Distance from every point to both centres, assign each to the nearer one, then average.`,
+steps:[
+["Initial centres",`C1 = O2 = (4, 6), C2 = O5 = (12, 4)`],
+["Assignment step",`<table><tr><th>Point</th><th>d to C1 (4,6)</th><th>d to C2 (12,4)</th><th>Cluster</th></tr><tr><td>O1 (2,4)</td><td>√(4+4) = 2.83</td><td>√(100+0) = 10</td><td>C1</td></tr><tr><td>O2 (4,6)</td><td>0</td><td>√(64+4) = 8.25</td><td>C1</td></tr><tr><td>O3 (6,8)</td><td>√(4+4) = 2.83</td><td>√(36+16) = 7.21</td><td>C1</td></tr><tr><td>O4 (10,4)</td><td>√(36+4) = 6.32</td><td>√(4+0) = 2</td><td>C2</td></tr><tr><td>O5 (12,4)</td><td>8.25</td><td>0</td><td>C2</td></tr></table>`],
+["Update step",`<span class=fb>C1 = {O1, O2, O3} → ((2+4+6)/3, (4+6+8)/3) = (4, 6)
+C2 = {O4, O5}     → ((10+12)/2, (4+4)/2)   = (11, 4)</span>`]
+],
+ans:`Clusters {O1, O2, O3} and {O4, O5}. New centres (4, 6) and (11, 4).`},
+
+{b:5,title:"K-means iteration (3D, Manhattan)",pyq:"2023",
+q:`Do one iteration of {{kmeans|k-means}} on (1,2,2), (2,4,1), (2,3,1), (6,3,8), (5,2,9), (1,4,3), with initial centres C1 = (1,2,3) and C2 = (3,4,5), using {{manhattan|Manhattan}} distance.`,
+hint:`Manhattan = the sum of |differences| over all 3 coordinates. Watch out for a tie.`,
+steps:[
+["Distances",`<table><tr><th>Point</th><th>to C1 (1,2,3)</th><th>to C2 (3,4,5)</th><th>Cluster</th></tr><tr><td>P1 (1,2,2)</td><td>0+0+1 = 1</td><td>2+2+3 = 7</td><td>C1</td></tr><tr><td>P2 (2,4,1)</td><td>1+2+2 = 5</td><td>1+0+4 = 5</td><td>tie → C1*</td></tr><tr><td>P3 (2,3,1)</td><td>1+1+2 = 4</td><td>1+1+4 = 6</td><td>C1</td></tr><tr><td>P4 (6,3,8)</td><td>5+1+5 = 11</td><td>3+1+3 = 7</td><td>C2</td></tr><tr><td>P5 (5,2,9)</td><td>4+0+6 = 10</td><td>2+2+4 = 8</td><td>C2</td></tr><tr><td>P6 (1,4,3)</td><td>0+2+0 = 2</td><td>2+0+2 = 4</td><td>C1</td></tr></table>*Tie: state your rule, e.g. "ties go to the lower-numbered cluster".`],
+["New centres",`<span class=fb>C1 = {P1, P2, P3, P6} → ((1+2+2+1)/4, (2+4+3+4)/4, (2+1+1+3)/4) = (1.5, 3.25, 1.75)
+C2 = {P4, P5}         → ((6+5)/2, (3+2)/2, (8+9)/2)                 = (5.5, 2.5, 8.5)</span>`],
+["If P2 went to C2 instead",`C1 = {P1, P3, P6} → (1.33, 3, 2); C2 = {P2, P4, P5} → (4.33, 3, 6). Either answer is acceptable when you state the tie rule.`]
+],
+ans:`C1 = {P1, P2, P3, P6} → (1.5, 3.25, 1.75); C2 = {P4, P5} → (5.5, 2.5, 8.5), with ties assigned to C1.`},
+
+{b:5,title:"Complete-linkage agglomerative clustering",pyq:"2024",must:1,
+q:`Cluster P1(1, 1), P2(1.5, 1.5), P3(5, 5), P4(3, 4) with {{hier|agglomerative clustering}}, using <b>complete</b> {{linkage|linkage}} and Euclidean distance. Draw the {{dendrogram|dendrogram}}. How would single linkage change it?`,
+hint:`Build the distance matrix, merge the closest pair, and update the matrix with MAX (complete linkage).`,
+steps:[
+["Distance matrix",`<table><tr><th></th><th>P1</th><th>P2</th><th>P3</th><th>P4</th></tr><tr><th>P1</th><td>0</td><td class=hl>0.707</td><td>5.657</td><td>3.606</td></tr><tr><th>P2</th><td></td><td>0</td><td>4.950</td><td>2.915</td></tr><tr><th>P3</th><td></td><td></td><td>0</td><td>2.236</td></tr><tr><th>P4</th><td></td><td></td><td></td><td>0</td></tr></table>e.g. P1–P2 = √(0.25 + 0.25) = 0.707; P3–P4 = √(4 + 1) = 2.236`],
+["Merge 1",`The smallest distance is 0.707 → merge <b>{P1, P2}</b> at height 0.707.<br>Update with complete linkage (MAX):<span class=fb>d({P1,P2}, P3) = max(5.657, 4.950) = 5.657
+d({P1,P2}, P4) = max(3.606, 2.915) = 3.606
+d(P3, P4)      = 2.236</span>`],
+["Merge 2 & 3",`The smallest is now 2.236 → merge <b>{P3, P4}</b> at 2.236.<br>d({P1,P2}, {P3,P4}) = max(5.657, 3.606, 4.950, 2.915) = <b>5.657</b> → final merge at 5.657.<br>For 2 clusters: <b>{P1, P2}</b> and <b>{P3, P4}</b>.`],
+["Dendrogram",`<svg class=diag width="360" height="200" viewBox="0 0 360 200" font-family="Inter" font-size="12"><line x1="40" y1="170" x2="40" y2="15" stroke="#3a4160"/><g fill="#8b91a8"><text x="34" y="172" text-anchor="end">0</text><text x="34" y="148" text-anchor="end">0.7</text><text x="34" y="111" text-anchor="end">2.24</text><text x="34" y="30" text-anchor="end">5.66</text></g><g stroke="#f472b6" stroke-width="2" fill="none"><path d="M80 170 V145 H130 V170"/><path d="M200 170 V108 H260 V170"/><path d="M105 145 V27 H230 V108"/></g><g fill="#e6e8f0" text-anchor="middle"><text x="80" y="188">P1</text><text x="130" y="188">P2</text><text x="200" y="188">P4</text><text x="260" y="188">P3</text></g><line x1="45" y1="70" x2="320" y2="70" stroke="#fbbf24" stroke-dasharray="4"/><text x="325" y="74" fill="#fbbf24">cut → 2 clusters</text></svg>`],
+["With single linkage (MIN)",`Same first two merges (0.707 and 2.236), but the final merge happens at min(5.657, 3.606, 4.950, 2.915) = <b>2.915</b> instead of 5.657. Same clusters, a lower final height. Single linkage merges based on the <b>closest</b> pair, which can cause the chaining effect.`]
+],
+ans:`{P1,P2} at 0.707 → {P3,P4} at 2.236 → all at 5.657 (complete linkage). With single linkage the last merge is at 2.915.`},
+
+{b:5,title:"K-means: uses, limits, k-means vs hierarchical",pyq:"2023",
+q:`What is {{kmeans|k-means}} used for, and what are its limitations? How do you choose k? Compare k-means with {{hier|hierarchical clustering}}.`,
+hint:`Think about what k-means assumes about cluster shape and initialisation.`,
+steps:[
+["Used for",`Partitioning unlabelled data into k groups: <b>customer segmentation</b>, image compression (colour quantisation), document clustering, anomaly detection (points far from every centroid), and as a preprocessing step.<br>Objective: minimise <span class=f>WCSS = Σₖ Σ_{x∈Cₖ} ‖x − μₖ‖²</span>`],
+["Limitations",`<ul class=b><li>You must choose <b>k in advance</b></li><li>Converges to a <b>local optimum</b> that depends on the random initial centroids (fix: k-means++ or multiple restarts)</li><li>Assumes <b>spherical</b>, similarly sized clusters; fails on elongated or ring-shaped ones</li><li><b>Sensitive to outliers</b>, which pull the mean (fix: k-medoids)</li><li>Needs {{scaling|feature scaling}}; works only with numeric data</li></ul>`],
+["Choosing k",`{{elbow|Elbow method}}: plot WCSS against k and pick the "elbow" where adding clusters stops helping much. Or use the <b>silhouette score</b> (pick the k that maximises it), or domain knowledge.`],
+["K-means vs hierarchical",`<table><tr><th></th><th>K-means</th><th>Hierarchical</th></tr><tr><td class=l>k needed beforehand?</td><td>Yes</td><td>No: cut the dendrogram</td></tr><tr><td class=l>Output</td><td>Flat partition</td><td>Nested tree (dendrogram)</td></tr><tr><td class=l>Complexity</td><td>O(n·k·t), scales well</td><td>O(n²) memory, slow for large n</td></tr><tr><td class=l>Deterministic?</td><td>No (random initialisation)</td><td>Yes</td></tr><tr><td class=l>Cluster shape</td><td>Spherical</td><td>Depends on the linkage</td></tr><tr><td class=l>Can undo a step?</td><td>Yes (points get reassigned)</td><td>No (merges are final)</td></tr></table>`]
+],
+ans:`K-means partitions data into k groups (e.g. segmentation). Limits: k fixed in advance, local optima, spherical clusters, outliers. Choose k by elbow or silhouette. Comparison table above.`}
+];
+
+/* ===================== ENGINE ===================== */
+const $=s=>document.querySelector(s);
+const store=JSON.parse(localStorage.getItem("mlsprint")||'{"done":[],"cur":-1}');
+const save=()=>localStorage.setItem("mlsprint",JSON.stringify(store));
+let cur=-1, revealed=0;
+
+function fmt(s){return s.replace(/\{\{(\w+)(?:\|([^}]+))?\}\}/g,(m,k,l)=>{const g=G[k];if(!g)return l||k;return `<span class="c" data-k="${k}">${l||g.t}</span>`;});}
+function conceptsOf(q){const all=[q.q,q.hint||"",...q.steps.map(s=>s[1]),q.tip||""].join(" ");const ks=[];all.replace(/\{\{(\w+)/g,(m,k)=>{if(G[k]&&!ks.includes(k))ks.push(k)});return ks;}
+
+function renderList(filter=""){
+  const f=filter.toLowerCase();let h="";
+  BLOCKS.forEach(B=>{
+    const items=Q.map((q,i)=>({q,i})).filter(o=>o.q.b===B.n&&(!f||(o.q.title+" "+o.q.q+" "+conceptsOf(o.q).map(k=>G[k].t).join(" ")).toLowerCase().includes(f)));
+    if(!items.length)return;
+    const d=items.filter(o=>store.done.includes(o.i)).length;
+    h+=`<div class="blk"><div class="blk-h"><span><span class="dot" style="background:${B.col}"></span>${B.n}. ${B.t}</span><span>${B.time}</span></div>`;
+    items.forEach(({q,i})=>{h+=`<div class="qi ${i===cur?"active":""} ${store.done.includes(i)?"done":""} ${q.must?"must":""}" data-i="${i}"><span class="n">${store.done.includes(i)?"✓":i+1}</span><span class="t">${q.title}</span>${q.pyq?'<span class="star">★</span>':""}</div>`});
+    h+=`</div>`;
+  });
+  $("#qlist").innerHTML=h||'<p style="color:var(--muted);padding:20px;font-size:13px">No matches</p>';
+  document.querySelectorAll(".qi").forEach(el=>el.onclick=()=>{go(+el.dataset.i);$("#side").classList.remove("open")});
+  $("#doneCount").textContent=store.done.length;
+  $("#barFill").style.width=(store.done.length/Q.length*100)+"%";
+}
+
+function welcome(){
+  cur=-1;$("#controls").style.display="none";$("#crumb").textContent="Welcome";
+  $("#content").innerHTML=`<div class="welcome"><h2>ML Class Test Sprint</h2><p>45 questions, each with a step-by-step solution. Try each question yourself first, then reveal the solution one step at a time. Click any <span class="c" data-k="entropy">underlined concept</span> to learn what it means.</p>
+  <div class="grid5">${BLOCKS.map(B=>`<div class="bcard" data-b="${B.n}"><div class="bn" style="color:${B.col}">${B.u}</div><div class="bt">${B.t}</div><div class="bm">${Q.filter(q=>q.b===B.n).length} questions · ${B.time}</div></div>`).join("")}</div>
+  <button class="btn primary" style="margin:0 auto;font-size:16px;padding:14px 26px" onclick="go(${store.cur>=0?store.cur:0})">${store.cur>0?"Continue from Q"+(store.cur+1):"Start with Q1"} →</button>
+  <div class="keys"><span><span class="kbd">Space</span> next step</span><span><span class="kbd">A</span> reveal all</span><span><span class="kbd">H</span> hint</span><span><span class="kbd">N</span>/<span class="kbd">P</span> next/prev</span><span><span class="kbd">D</span> mark done</span><span><span class="kbd">Esc</span> close</span></div>
+  <p style="margin-top:22px;font-size:13px">★ = past-paper question · <span style="color:var(--warn)">gold ring</span> = must-do if short on time</p></div>`;
+  document.querySelectorAll(".bcard").forEach(c=>c.onclick=()=>go(Q.findIndex(q=>q.b===+c.dataset.b)));
+  bindConcepts();renderList($("#search").value);
+}
+
+function go(i){
+  if(i<0||i>=Q.length)return;
+  cur=i;revealed=0;store.cur=i;save();
+  history.replaceState(null,"","#q"+(i+1));
+  const q=Q[i],B=BLOCKS[q.b-1];
+  $("#controls").style.display="flex";
+  $("#crumb").innerHTML=`<span class="pill" style="background:${B.col}22;color:${B.col}">${B.u}</span> ${B.t}`;
+  const cs=conceptsOf(q);
+  $("#content").innerHTML=`
+   <div class="qhead"><span class="qnum">Question ${i+1} / ${Q.length}</span>${q.pyq?`<span class="tag pyq">★ PYQ ${q.pyq}</span>`:""}${q.must?'<span class="tag must">must-do</span>':""}</div>
+   <h2 class="qtitle">${q.title}</h2>
+   <div class="qcard">${fmt(q.q)}</div>
+   ${cs.length?`<div class="concepts"><span class="lbl">Concepts:</span>${cs.map(k=>`<span class="chip" data-k="${k}">${G[k].t}</span>`).join("")}</div>`:""}
+   <div class="hint-box" id="hint">💡 ${fmt(q.hint||"No hint for this one. You've got it!")}</div>
+   <div class="steps" id="steps"></div>`;
+  const c=$("#content");c.classList.remove("anim");void c.offsetWidth;c.classList.add("anim");
+  $("#main").scrollTop=0;
+  bindConcepts();updateControls();renderList($("#search").value);
+  const a=document.querySelector(".qi.active");a&&a.scrollIntoView({block:"nearest",behavior:"smooth"});
+}
+
+function revealNext(){
+  const q=Q[cur];if(!q)return;
+  const total=q.steps.length;
+  if(revealed<total){
+    const [h,b]=q.steps[revealed];const d=document.createElement("div");d.className="step";
+    d.innerHTML=`<div class="bubble">${revealed+1}</div><div class="body"><h4>${h}</h4>${fmt(b)}</div>`;
+    $("#steps").appendChild(d);revealed++;
+    if(revealed===total){
+      const f=document.createElement("div");f.className="final";f.innerHTML=`<h4>✓ Final Answer</h4><div class="ans">${fmt(q.ans)}</div>`;$("#steps").appendChild(f);
+      if(q.tip){const t=document.createElement("div");t.className="exam-tip";t.innerHTML=`<b>Exam tip:</b> ${fmt(q.tip)}`;$("#steps").appendChild(t);}
+    }
+    bindConcepts();
+    setTimeout(()=>d.scrollIntoView({behavior:"smooth",block:"center"}),60);
+  }else{go(cur+1);return;}
+  updateControls();
+}
+function revealAll(){while(revealed<Q[cur].steps.length)revealNext();}
+function updateControls(){
+  const q=Q[cur],t=q.steps.length;
+  $("#stepCount").textContent=`${revealed}/${t}`;
+  $("#stepBtn").innerHTML=revealed<t?`Reveal step ${revealed+1} <span class="kbd">Space</span>`:(cur<Q.length-1?`Next question → <span class="kbd">Space</span>`:`All done 🎉`);
+  $("#prevBtn").disabled=cur===0;$("#nextBtn").disabled=cur===Q.length-1;
+  $("#allBtn").disabled=revealed>=t;
+  const d=store.done.includes(cur);$("#doneBtn").classList.toggle("on",d);$("#doneBtn").innerHTML=d?'✓ <span class="lab">Done</span>':'○ <span class="lab">Mark done</span>';
+}
+function toggleDone(){
+  const k=store.done.indexOf(cur);
+  if(k>=0)store.done.splice(k,1);else{store.done.push(cur);toast(["Nice! 🔥","Crushed it 💪","Another one down ✅","Keep going 🚀","On fire 🔥"][store.done.length%5]);burst(18);
+    if(store.done.length===Q.length){toast("ALL 45 DONE! Go sleep 😴🎉");burst(120);}
+    else if(BLOCKS.some(B=>Q.every((q,i)=>q.b!==B.n||store.done.includes(i))&&Q[cur].b===B.n)){toast(`Block ${Q[cur].b} complete! 🎯`);burst(60);}}
+  save();updateControls();renderList($("#search").value);
+}
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove("show"),1800);}
+function burst(n){const cols=["#7c6cff","#22d3ee","#34d399","#fbbf24","#f472b6","#fb923c"];for(let i=0;i<n;i++){const c=document.createElement("div");c.className="confetti";c.style.left=Math.random()*100+"vw";c.style.background=cols[i%cols.length];c.style.animationDuration=(1.4+Math.random()*1.6)+"s";c.style.animationDelay=Math.random()*.3+"s";document.body.appendChild(c);setTimeout(()=>c.remove(),3500);}}
+
+/* Modal */
+const hist=[];
+function bindConcepts(root=document){root.querySelectorAll(".c,.chip").forEach(el=>{if(el._b)return;el._b=1;el.onclick=e=>{e.stopPropagation();openConcept(el.dataset.k,false)}});}
+function openConcept(k,push=true){
+  const g=G[k];if(!g)return;
+  const prev=$("#overlay").dataset.k;
+  if(push===false)hist.length=0;
+  else if(push===true&&prev&&prev!==k)hist.push(prev);
+  $("#overlay").dataset.k=k;
+  $("#mKind").textContent=`Concept · Unit ${g.u}`;$("#mKind").style.color=UNIT_COL[g.u];
+  $("#mTitle").textContent=g.t;
+  const related=Object.keys(G).filter(x=>x!==k&&G[x].u===g.u).sort(()=>.5-Math.random()).slice(0,6);
+  $("#mBody").innerHTML=`<div class="sec"><h5>What it is</h5><div>${fmt(g.w)}</div></div>
+   ${g.f?`<div class="sec"><h5>Formula</h5><span class="fb">${g.f}</span></div>`:""}
+   ${g.i?`<div class="sec"><h5>💡 Intuition</h5><div class="intu">${fmt(g.i)}</div></div>`:""}
+   ${g.e?`<div class="sec"><h5>Example</h5><div>${fmt(g.e)}</div></div>`:""}
+   <div class="sec"><h5>Related concepts</h5><div class="modal-nav">${related.map(r=>`<span class="chip" data-k="${r}">${G[r].t}</span>`).join("")}</div></div>`;
+  $("#mBody").querySelectorAll(".c,.chip").forEach(el=>el.onclick=e=>{e.stopPropagation();openConcept(el.dataset.k,true)});
+  $("#backBtn").classList.toggle("show",hist.length>0);
+  $("#overlay").classList.add("show");$("#mBody").scrollTop=0;
+  const m=document.querySelector(".modal");m.style.animation="none";void m.offsetWidth;m.style.animation="";
+}
+function closeModal(){$("#overlay").classList.remove("show");hist.length=0;$("#overlay").dataset.k="";}
+function openGlossary(){
+  hist.length=0;$("#overlay").dataset.k="";
+  $("#mKind").textContent="Glossary";$("#mKind").style.color="var(--accent2)";$("#mTitle").textContent=`All ${Object.keys(G).length} concepts`;
+  let h="";for(let u=1;u<=5;u++){h+=`<div class="sec"><h5 style="color:${UNIT_COL[u]}">Unit ${u}</h5><div class="modal-nav">${Object.keys(G).filter(k=>G[k].u===u).map(k=>`<span class="chip" data-k="${k}">${G[k].t}</span>`).join("")}</div></div>`;}
+  $("#mBody").innerHTML=h;$("#mBody").querySelectorAll(".chip").forEach(el=>el.onclick=()=>{hist.push("__g");openConcept(el.dataset.k,"g")});
+  $("#backBtn").classList.remove("show");$("#overlay").classList.add("show");
+}
+$("#backBtn").onclick=()=>{const k=hist.pop();if(k==="__g"){openGlossary();return;}if(k){openConcept(k,"back");$("#backBtn").classList.toggle("show",hist.length>0);}};
+$("#mClose").onclick=closeModal;
+$("#overlay").onclick=e=>{if(e.target.id==="overlay")closeModal()};
+
+/* Controls & keys */
+$("#stepBtn").onclick=revealNext;$("#allBtn").onclick=revealAll;
+$("#prevBtn").onclick=()=>go(cur-1);$("#nextBtn").onclick=()=>go(cur+1);
+$("#hintBtn").onclick=()=>$("#hint").classList.toggle("show");
+$("#doneBtn").onclick=toggleDone;
+$("#search").oninput=e=>renderList(e.target.value);
+document.addEventListener("keydown",e=>{
+  if(e.target.tagName==="INPUT"){if(e.key==="Escape")e.target.blur();return;}
+  if(e.key==="Escape"){closeModal();return;}
+  if($("#overlay").classList.contains("show"))return;
+  if(cur<0){if(e.key===" "||e.key==="Enter"){e.preventDefault();go(store.cur>=0?store.cur:0);}return;}
+  const k=e.key.toLowerCase();
+  if(e.key===" "||e.key==="Enter"||e.key==="ArrowDown"){e.preventDefault();revealNext();}
+  else if(k==="n"||e.key==="ArrowRight")go(cur+1);
+  else if(k==="p"||e.key==="ArrowLeft")go(cur-1);
+  else if(k==="a")revealAll();
+  else if(k==="h")$("#hint").classList.toggle("show");
+  else if(k==="d")toggleDone();
+  else if(k==="g")openGlossary();
+  else if(k==="/"){e.preventDefault();$("#search").focus();}
+});
+
+/* Timer */
+let secs=+(localStorage.getItem("mlsprint_t")||0),running=true;
+setInterval(()=>{if(running){secs++;localStorage.setItem("mlsprint_t",secs);}const h=Math.floor(secs/3600),m=Math.floor(secs%3600/60),s=secs%60;$("#timer").textContent=(h?h+":":"")+String(m).padStart(2,"0")+":"+String(s).padStart(2,"0")+(h>=4?" ⚠":"");},1000);
+$("#timerBtn").onclick=()=>{running=!running;$("#timerBtn").textContent=running?"⏸":"▶";};
+
+$(".brand").style.cursor="pointer";$(".brand").onclick=()=>{history.replaceState(null,"",location.pathname);welcome();};
+(function boot(){const m=location.hash.match(/^#q(\d+)(-all)?/);if(m&&+m[1]>=1&&+m[1]<=Q.length){welcome();go(+m[1]-1);if(m[2])revealAll();}else welcome();})();
+window.addEventListener("hashchange",()=>{const m=location.hash.match(/^#q(\d+)/);if(m&&+m[1]-1!==cur)go(+m[1]-1);});
+</script>
+</body>
+</html>

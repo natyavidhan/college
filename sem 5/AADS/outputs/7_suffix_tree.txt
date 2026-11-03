@@ -1,0 +1,24 @@
+INPUT:
+banana
+3
+ana
+nan
+bnn
+
+OUTPUT:
+Enter the string: 
+Suffix tree (leaf number = starting index of suffix):
+$ [6]
+a
+    $ [5]
+    na
+        $ [3]
+        na$ [1]
+banana$ [0]
+na
+    $ [4]
+    na$ [2]
+
+Enter number of patterns to search: Enter pattern: ana is a substring
+Enter pattern: nan is a substring
+Enter pattern: bnn is not a substring

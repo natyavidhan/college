@@ -1,0 +1,7 @@
+INPUT:
+ababcabcabababd
+ababd
+
+OUTPUT:
+Enter the text: Enter the pattern: LPS array: 0 0 1 2 0 
+Pattern found at index 10
