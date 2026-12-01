@@ -1,5 +1,7 @@
 # Algorithms and Advanced Data Structures: Previous Year Question Papers (Transcribed)
 
+> **Update (2026-12-01).** [AADS_PYQ_Question_Bank.md](AADS_PYQ_Question_Bank.md) sorts every question below by syllabus unit, with year, marks, Sr. No. and repeats. It also adds the AADS-relevant questions from 8 older papers now in this folder: B.Sc. Semester III DAA / Algorithms (2011-2017) and B.Tech DAA (2015-2017). Those older papers do have KMP and union-find questions, so the "no DAA paper" note below holds only for the Semester IV papers.
+
 B.Sc. (Hons.) Computer Science, Semester V, University of Delhi, DSC-13 (NEP-UGCF-2022)
 Unique Paper Code: **2342013501**
 

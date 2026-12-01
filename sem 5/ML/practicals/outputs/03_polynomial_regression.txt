@@ -1,0 +1,31 @@
+$ python 03_polynomial_regression.py
+
+Dataset : 392 cars | feature: horsepower | target: mpg
+
+degree | train MSE | 10-fold CV MSE
+     1 |     24.48 |          24.84
+     2 |     19.20 |          19.67
+     3 |     19.14 |          19.72
+     4 |     19.13 |          19.84
+     5 |     18.64 |          19.43
+     6 |     18.49 |          19.42
+     7 |     18.45 |          19.49
+     8 |     18.36 |          19.90
+     9 |     18.08 |          20.09
+    10 |     18.08 |          20.84
+
+Degree 1 -> 2 cuts the CV error from 24.84 to 19.67.
+The lowest CV error is at degree 6 (19.42), only 1.3% better than degree 2.
+Training error keeps falling with degree, CV error does not -> extra degrees fit noise.
+So we choose the SIMPLEST good model: degree 2.
+
+Learnt curve : mpg = 58.213 + (-0.4845) x hp + (0.001295) x hp^2
+New columns  : ['horsepower', 'horsepower^2']
+
+--- TEST SET RESULTS (degree 2) ---
+Test MSE  = 18.417
+Test RMSE = 4.291 mpg
+Test MAE  = 3.264 mpg
+Test R2   = 0.6392   (straight line had 0.5660)
+10-fold CV MSE = 19.229 +/- 4.784
+10-fold CV R2  = 0.6697 +/- 0.0988

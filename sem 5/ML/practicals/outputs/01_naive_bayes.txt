@@ -1,0 +1,29 @@
+$ python 01_naive_bayes.py
+
+Dataset : 569 tumours, 30 features
+Classes : malignant (1) = 212 | benign (0) = 357
+Train   : 455 rows | Test: 114 rows
+
+--- TEST SET RESULTS (114 tumours) ---
+TP =  35   FN =   7
+FP =   0   TN =  72
+Accuracy    = 0.9386
+Error rate  = 0.0614
+Precision   = 1.0000
+Recall      = 0.8333
+Specificity = 1.0000
+F1-score    = 0.9091
+AUC         = 0.9934
+
+--- 10-FOLD CROSS-VALIDATION (mean +/- std of the 10 folds) ---
+accuracy    = 0.9368 +/- 0.0305
+precision   = 0.9446 +/- 0.0527
+recall      = 0.8861 +/- 0.0861
+specificity = 0.9665 +/- 0.0348
+f1          = 0.9107 +/- 0.0475
+auc         = 0.9864 +/- 0.0121
+
+--- WHAT THE MODEL LEARNT ---
+Prior P(benign) = 0.626 | P(malignant) = 0.374
+Mean of 'mean radius'   : benign = 12.16 | malignant = 17.54
+Correlation of mean radius vs mean perimeter = 0.998  (features are NOT independent)

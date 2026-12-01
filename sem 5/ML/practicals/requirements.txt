@@ -1,0 +1,6 @@
+# Libraries for the ML practicals (tested with scikit-learn 1.3.2 and 1.9.1)
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn>=1.3

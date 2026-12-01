@@ -1,0 +1,36 @@
+$ python 04_lasso_ridge_regression.py
+
+Dataset : 392 cars, 6 features -> mpg
+Correlation cylinders vs displacement = 0.951
+
+Best alpha by 10-fold CV: Ridge = 2.5119 | Lasso = 0.0501
+
+model  | test MSE | test RMSE | test R2 | 10-fold CV MSE  | 10-fold CV R2
+Linear |   10.502 |     3.241 |  0.7942 | 12.094 +/- 3.986 | 0.7995 +/- 0.0463
+Ridge  |   10.584 |     3.253 |  0.7926 | 12.088 +/- 4.011 | 0.7996 +/- 0.0467
+Lasso  |   10.449 |     3.232 |  0.7953 | 11.954 +/- 4.083 | 0.8020 +/- 0.0478
+
+Coefficients (effect of +1 standard deviation of each feature on mpg):
+              Linear  Ridge  Lasso
+cylinders     -0.197 -0.229 -0.142
+displacement   0.105 -0.151  0.000
+horsepower    -0.087 -0.269 -0.140
+weight        -5.510 -5.103 -5.404
+acceleration   0.174  0.072  0.113
+model_year     2.757  2.706  2.716
+
+What to notice:
+ - Linear gives displacement a POSITIVE sign (bigger engine -> more mpg?!).
+   That is multicollinearity: correlated features fight over the effect.
+ - Ridge shrinks the TOTAL size: sum of b^2 = 38.0 -> 33.5.
+   It shares the effect among the correlated features and fixes that sign.
+ - Lasso sets displacement to exactly 0, so it does feature selection.
+ - Test accuracy is almost the same for all three: with 6 features and
+   313 training cars, plain regression was not over-fitting.
+
+--- EXTRA: 83 polynomial features (degree 3) ---
+model  | train R2 | test R2 | non-zero coefficients
+Linear |   0.9281 |  0.8183 | 83 of 83
+Ridge  |   0.8977 |  0.8685 | 83 of 83
+Lasso  |   0.8826 |  0.8661 | 16 of 83
+Linear: high train R2 but lower test R2 = over-fitting. Ridge/Lasso close that gap.

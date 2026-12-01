@@ -1,0 +1,70 @@
+$ python 08_decision_tree.py
+
+Dataset : 569 tumours, 30 features
+Classes : malignant (1) = 212 | benign (0) = 357
+Train   : 455 rows | Test: 114 rows
+
+depth | train accuracy | 10-fold CV accuracy   (7 = fully grown tree)
+    1 |         0.9275 |              0.9010
+    2 |         0.9275 |              0.9076
+    3 |         0.9560 |              0.9296
+    4 |         0.9780 |              0.9252
+    5 |         0.9912 |              0.9296
+    6 |         0.9956 |              0.9275
+    7 |         1.0000 |              0.9341
+Training accuracy climbs to 100% (the tree memorises the data), but CV accuracy
+is about the same (~93%) for every depth from 3 up. So we keep the simple depth-3 tree.
+
+--- TEST SET RESULTS (114 tumours, max_depth = 3) ---
+TP =  38   FN =   4
+FP =   3   TN =  69
+Accuracy    = 0.9386
+Error rate  = 0.0614
+Precision   = 0.9268
+Recall      = 0.9048
+Specificity = 0.9583
+F1-score    = 0.9157
+AUC         = 0.9883
+
+--- 10-FOLD CROSS-VALIDATION (mean +/- std of the 10 folds) ---
+accuracy    = 0.9156 +/- 0.0375
+precision   = 0.9184 +/- 0.0633
+recall      = 0.8576 +/- 0.1168
+specificity = 0.9494 +/- 0.0436
+f1          = 0.8799 +/- 0.0650
+auc         = 0.9490 +/- 0.0369
+
+--- THE ROOT QUESTION, BY HAND ---
+Question         : is 'worst perimeter' <= 114.450?
+Entropy before   : 0.9534  (455 tumours; scikit-learn stores 0.9534)
+Entropy if yes   : 0.4395  (308 tumours)
+Entropy if no    : 0.2141  (147 tumours)
+Information gain : 0.5867  <- the highest of all possible questions
+
+--- THE TREE AS RULES (weights = [benign, malignant] training tumours in the leaf) ---
+|--- worst perimeter <= 114.45
+|   |--- worst concave points <= 0.11
+|   |   |--- area error <= 45.17
+|   |   |   |--- weights: [237.00, 1.00] class: 0
+|   |   |--- area error >  45.17
+|   |   |   |--- weights: [4.00, 3.00] class: 0
+|   |--- worst concave points >  0.11
+|   |   |--- worst texture <= 25.73
+|   |   |   |--- weights: [26.00, 2.00] class: 0
+|   |   |--- worst texture >  25.73
+|   |   |   |--- weights: [13.00, 22.00] class: 1
+|--- worst perimeter >  114.45
+|   |--- mean concave points <= 0.05
+|   |   |--- worst texture <= 28.97
+|   |   |   |--- weights: [5.00, 1.00] class: 0
+|   |   |--- worst texture >  28.97
+|   |   |   |--- weights: [0.00, 6.00] class: 1
+|   |--- mean concave points >  0.05
+|   |   |--- weights: [0.00, 135.00] class: 1
+
+Feature importance (share of the total information gain):
+worst perimeter         0.722
+worst concave points    0.123
+worst texture           0.066
+mean concave points     0.053
+area error              0.036

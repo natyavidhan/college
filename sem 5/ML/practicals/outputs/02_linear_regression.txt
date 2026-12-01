@@ -1,0 +1,34 @@
+$ python 02_linear_regression.py
+
+Rows in file             : 398
+Rows after dropping NaNs : 392
+
+=== (A) SIMPLE LINEAR REGRESSION ===
+Learnt line : mpg = 40.606 + (-0.1626) x horsepower
+Meaning     : each extra 1 hp lowers mpg by about 0.163
+Test MSE  = 22.153
+Test RMSE = 4.707 mpg
+Test MAE  = 3.783 mpg
+Test R2   = 0.5660   (57% of the variation in mpg is explained)
+10-fold CV MSE = 24.200 +/- 4.903
+10-fold CV R2  = 0.5860 +/- 0.0987
+
+=== (B) MULTIPLE LINEAR REGRESSION ===
+Intercept b0 = -15.058
+cylinders      -0.1162
+displacement    0.0010
+horsepower     -0.0023
+weight         -0.0066
+acceleration    0.0617
+model_year      0.7606
+Test MSE  = 10.502
+Test RMSE = 3.241 mpg
+Test MAE  = 2.504 mpg
+Test R2   = 0.7942   (simple model had 0.5660)
+10-fold CV MSE = 12.094 +/- 3.986
+10-fold CV R2  = 0.7995 +/- 0.0463
+
+=== (C) THE SAME LINE BY HAND ===
+scikit-learn     : mpg = 40.606 + (-0.1626) x horsepower
+Least squares    : mpg = 40.606 + (-0.1626) x horsepower
+Gradient descent : mpg = 40.606 + (-0.1626) x horsepower   (after 100 steps)

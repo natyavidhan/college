@@ -1,5 +1,7 @@
 # Machine Learning: Previous Year Question Papers (Transcribed)
 
+> **Update (2026-12-01).** Added the **2025 B.A. (Prog.) Semester V paper** (Sr. No. 2336, UPC 2342203502) at the end, just before the topic analysis. It is the only paper so far set on the current UGCF Machine Learning syllabus. The topic analysis below does not include it. For every question sorted by syllabus unit, with year, marks, Sr. No. and repeats, see [ML_PYQ_Question_Bank.md](ML_PYQ_Question_Bank.md).
+
 B.Sc. (Hons.) Computer Science, Semester VI, University of Delhi
 Unique Paper Code: **32347607** (all years)
 
@@ -583,6 +585,213 @@ For given input values of x1 and x2 as 0.3 and 0.5 respectively, determine the v
 | Y expected | 0 | 0 | 0 | 0 | 1 | 1 | 1 |
 |---|---|---|---|---|---|---|---|
 | **Y predicted** | 1 | 0 | 0 | 1 | 0 | 1 | 0 |
+
+---
+
+## 2025 · Sr. No. 2336 · Set I · Machine Learning 🆕
+
+| Field | Value |
+|---|---|
+| Course | B.A. (Prog.) |
+| Semester | V |
+| Unique Paper Code | 2342203502 |
+| Duration · Max marks | 3 Hours · 90 |
+| Exam | Regular written end-semester exam |
+| PDF | [ba-5-sem-machine-learning-2336-2025.pdf](ba-5-sem-machine-learning-2336-2025.pdf) |
+
+**Instructions to candidates**
+
+1. Write your Roll No. on the top immediately on receipt of this question paper.
+2. Section A is compulsory.
+3. Attempt any FOUR questions from Section B.
+4. Parts of a question should be attempted together.
+5. Use of Scientific calculator is allowed.
+
+**Pattern:** Section A: Q1 compulsory, 6 parts (a)-(f) x 5 = 30 marks; Section B: any 4 of Q2-Q7, 15 marks each = 60 marks
+
+> **Notes on this paper**
+> - B.A. (Prog.) Semester V paper (UPC 2342203502), not B.Sc. (Hons.) Computer Science; no scheme or admission year is printed. It is a NEP-UGCF paper (10-digit UPC) and the only paper here set under the current Machine Learning syllabus: its questions cover all five units.
+> - English only (not bilingual); 8 printed pages, one per PDF page. The scan comes from pyqonline.com, whose URL is stamped on every page and inside the text of 5(c); it is not part of the paper.
+> - All marks are clearly printed and add up: Section A 6 x 5 = 30; each Section B question totals 15 (5 + 10, or 5 + 5 + 5); 30 + 4 x 15 = 90.
+> - Printing slips are kept as printed: 1(e) 'Feature A=3 ad Feature B' (for 'and'); 3(a) names the ridge tuning parameter '(X)' though (i) and (ii) use lambda; 6(b)'s table has two columns both headed 'Purchase'.
+
+### Section A
+
+**1(a)** Explain the difference between unsupervised and supervised machine learning techniques. Additionally, provide a real-world example for each. **[5 marks]**
+
+*Unit 1 · ML definitions, key elements, supervised vs unsupervised, reinforcement learning, applications · compare / differentiate*
+
+**1(b)** Describe the k-fold cross-validation method with a suitable example. What are the ideal choices for the value of k? Can we say that Leave-one-out cross-validation is a special case of k-fold cross-validation? Justify your answer. **[5 marks]**
+
+*Unit 4 · Classification metrics: confusion matrix, accuracy, precision, recall, F1, ROC/AUC · explain*
+
+**1(c)** A medical test was conducted on 500 individuals, out of which 400 were healthy, and 100 were truly sick. Among the sick individuals, only 70 tested positive test result, while the rest received a negative result. For the healthy individuals, 25 tested positive, and 375 received a negative result. Construct a confusion matrix for the results mentioned above. Calculate the True Positive Rate (TPR), Specificity, and Accuracy of the test. **[5 marks]**
+
+*Unit 4 · Classification metrics: confusion matrix, accuracy, precision, recall, F1, ROC/AUC · numerical*
+
+**1(d)** Given the following Boolean functions, construct decision trees to represent each function. Clearly label the decision nodes and branches to show how each variable contributes to the output.
+
+(i) $F(A,B) = A \wedge B$  
+(ii) $G(A,B) = A \vee B$
+
+**[5 marks]**
+
+*Unit 4 · Decision trees: entropy, information gain, Gini · construct / design*
+
+**1(e)** Apply the K-nearest neighbor algorithm on the following dataset with K=3 to predict the class label for a new data point X with Feature A=3 ad Feature B = 6.
+
+(Use the Euclidean distance metric)
+
+| Feature A | Feature B | Class |
+|---|---|---|
+| 5 | 8 | Negative |
+| 6 | 5 | Negative |
+| 2 | 3 | Positive |
+| 1 | 4 | Positive |
+
+**[5 marks]**
+
+*Unit 4 · k-nearest neighbour classifier · numerical*
+
+**1(f)** Describe the steps followed to cluster data using k-means algorithm. What is the main drawback of this algorithm? **[5 marks]**
+
+*Unit 5 · K-means clustering · algorithm*
+
+### Section B
+
+**2(a)** Define the Naive Bayes Classifier and its mathematical formulation. Enumerate the key assumption underlying the Naive Bayes classifier. **[5 marks]**
+
+*Unit 4 · Naive Bayes classifier · definition*
+
+**2(b)** Consider the following table of customer transaction data, with the “Purchase” attribute representing the class label:
+
+| Product | Price | Quantity | Day | Purchase |
+|---|---|---|---|---|
+| Laptop | high | 1 | Weekday | Yes |
+| Headphones | low | 2 | Weekend | No |
+| Mouse | low | 3 | Weekday | Yes |
+| Keyboard | low | 1 | Weekend | Yes |
+| Monitor | high | 1 | Weekday | No |
+| Laptop | high | 1 | Weekend | Yes |
+| Headphones | low | 1 | Weekday | No |
+| Mouse | low | 2 | Weekend | Yes |
+| Keyboard | low | 1 | Weekday | No |
+| Monitor | high | 1 | Weekend | Yes |
+
+Using this dataset, train a Naive Bayes classifier and predict the class label “Purchase” for a new instance with the following attribute values: Product = Headphones, Price = low, Quantity = 1, Day = Weekday.
+
+**[10 marks]**
+
+*Unit 4 · Naive Bayes classifier · numerical*
+
+**3(a)** Explain how changing the tuning parameter (X) in ridge regression affects the model.
+
+(i) What happens if $\lambda \to 0$?  
+(ii) What happens if $\lambda \to \infty$?
+
+**[5 marks]**
+
+*Unit 3 · Over-fitting, bias-variance, regularization (ridge / lasso) · explain*
+
+**3(b)** Given the following dataset of ages and test scores for a group of students, fit a linear regression model using the ordinary least squares method. Determine the residual error for the best-fit line. Create a linear regression model for this data and predict the test score for a student with an age of 21.
+
+| Age (x) | Test Score (y) |
+|---|---|
+| 16 | 85 |
+| 18 | 90 |
+| 20 | 92 |
+| 22 | 88 |
+| 24 | 95 |
+| 26 | 92 |
+
+**[10 marks]**
+
+*Unit 3 · Linear regression and least squares (one / multiple variables) · numerical*
+
+**4(a)** What do you understand by Cross-Validation? How is it different from the Hold-out method?
+
+Consider a dataset consisting of 50 instances. In the context of 5-fold cross-validation, answer the following :
+
+(i) How many iterations of training will be conducted?  
+(ii) What will be the size of the training and testing sets for each iteration?  
+(iii) Describe how the accuracy of the classifier is calculated during 5-fold cross-validation.
+
+**[5 marks]**
+
+*Unit 4 · Classification metrics: confusion matrix, accuracy, precision, recall, F1, ROC/AUC · explain · (5) is printed after the first two sentences; the 5-fold sub-questions (i)-(iii) that follow have no marks of their own, and Q4 adds up to 15 only if this (5) covers all of 4(a).*
+
+**4(b)** Consider the following dataset representing customer behaviour metrics for an online retail platform :
+
+| Customer | Average Order Value | Purchase Frequency |
+|---|---|---|
+| C1 | 0.85 | 0.62 |
+| C2 | 0.45 | 0.78 |
+| C3 | 0.92 | 0.55 |
+| C4 | 0.38 | 0.43 |
+| C5 | 0.73 | 0.81 |
+| C6 | 0.56 | 0.67 |
+
+Using the Complete Linkage hierarchical clustering method calculate the distance matrix using Euclidean distance and construct a dendrogram showing the hierarchical clustering process
+
+**[10 marks]**
+
+*Unit 5 · Hierarchical clustering · numerical*
+
+**5(a)** For a maximal margin classifier, which points of the training set are called as support vectors? Discuss the capability of this classifier for data which is not linearly separable. **[5 marks]**
+
+*Unit 4 · Support Vector Machine · explain*
+
+**5(b)** Describe the structure of a multilayer neural network with a suitable example. What are general strategies employed to prevent a neural network from overfitting? **[5 marks]**
+
+*Unit 4 · Multilayer perceptron, neural networks, activation functions, back-propagation · explain*
+
+**5(c)** The provided regression coefficients show a multiple logistic regression model used to predict the risk of sudden death. Using these coefficients calculate the predicted probability of death for a man with Diastolic blood pressure of 130 mmHg, Cholesterol of 280 mg/100mL, and Glucose of 120 mg/100mL.
+
+| Risk Factor | Regression Coefficient |
+|---|---|
+| Constant term ($\beta_0$) | -17.2 |
+| Blood Pressure (mm Hg) ($\beta_1$) | 0.112 |
+| Cholesterol (mg/100 mL) ($\beta_2$) | 0.0071 |
+| Glucose (mg/100 mL) ($\beta_3$) | 0.0075 |
+
+**[5 marks]**
+
+*Unit 4 · Logistic regression · numerical*
+
+**6(a)** Discuss the importance of feature selection in Machine Learning. Also, describe the various strategies followed for feature selection. **[5 marks]**
+
+*Unit 2 · Feature selection methods · explain*
+
+**6(b)** Consider the following customer purchase dataset for an e-commerce platform:
+
+| Customer ID | Purchase | Age Group | Income Level | Purchase |
+|---|---|---|---|---|
+| 1 | Yes | Young | High | Yes |
+| 2 | No | Middle | Low | No |
+| 3 | Yes | Senior | High | Yes |
+| 4 | No | Young | Low | No |
+| 5 | Yes | Middle | High | No |
+| 6 | No | Senior | Low | Yes |
+| 7 | Yes | Young | High | Yes |
+| 8 | No | Middle | Low | No |
+
+Using the Entropy criterion construct a decision tree.
+
+**[10 marks]**
+
+*Unit 4 · Decision trees: entropy, information gain, Gini · numerical*
+
+**7(a)** What do you understand by Principal Component Analysis (PCA)? Enumerate the steps involved in performing PCA. **[5 marks]**
+
+*Unit 2 · Dimensionality reduction, PCA · algorithm*
+
+**7(b)** Explain how SVM can be used for multiclass classification. **[5 marks]**
+
+*Unit 4 · Support Vector Machine · explain*
+
+**7(c)** Calculate the output of a single-layer neural network with two input neurons and one output neuron. The input feature vector is (x1, x2) = (0.7, 0.3), the weight vector is [w1, w2] = [0.5, -0.2], and the bias is 0.1. Use the sigmoid function as the activation function. **[5 marks]**
+
+*Unit 4 · Multilayer perceptron, neural networks, activation functions, back-propagation · numerical*
 
 ---
 

@@ -1,0 +1,35 @@
+$ python 11_hierarchical_clustering.py
+
+Dataset : 150 flowers, 4 features: ['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)']
+
+The last 5 merges happen at heights: [3.83, 4.85, 6.4, 12.3, 32.45]
+Biggest jump: 12.3 -> 32.4 (a cut there gives 2 clusters); next: 6.4 -> 12.3 (3 clusters).
+Cutting at height 10 gives 3 clusters
+
+--- CLUSTERS ---
+Flowers per cluster: [50, 36, 64]
+Cluster means (cm):
+   sepal length (cm)  sepal width (cm)  petal length (cm)  petal width (cm)
+0               5.01              3.43               1.46              0.25
+1               6.87              3.09               5.77              2.11
+2               5.92              2.75               4.42              1.43
+Silhouette score = 0.5543   (-1 bad ... +1 well separated)
+
+--- CLUSTERS vs REAL SPECIES (species were NOT used for training) ---
+species  setosa  versicolor  virginica
+cluster                               
+0            50           0          0
+1             0           1         35
+2             0          49         15
+Purity = 0.8933  (share of flowers in a cluster dominated by their own species)
+Adjusted Rand index = 0.7312  (1 = perfect, 0 = random)
+
+--- LINKAGE METHODS (3 clusters each) ---
+linkage  | flowers per cluster | silhouette | adjusted Rand index
+single   | [98, 50, 2]         |     0.5121 | 0.5638
+complete | [72, 50, 28]        |     0.5136 | 0.6423
+average  | [64, 50, 36]        |     0.5542 | 0.7592
+ward     | [64, 50, 36]        |     0.5543 | 0.7312
+Single linkage chains the two overlapping species together (one huge cluster).
+
+scikit-learn AgglomerativeClustering vs SciPy, adjusted Rand index = 1.0 (1.0 = identical clusters)

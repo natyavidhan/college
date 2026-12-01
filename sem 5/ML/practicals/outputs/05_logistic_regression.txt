@@ -1,0 +1,42 @@
+$ python 05_logistic_regression.py
+
+Dataset : 569 tumours, 30 features
+Classes : malignant (1) = 212 | benign (0) = 357
+Train   : 455 rows | Test: 114 rows
+
+--- TEST SET RESULTS (114 tumours) ---
+TP =  39   FN =   3
+FP =   1   TN =  71
+Accuracy    = 0.9649
+Error rate  = 0.0351
+Precision   = 0.9750
+Recall      = 0.9286
+Specificity = 0.9861
+F1-score    = 0.9512
+AUC         = 0.9960
+
+--- 10-FOLD CROSS-VALIDATION (mean +/- std of the 10 folds) ---
+accuracy    = 0.9754 +/- 0.0195
+precision   = 0.9820 +/- 0.0300
+recall      = 0.9526 +/- 0.0522
+specificity = 0.9888 +/- 0.0185
+f1          = 0.9659 +/- 0.0280
+auc         = 0.9947 +/- 0.0065
+
+--- TOP 5 COEFFICIENTS (features are scaled) ---
+odds ratio = e^b = how the odds of malignant multiply for +1 std of the feature
+worst texture          b = +1.434   odds ratio = 4.20
+radius error           b = +1.233   odds ratio = 3.43
+worst symmetry         b = +1.061   odds ratio = 2.89
+mean concave points    b = +0.953   odds ratio = 2.59
+worst concavity        b = +0.911   odds ratio = 2.49
+
+--- CHANGING THE THRESHOLD ---
+threshold | FN | FP | recall | specificity
+      0.1 |  1 |  5 |  0.976 |       0.931
+      0.3 |  1 |  1 |  0.976 |       0.986
+      0.5 |  3 |  1 |  0.929 |       0.986
+      0.7 |  4 |  0 |  0.905 |       1.000
+      0.9 |  9 |  0 |  0.786 |       1.000
+A lower threshold catches more cancers (fewer FN) but raises more false alarms (FP).
+The ROC curve shows every threshold at once; AUC summarises it in one number.

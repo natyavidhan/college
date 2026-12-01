@@ -1,0 +1,47 @@
+$ python 10_kmeans.py
+
+Dataset : 150 flowers, 4 features: ['sepal length (cm)', 'sepal width (cm)', 'petal length (cm)', 'petal width (cm)']
+
+ k | WCSS (inertia) | silhouette
+ 1 |         681.37 |   -
+ 2 |         152.35 | 0.6810
+ 3 |          78.85 | 0.5528
+ 4 |          57.23 | 0.4981
+ 5 |          46.46 | 0.4912
+ 6 |          39.04 | 0.3648
+ 7 |          34.31 | 0.3543
+ 8 |          30.13 | 0.3487
+ 9 |          28.29 | 0.3125
+10 |          25.97 | 0.3180
+Elbow: WCSS drops a lot up to k = 3 and only a little after -> k = 3.
+Silhouette is highest at k = 2: two of the species overlap, so 2 groups look cleaner.
+Elbow + knowing there are 3 species -> we choose k = 3.
+
+--- CLUSTERS (k = 3) ---
+Flowers per cluster: [62, 50, 38]
+Centroids (cm):
+   sepal length (cm)  sepal width (cm)  petal length (cm)  petal width (cm)
+0               5.90              2.75               4.39              1.43
+1               5.01              3.43               1.46              0.25
+2               6.85              3.07               5.74              2.07
+WCSS (inertia)   = 78.85
+Silhouette score = 0.5528   (-1 bad ... +1 well separated)
+
+--- CLUSTERS vs REAL SPECIES (species were NOT used for training) ---
+species  setosa  versicolor  virginica
+cluster                               
+0             0          48         14
+1            50           0          0
+2             0           2         36
+Purity = 0.8933  (share of flowers in a cluster dominated by their own species)
+Adjusted Rand index = 0.7302  (1 = perfect, 0 = random)
+Setosa is found perfectly; versicolor and virginica overlap a little.
+
+--- DISTANCE BETWEEN FLOWER 0 AND FLOWER 100 ---
+Euclidean = sqrt(sum (a-b)^2) = 5.285   <- used by k-means
+Manhattan = sum |a-b|         = 8.300
+
+New flower [5.0, 3.4, 1.5, 0.2] -> cluster 1 (its nearest centroid; that cluster is mostly setosa)
+
+Adjusted Rand index with scaling: 0.6201 (worse: scaling gives sepal width, the least useful feature,
+the same weight as petal length, the most useful one)
