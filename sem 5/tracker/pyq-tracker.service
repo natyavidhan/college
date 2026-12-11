@@ -1,0 +1,11 @@
+[Unit]
+Description=Sem V PYQ tracker on the LAN (port 8040)
+
+[Service]
+WorkingDirectory=%h/college/sem 5/tracker
+ExecStart=/usr/bin/python3 -u "%h/college/sem 5/tracker/app.py" --lan
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

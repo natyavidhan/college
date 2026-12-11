@@ -297,4 +297,4 @@ Sorted by topic instead: [Data_Privacy_PYQ_Question_Bank.md](Data_Privacy_PYQ_Qu
 
 ---
 
-Built 2026-12-01 from the clghub PYQ dataset, checked against the scans.
+Built 2026-12-04 with `sem 5/tracker/render_banks.py` from the clghub PYQ dataset, checked against the scans.

@@ -1,0 +1,70 @@
+{
+ "paper_id": "bsc-4-sem-design-and-analysis-of-algorithms-32341401-2021",
+ "subject": "AADS",
+ "coverage": "relevant-only",
+ "year": 2021,
+ "year_note": "",
+ "sr_no": "",
+ "set": "",
+ "upc": "32341401",
+ "paper_name": "Design and Analysis of Algorithms",
+ "course": "B. Sc. (Hons.) Computer Science",
+ "semester": "IV",
+ "scheme": "CBCS (old course)",
+ "admissions": "Year of admission: 2015, 2016, 2017 and 2018",
+ "duration": "3 Hours",
+ "max_marks": 75,
+ "exam_type": "Online Open Book Examination (OBE)",
+ "instructions": [
+  "Attempt Any Four questions. All Questions carry equal marks."
+ ],
+ "pattern": "Attempt any 4 of 6 questions; all questions carry equal marks (75/4 = 18.75 each); no marks printed for parts.",
+ "notes": [
+  "Relevant-only extract for AADS: this is an older Design and Analysis of Algorithms (Semester IV, CBCS old course, online exam) paper (different syllabus); only its AADS-relevant questions are included (2, 5). The rest (0-1 knapsack DP, sorting bottles by capacity and priority, red-black tree insertion and deletion for job scheduling, bipartite two-colouring) is left out.",
+  "Online exam paper: no Sr. No. or set is printed, and no marks are printed for individual questions (all questions carry equal marks)."
+ ],
+ "also_filed_as": [],
+ "questions": [
+  {
+   "label": "2",
+   "q": 2,
+   "section": "",
+   "choice": "Attempt any 4 of 6 (online open-book)",
+   "marks": null,
+   "marks_printed": "",
+   "marks_note": "equal marks: 75/4 = 18.75 per question",
+   "stem": "",
+   "text": "A person named **Albert (denoted by A)** starts a food delivery service. The people who wish to avail this service register themselves with him by providing their address. He hires delivery boys to deliver food and assigns a different delivery boy to each registered person. To save time, he asks the delivery boys to use Scooters to deliver the food. The following diagram shows the time that a delivery boy takes to reach from one place to another. Consider that **B, C, X, Y** and **Z** are the registered people. The number on each edge represents the time (in minutes). Compute the **minimum** time to reach them all individually.\n\n[Figure]\n\nNow, suppose all Scooters need to be serviced and are unavailable. The delivery boys need to use bicycles to reach the registered people. The amount of time taken to reach the destination using a bicycle is the square of the time taken to reach the destination using a Scooter. Will the delivery boys be reaching the respective destination using same route as computed above? Does this imply all such routes will never change in any such problem instance where the new edge weights are square of original edge weights?",
+   "figure": "Directed weighted graph, 6 vertices A, B, C, X, Y, Z, 9 edges (times in minutes): A->B (8), A->X (3), X->B (2), B->C (2), X->C (9), X->Y (4), C->Y (3), C->Z (6), Y->Z (7). Source A.",
+   "images": [
+    "q2-1.jpg"
+   ],
+   "page": 1,
+   "unit": "U3",
+   "topic": "aads.u3.bellman",
+   "qtype": "numerical",
+   "relevance": "related",
+   "note": "Single-source shortest paths with positive weights (the DAA answer is Dijkstra, outside the syllabus; the times can be practised with Bellman-Ford). The squared-weights half is the KT 6.8 point that changing the edge costs (there: adding a constant to every edge) can change the shortest path; same idea as 2018 (6512) Q6(a). Starts on page 1, ends on page 2."
+  },
+  {
+   "label": "5",
+   "q": 5,
+   "section": "",
+   "choice": "Attempt any 4 of 6 (online open-book)",
+   "marks": null,
+   "marks_printed": "",
+   "marks_note": "equal marks: 75/4 = 18.75 per question",
+   "stem": "",
+   "text": "A party is going on in a hotel. When the dinner starts, a waiter is assigned the task of distributing plates to the guests. He creates a pile of plates on a table by adding one plate at a time. The waiter can pick up one or more plates at a time from the pile to distribute. The waiter may add more plates to the pile one by one at any time. Suppose he performs a total of **n** operations wherein an operation can be putting one plate onto the pile or removing one or more plates from the pile. Analyse the average cost per operation over a sequence of **n** operations.\n\nLater, after the dinner gets over, a game is played to find out the most social person in the party. Suppose there are **m** guests in the party. Each guest considers a set of guests as his friends and gives a flower to each of his friends. The guest who receives the maximum number of flowers wins the game. Suggest an efficient divide-and-conquer algorithm, having least possible worst-case running time, to find a winner. Also, find all the winners, if more than one winner exists. Explain the running of the algorithm given by you.",
+   "figure": "",
+   "images": [],
+   "page": 2,
+   "unit": "U1",
+   "topic": "aads.u1.amortized",
+   "qtype": "case-study",
+   "relevance": "direct",
+   "note": "The first half (a pile of plates where one plate is added or one or more plates are removed at a time) is the stack with MULTIPOP, the standard aggregate-analysis example of CLRS 16.1. The second half (divide-and-conquer to find the guest with the most flowers) is outside the syllabus. Starts on page 2, ends on page 3."
+  }
+ ],
+ "file": "sem 4/DAA/PYQs/32341401-2021.pdf"
+}

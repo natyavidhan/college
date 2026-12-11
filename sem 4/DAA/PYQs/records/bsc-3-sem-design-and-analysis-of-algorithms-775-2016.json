@@ -1,0 +1,112 @@
+{
+ "paper_id": "bsc-3-sem-design-and-analysis-of-algorithms-775-2016",
+ "subject": "AADS",
+ "coverage": "relevant-only",
+ "year": 2016,
+ "year_note": "",
+ "sr_no": "775",
+ "set": "G",
+ "upc": "234301",
+ "paper_name": "Design and Analysis of Algorithms (CSHT : 305)",
+ "course": "B.Sc. (Hons.) Computer Science",
+ "semester": "III",
+ "scheme": "",
+ "admissions": "",
+ "duration": "3 hours",
+ "max_marks": 75,
+ "exam_type": "Regular written end-semester exam",
+ "instructions": [
+  "Write your Roll No. on the top immediately on receipt of this question paper.",
+  "Q. No. 1 of 35 marks is compulsory. Attempt any four questions from Q. No. 2 to Q. No. 7."
+ ],
+ "pattern": "Section A: Q1 compulsory, 8 parts (a)-(h) = 35 marks; Section B: attempt any 4 of Q2-Q7, 10 marks each = 40 marks",
+ "notes": [
+  "Relevant-only extract for AADS: this is an older Design and Analysis of Algorithms (CSHT : 305) paper (different syllabus); only its AADS-relevant questions are included (1(c), 1(e), 3(a), 6(b)). The rest (best sort for sorted input, BST left rotation, stable sorting and counting sort, bucket sort, a recurrence, 0-1 knapsack, heap sort, the comparison-sort lower bound, interval trees, LCS, matrix-chain multiplication, Huffman codes, DFS, topological sort, an O(n) anagram check, Prim's algorithm) is left out."
+ ],
+ "also_filed_as": [],
+ "questions": [
+  {
+   "label": "1(c)",
+   "q": 1,
+   "section": "A",
+   "choice": "Compulsory",
+   "marks": 5,
+   "marks_printed": "5",
+   "marks_note": "",
+   "stem": "",
+   "text": "Prove that the average running time of Quicksort is $O(n \\lg n)$ where n is the number of elements.",
+   "figure": "",
+   "images": [],
+   "page": 1,
+   "unit": "U4",
+   "topic": "aads.u4.rquick",
+   "qtype": "proof",
+   "relevance": "related",
+   "note": "Average-case analysis of quicksort; the same proof gives the expected $O(n \\log n)$ running time of randomized quicksort."
+  },
+  {
+   "label": "1(e)",
+   "q": 1,
+   "section": "A",
+   "choice": "Compulsory",
+   "marks": 5,
+   "marks_printed": "5",
+   "marks_note": "",
+   "stem": "",
+   "text": "Find the minimum spanning tree for the following graph using Kruskal's algorithm.",
+   "figure": "Undirected weighted graph (drawn at the top of page 2), 7 vertices a-g, 14 edges: a-b (12), a-c (15), a-d (11), a-g (9), b-c (10), b-d (5), b-g (4), c-d (14), d-e (6), d-f (2), d-g (3), e-f (7), e-g (8), f-g (2). Edge a-d crosses g-b, and e-g crosses f-d, without meeting at a vertex.",
+   "images": [
+    "q1-e-1.jpg"
+   ],
+   "page": 1,
+   "unit": "U3",
+   "topic": "aads.u3.kruskal",
+   "qtype": "numerical",
+   "relevance": "direct",
+   "note": ""
+  },
+  {
+   "label": "3(a)",
+   "q": 3,
+   "section": "B",
+   "choice": "Attempt any 4 of Q2-Q7",
+   "marks": 5,
+   "marks_printed": "5",
+   "marks_note": "",
+   "stem": "",
+   "text": "Prove that the height of a Red Black tree with n internal nodes is at most $2\\lg(n+1)$.",
+   "figure": "",
+   "images": [],
+   "page": 2,
+   "unit": "U3",
+   "topic": "aads.u3.24tree",
+   "qtype": "proof",
+   "relevance": "direct",
+   "note": "Red-black height bound; Drozdek 7.1.8 makes the same argument for the vh-tree (red-black) form of a 2-4 tree (longest vs shortest path, minimum number of nodes for a given height), cf. 2025 AADS Q1(f)."
+  },
+  {
+   "label": "6(b)",
+   "q": 6,
+   "section": "B",
+   "choice": "Attempt any 4 of Q2-Q7",
+   "marks": 5,
+   "marks_printed": "5",
+   "marks_note": "",
+   "stem": "",
+   "text": "Show the execution of connected components on the following undirected Graph G.",
+   "figure": "Undirected graph, 12 vertices a, b, c, d, e, f, g, h, i, j, k, n, 10 edges, drawn in four separate pieces: a-e, a-h; b-g, b-j, g-j, j-i; n on its own (no edges); c-d, d-f, d-k, f-k.",
+   "images": [
+    "q6-b-1.jpg",
+    "q6-b-2.jpg",
+    "q6-b-3.jpg"
+   ],
+   "page": 3,
+   "unit": "U3",
+   "topic": "aads.u3.unionfind",
+   "qtype": "numerical",
+   "relevance": "direct",
+   "note": "CLRS Connected-Components runs on the disjoint-set (Union-Find) operations MAKE-SET, FIND-SET and UNION. The figure is split across three crops (a-e-h; b-g-j-i with n; c-d-k-f); together they show it completely."
+  }
+ ],
+ "file": "sem 4/DAA/PYQs/775-2016.pdf"
+}

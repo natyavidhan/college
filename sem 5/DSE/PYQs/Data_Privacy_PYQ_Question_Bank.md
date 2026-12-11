@@ -91,17 +91,17 @@ Which topics come up, how often, and for how many marks. Units and topics follow
 Asked in **1 of 2** papers · 2025 · 9 marks offered · 3 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 2427 · Q1(a) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · compare / differentiate · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · compare / differentiate · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=2)*
 
 > Differentiate between Privacy and Anonymity.
 
 **2025 · Sr. 2427 · Q1(c) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · explain · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=2)*
 
 > Explain the concept of the “Right to Privacy” and its relevance in the digital age.
 
 **2025 · Sr. 2427 · Q1(j) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · explain · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=2)*
 
 > What is the goal of privacy by design in PII?
 
@@ -112,7 +112,7 @@ Asked in **1 of 2** papers · 2025 · 9 marks offered · 3 question parts · �
 Asked in **2 of 2** papers · 2025 · 10 marks offered (+1 part marked only as a group) · 3 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 1196 · Q1(d) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · justify / comment · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · justify / comment · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=2)*
 
 > Which of the following could be considered personally identifiable information (PII) ? Justify your answer :
 >
@@ -123,7 +123,7 @@ Asked in **2 of 2** papers · 2025 · 10 marks offered (+1 part marked only as a
 📝 Similar: paper 2427 Q4(a) (which of these is PII).
 
 **2025 · Sr. 1196 · Q3(a)(i) · marks not printed separately** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · case study · PDF p. 3*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · case study · [PDF p. 3](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=3)*
 
 > Classify the following attributes into Explicit Identifiers (EI), Quasi-Identifiers (QI), Sensitive Data (SD), or Non-Sensitive Data (NSD) :
 >
@@ -135,7 +135,7 @@ Asked in **2 of 2** papers · 2025 · 10 marks offered (+1 part marked only as a
 📝 3(a) carries 7 marks in total (the 7 is printed once, on the first line of 3(a) beside (i)); sub-parts (i)–(iii) are not marked separately.
 
 **2025 · Sr. 2427 · Q4(a) · 7 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · [PDF p. 3](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=3)*
 
 > What is personally identifiable information (PII), and why is it important to protect it in the context of data privacy and security? Which of the following examples would be considered personally identifiable information (PII)? Explain why or why not :
 >
@@ -151,14 +151,14 @@ Asked in **2 of 2** papers · 2025 · 10 marks offered (+1 part marked only as a
 Asked in **2 of 2** papers · 2025 · 16 marks offered · 2 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 1196 · Q6(b) · 8 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · explain · PDF p. 4*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · explain · [PDF p. 4](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=4)*
 
 > Define Data Privacy. Also, explain the role of all the stakeholders of data privacy in an organization with the help of an example.
 
 📝 Also asks for a definition of data privacy (dp.u1.notion). Similar: paper 2427 Q3(b).
 
 **2025 · Sr. 2427 · Q3(b) · 8 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · [PDF p. 3](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=3)*
 
 > Explain the role of the following stakeholders in data privacy organization:
 >
@@ -174,12 +174,12 @@ Asked in **2 of 2** papers · 2025 · 16 marks offered · 2 question parts · �
 Asked in **2 of 2** papers · 2025 · 24 marks offered · 5 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 1196 · Q1(e) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · explain · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=2)*
 
 > Explain the concept of the ‘Right to be Forgotten’. What are the conditions under which an individual can request the erasure of their personal data ?
 
 **2025 · Sr. 1196 · Q1(f) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · definition · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · definition · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=2)*
 
 > Discuss the following terms with respect to GDPR :
 >
@@ -188,21 +188,21 @@ Asked in **2 of 2** papers · 2025 · 24 marks offered · 5 question parts · �
 > (iii) Data Subject.
 
 **2025 · Sr. 1196 · Q5(a) · 7 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · explain · PDF p. 4*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · explain · [PDF p. 4](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=4)*
 
 > Elaborate and discuss DPDPA. Define a personal data breach and explain the general obligations of a Data Fiduciary to prevent and report such breaches.
 
 📝 Second topic: personal data breach (dp.u2.attacks). Related: paper 2427 Q1(g) (DPDPA).
 
 **2025 · Sr. 2427 · Q1(g) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · explain · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=2)*
 
 > What are the duties of Data Principal with respect to DPDPA.
 
 📝 Second topic: the Data Principal as a stakeholder (dp.u1.stakeholders). Related: paper 1196 Q5(a) (DPDPA).
 
 **2025 · Sr. 2427 · Q4(b) · 8 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · PDF p. 4*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · [PDF p. 4](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=4)*
 
 > List and briefly describe the main objectives of the GDPR. Also, explain the key responsibilities of a Data Protection Officer (DPO) in an organization.
 
@@ -215,28 +215,28 @@ Asked in **2 of 2** papers · 2025 · 25 marks offered · 4 question parts · �
 **🔁 Asked 2 times:** 2025 (Sr. 1196) Q2(a) · 2025 (Sr. 2427) Q3(a)
 
 **2025 · Sr. 1196 · Q2(a) · 7 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · explain · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · explain · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=2)*
 
 > Explain the CIA triad with respect to Information Security. Additionally, discuss how the concepts of authenticity and accountability complement these objectives.
 
 📝 Same as paper 2427 Q3(a), word for word.
 
 ↳ **2025 · Sr. 2427 · Q3(a) · 7 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · [PDF p. 3](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=3)*
 
 > *(same wording as 2025 · Sr. 1196 · Q2(a))*
 
 📝 Same as paper 1196 Q2(a), word for word.
 
 **2025 · Sr. 1196 · Q1(j) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · explain · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=2)*
 
 > What is a security service ? Explain any two security services.
 
 📝 Security services have no separate topic in the list; filed under security goals.
 
 **2025 · Sr. 2427 · Q5(b) · 8 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · diagram · PDF p. 4*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · diagram · [PDF p. 4](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=4)*
 
 > What is the difference between Security and Privacy. What are the objectives of cybersecurity with the help of a diagram?
 
@@ -249,28 +249,28 @@ Asked in **2 of 2** papers · 2025 · 22 marks offered · 4 question parts · �
 **🔁 Asked 2 times:** 2025 (Sr. 1196) Q1(b) · 2025 (Sr. 2427) Q1(f)
 
 **2025 · Sr. 1196 · Q1(b) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · justify / comment · PDF p. 1*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · justify / comment · [PDF p. 1](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=1)*
 
 > What is a masquerade attack ? Is it an active or a passive attack ? Justify your answer.
 
 📝 Paper 2427 Q1(f) asks the same about a replay attack.
 
 ↳ **2025 · Sr. 2427 · Q1(f) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · justify / comment · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · justify / comment · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=2)*
 
 > Define a replay attack. Is it an active or a passive attack? Justify your answer.
 
 📝 Paper 1196 Q1(b) asks the same about a masquerade attack.
 
 **2025 · Sr. 1196 · Q2(b) · 8 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · compare / differentiate · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · compare / differentiate · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=2)*
 
 > What is the difference between a threat and an attack ? Compare and contrast active and passive attacks.
 
 📝 Similar: paper 2427 Q2(b).
 
 **2025 · Sr. 2427 · Q2(b) · 8 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · [PDF p. 3](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=3)*
 
 > Describe the active and passive attacks and their types.
 
@@ -281,7 +281,7 @@ Asked in **2 of 2** papers · 2025 · 22 marks offered · 4 question parts · �
 Asked in **1 of 2** papers · 2025 · 3 marks offered · 1 question part · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 2427 · Q1(h) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · compare / differentiate · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · compare / differentiate · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=2)*
 
 > Compare and contrast Symmetric and Asymmetric encryption.
 
@@ -290,7 +290,7 @@ Asked in **1 of 2** papers · 2025 · 3 marks offered · 1 question part · 🆕
 Asked in **2 of 2** papers · 2025 · 24 marks offered · 5 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 1196 · Q1(c) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · definition · PDF p. 1*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · definition · [PDF p. 1](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=1)*
 
 > Explain the following terms with respect to a hash function :
 >
@@ -298,28 +298,28 @@ Asked in **2 of 2** papers · 2025 · 24 marks offered · 5 question parts · �
 > (ii) Pseudorandomness.
 
 **2025 · Sr. 1196 · Q1(i) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · justify / comment · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · justify / comment · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=2)*
 
 > Can digital signatures be forged ? If not, why ?
 
 📝 Related: paper 2427 Q5(a) (digital signatures).
 
 **2025 · Sr. 1196 · Q3(b) · 8 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · explain · [PDF p. 3](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=3)*
 
 > Explain cryptographic hash function. Also, discuss the purpose of using a cryptographic hash function in digital signatures and message integrity ?
 
 📝 Related: paper 2427 Q5(a) (digital signatures).
 
 **2025 · Sr. 2427 · Q1(b) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · explain · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=2)*
 
 > is the importance of public key certificates and certificate authorities?
 
 📝 Printed without its first word (presumably 'What is the importance ...'). Second topic: asymmetric encryption and public-key distribution (dp.u2.crypto).
 
 **2025 · Sr. 2427 · Q5(a) · 7 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · PDF p. 4*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · [PDF p. 4](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=4)*
 
 > Define Digital signatures. How are digital signatures created and verified?
 
@@ -332,21 +332,21 @@ Asked in **2 of 2** papers · 2025 · 24 marks offered · 5 question parts · �
 Asked in **2 of 2** papers · 2025 · 17 marks offered · 3 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 1196 · Q4(a) · 7 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · explain · [PDF p. 3](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=3)*
 
 > Describe the potential harms caused by loss of privacy. What is the need for separating consumer protection issues from data protection issues ?
 
 📝 Related: paper 2427 Q1(d) and Q2(a).
 
 **2025 · Sr. 2427 · Q1(d) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · compare / differentiate · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · compare / differentiate · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=2)*
 
 > Differentiate between Insecure and Imprecise Use of Data.
 
 📝 Related: Q2(a) of this paper and paper 1196 Q4(a).
 
 **2025 · Sr. 2427 · Q2(a) · 7 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · [PDF p. 3](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=3)*
 
 > Explain the problems encountered by the user with the use of their personal data with the help of an example.
 
@@ -357,17 +357,17 @@ Asked in **2 of 2** papers · 2025 · 17 marks offered · 3 question parts · �
 Asked in **2 of 2** papers · 2025 · 24 marks offered (+2 parts marked only as a group) · 7 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 1196 · Q1(g) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · explain · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=2)*
 
 > Why is it difficult to achieve a perfect balance between data utility and privacy in anonymization processes ?
 
 **2025 · Sr. 1196 · Q1(h) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · explain · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=2)*
 
 > What is the need of anonymizing data ?
 
 **2025 · Sr. 1196 · Q3(a)(ii) · marks not printed separately** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · explain · [PDF p. 3](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=3)*
 
 > (i) Classify the following attributes into Explicit Identifiers (EI), Quasi-Identifiers (QI), Sensitive Data (SD), or Non-Sensitive Data (NSD) :
 >
@@ -381,7 +381,7 @@ Asked in **2 of 2** papers · 2025 · 24 marks offered (+2 parts marked only as 
 📝 3(a) carries 7 marks in total (the 7 is printed once, on the first line of 3(a) beside (i)); sub-parts (i)–(iii) are not marked separately. Stem repeats sub-part (i), which defines QI and SD and lists the dataset.
 
 **2025 · Sr. 1196 · Q3(a)(iii) · marks not printed separately** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · case study · PDF p. 3*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · case study · [PDF p. 3](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=3)*
 
 > (i) Classify the following attributes into Explicit Identifiers (EI), Quasi-Identifiers (QI), Sensitive Data (SD), or Non-Sensitive Data (NSD) :
 >
@@ -395,21 +395,21 @@ Asked in **2 of 2** papers · 2025 · 24 marks offered (+2 parts marked only as 
 📝 3(a) carries 7 marks in total (the 7 is printed once, on the first line of 3(a) beside (i)); sub-parts (i)–(iii) are not marked separately. Stem repeats sub-part (i); its attribute list is 'this dataset'.
 
 **2025 · Sr. 1196 · Q6(a) · 7 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · explain · PDF p. 4*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · explain · [PDF p. 4](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=4)*
 
 > How is anonymization done in Multidimensional Data ? What are the challenges associated with privacy preservation of multidimensional data ?
 
 📝 Similar pattern: paper 2427 Q1(e) (time series data).
 
 **2025 · Sr. 2427 · Q1(e) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · explain · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=2)*
 
 > What are the challenges associated with privacy preservation of Time series Data?
 
 📝 Similar pattern: paper 1196 Q6(a) (multidimensional data).
 
 **2025 · Sr. 2427 · Q6(b) · 8 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · PDF p. 4*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · [PDF p. 4](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=4)*
 
 > What are the different methods of protecting data? Explain each with the help of an example.
 
@@ -422,14 +422,14 @@ Asked in **2 of 2** papers · 2025 · 24 marks offered (+2 parts marked only as 
 Asked in **2 of 2** papers · 2025 · 15 marks offered · 2 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 1196 · Q5(b) · 8 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · diagram · PDF p. 4*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · diagram · [PDF p. 4](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=4)*
 
 > Discuss Model Surveillance System. Explain its five steps with the help of a neat diagram.
 
 📝 Similar: paper 2427 Q6(a) (no diagram asked there).
 
 **2025 · Sr. 2427 · Q6(a) · 7 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · PDF p. 4*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section B: attempt any 4 of Q2-Q6 · explain · [PDF p. 4](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=4)*
 
 > Briefly explain the five steps of the Model Surveillance System.
 
@@ -440,12 +440,12 @@ Asked in **2 of 2** papers · 2025 · 15 marks offered · 2 question parts · �
 Asked in **2 of 2** papers · 2025 · 6 marks offered (+1 part marked only as a group) · 3 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 1196 · Q1(a) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section A · Compulsory · explain · [PDF p. 1](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=1)*
 
 > What ethical principles should organizations follow when collecting user data ?
 
 **2025 · Sr. 1196 · Q4(b)(i) · marks not printed separately** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · case study · PDF p. 3*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · case study · [PDF p. 3](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=3)*
 
 > A healthcare company developed a machine learning model to predict patient risk factors using data from hospitals. However, the dataset was skewed, with more data from wealthier, majority-group patients, leading to less accurate predictions for minority and low-income groups.
 >
@@ -454,7 +454,7 @@ Asked in **2 of 2** papers · 2025 · 6 marks offered (+1 part marked only as a 
 📝 4(b) carries 8 marks in total (the 8 is printed once, beside the case description); sub-parts (i)–(iii) are not marked separately.
 
 **2025 · Sr. 2427 · Q1(i) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · compare / differentiate · PDF p. 2*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 2427 (set I) · Section A · Compulsory · compare / differentiate · [PDF p. 2](bsc-5-sem-computer-science-data-privacy-2427-2025.pdf#page=2)*
 
 > How can we differentiate between Law and ethics in cybersecurity?
 
@@ -465,7 +465,7 @@ Asked in **2 of 2** papers · 2025 · 6 marks offered (+1 part marked only as a 
 Asked in **1 of 2** papers · 2025 · 0 marks offered (+2 parts marked only as a group) · 2 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 1196 · Q4(b)(ii) · marks not printed separately** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · case study · PDF p. 3*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · case study · [PDF p. 3](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=3)*
 
 > A healthcare company developed a machine learning model to predict patient risk factors using data from hospitals. However, the dataset was skewed, with more data from wealthier, majority-group patients, leading to less accurate predictions for minority and low-income groups.
 >
@@ -474,7 +474,7 @@ Asked in **1 of 2** papers · 2025 · 0 marks offered (+2 parts marked only as a
 📝 4(b) carries 8 marks in total (the 8 is printed once, beside the case description); sub-parts (i)–(iii) are not marked separately.
 
 **2025 · Sr. 1196 · Q4(b)(iii) · marks not printed separately** 🆕  
-*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · case study · PDF p. 3*
+*B.Sc. (H) CS Sem V · DSE NEP-UGCF · UPC 2343010010 · Sr. 1196 · Section B: attempt any 4 of Q2-Q6 · case study · [PDF p. 3](bsc-5-sem-computer-science-data-privacy-1196-2025.pdf#page=3)*
 
 > A healthcare company developed a machine learning model to predict patient risk factors using data from hospitals. However, the dataset was skewed, with more data from wealthier, majority-group patients, leading to less accurate predictions for minority and low-income groups.
 >
@@ -484,4 +484,4 @@ Asked in **1 of 2** papers · 2025 · 0 marks offered (+2 parts marked only as a
 
 ---
 
-Built 2026-12-01. Source: the clghub PYQ dataset (dudelhi.com scans, PaddleOCR-VL), with every question checked against the page images. Question counts are leaf parts: 1(a), 1(b), ... each count once.
+Built 2026-12-04 with `sem 5/tracker/render_banks.py`. Source: the clghub PYQ dataset (dudelhi.com scans, PaddleOCR-VL), with every question checked against the page images. Question counts are leaf parts: 1(a), 1(b), ... each count once.

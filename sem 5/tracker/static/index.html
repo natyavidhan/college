@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Sem V PYQ Tracker</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232047c8'/%3E%3Cpath d='M8 17l5 5 11-12' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/style.css">
+<script>
+  // apply a saved or requested theme before first paint (?theme=dark works too)
+  (function () {
+    try {
+      var t = new URLSearchParams(location.search).get('theme') || localStorage.getItem('pyq:theme');
+      if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  })();
+</script>
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<!--
+THESIS: an answer sheet you mark yourself. Every past question sits in a margin-ruled list, ticked in examiner red and ranked by what it is worth, instead of a generic to-do dashboard.
+OWN-WORLD: cool desk grey, white sheets, ballpoint blue for progress and selection, examiner red only for ticks and the margin rule, amber for revise flags. System sans throughout; marks in brackets at the right margin like a printed DU paper; a year strip per topic.
+STORY: see which topics are worth the most, open one, tick what you can answer, flag what you can't, watch the unit bars fill before the exam.
+FIRST VIEWPORT: paper title and code line, the coverage sentence over a unit-split meter, the sort pills, then ranked topic sheets.
+-->
+<a class="skip" href="#app">Skip to the questions</a>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="/"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M5.5 15.5l5.5 5.5L23 7.5"/></svg>Sem V PYQs</a>
+    <nav class="tabs" aria-label="Papers">
+      <a class="tab" href="/" data-r="overview">Datesheet</a>
+      <a class="tab" href="/aads" data-r="aads">AADS <small></small></a>
+      <a class="tab" href="/se" data-r="se">SE <small></small></a>
+      <a class="tab" href="/ml" data-r="ml">ML <small></small></a>
+      <a class="tab" href="/dp" data-r="dp">DP <small></small></a>
+    </nav>
+    <span class="save" id="save" role="status" aria-live="polite" data-state="idle"></span>
+    <button class="iconbtn" id="theme" type="button" aria-label="Switch theme"></button>
+  </div>
+</header>
+<main id="app">
+  <noscript><p>This tracker needs JavaScript. The same questions are in the Markdown question banks next to each subject's PDFs.</p></noscript>
+</main>
+<!--BOOT-->
+</body>
+</html>

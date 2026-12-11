@@ -446,17 +446,14 @@ Now c→d is full (9/9) and s→a is full (10/10), so from s you can reach only 
 
 # PART C: Where your test topics sit in the full DSC-13 syllabus (for later)
 
-From `guidelines.pdf` ([1] Goodrich, [2] CLRS 4e, [3] Kleinberg-Tardos, [4] Drozdek):
+From the new `Guidelines_Algo_AdvancedDS.pdf` ([1] Goodrich, [2] CLRS 4e, [3] Kleinberg-Tardos, [4] Drozdek). It replaces the 7-unit tentative `guidelines.pdf`: lists/vectors/sequences and hashing are gone, and amortized analysis and intractability (P, NP, reductions) are new.
 
-| Unit | Topics | Guideline sections | Lectures |
+| Unit | Topics | Guideline sections | Hours |
 |---|---|---|---|
-| 1 List & Iterator ADTs | Vectors, Lists, Sequences | 6.1, 6.2, 6.3 [1] | 4 |
-| 2 Hash Tables, Dictionaries | Hash functions, collision resolution | 10.1–10.3 [4] | 6 |
-| 3 Strings | Brute force, KMP; standard/compressed/suffix tries, search engines | 12.3.1, 12.3.3, 12.5 [1] | 8 |
-| 4 More on Trees | 2-4 trees, B-trees | 7.1.8, 7.1.1 [4] | 8 |
-| **5 More on Graphs** | **Bellman-Ford**, union-find → Kruskal | **6.8 [3]**, 4.6 [3] | 8 |
-| 6 Randomization | Randomized quicksort, randomized select, skip lists | 7.3, 9.2 [2]; 9.4, 9.4.1 [1] | 6 |
-| **7 Network Flows** | **Ford-Fulkerson for max flow** | **7.1 [3]** | 5 |
+| 1 | Amortized analysis (aggregate, accounting); intractability: reductions, NP, NP-complete up to (8.12) | Ch 16: 16.1, 16.2 [2]; Ch 8: 8.1, 8.3, 8.4 up to theorem 8.12 [3] | 10 |
+| 2 | Brute force, KMP; standard/compressed/suffix tries, search engines; **Ford-Fulkerson for max flow** | 12.3.1, 12.3.3, 12.5 [1]; **7.1 [3]** | 13 |
+| 3 | B-trees, 2-4 trees (up to the height vs number of nodes relation; no insertion or deletion); **Bellman-Ford**, union-find → Kruskal | 7.1.1, 7.1.8 [4]; **6.8 [3]**, 4.6 [3] | 16 |
+| 4 | Randomized quicksort, randomized select, skip lists | 7.3, 9.2 [2]; 9.4 (intro, 9.4.1) [1] | 6 |
 
 ---
 

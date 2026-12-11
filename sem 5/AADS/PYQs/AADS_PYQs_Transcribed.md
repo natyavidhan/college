@@ -1,364 +1,367 @@
 # Algorithms and Advanced Data Structures: Previous Year Question Papers (Transcribed)
 
-> **Update (2026-12-01).** [AADS_PYQ_Question_Bank.md](AADS_PYQ_Question_Bank.md) sorts every question below by syllabus unit, with year, marks, Sr. No. and repeats. It also adds the AADS-relevant questions from 8 older papers now in this folder: B.Sc. Semester III DAA / Algorithms (2011-2017) and B.Tech DAA (2015-2017). Those older papers do have KMP and union-find questions, so the "no DAA paper" note below holds only for the Semester IV papers.
+**B.Sc. (Hons.) Computer Science · Semester V · DSC-13 · UPC 2342013501 · University of Delhi (UGCF 2022)**
 
-B.Sc. (Hons.) Computer Science, Semester V, University of Delhi, DSC-13 (NEP-UGCF-2022)
-Unique Paper Code: **2342013501**
+Every AADS paper, newest first, in full, as printed. Each part ends with its marks and its unit and topic under the new guidelines ([Guidelines_Algo_AdvancedDS.pdf](../Guidelines_Algo_AdvancedDS.pdf)). Parts on topics the guidelines dropped are tagged *outside syllabus*.
 
-Transcribed from the scanned PDFs in this folder. Text is kept as close to verbatim as possible, original typos and spacing quirks included. `[illegible]` marks text that cannot be read in the scan. Figures are described in square brackets.
+Sorted by topic instead: [AADS_PYQ_Question_Bank.md](AADS_PYQ_Question_Bank.md).
 
-> **Important note on the papers in this folder.**
-> - `bsc-5-sem-computer-science-algorithms-and-advanced-data-structures-1057-2025.pdf` is the **only** paper so far for the current AADS course. It is transcribed in full below. The scan has **no Hindi text**; it is English only.
-> - The other 9 files are **Design and Analysis of Algorithms** (DAA, Semester IV) papers from 2017 to 2025. DAA is the prerequisite course (DSC-10), not AADS. They are **not** transcribed in full. Only questions that touch AADS syllabus topics are listed, in the second half of this file.
-> - `bsc-4-sem-computer-science-design-and-analysis-of-algorithms-4057-2025.pdf` and `bsc-4-sem-design-and-analysis-of-algorithms-4057-2024.pdf` are the **same paper**: same Sr. No. 4057, set H, UPC 2342012401, and every question word for word the same. It appears once below.
-> - **No DAA paper has any question on Bellman-Ford, network flow / Ford-Fulkerson, hashing, B-trees, KMP, tries or skip lists.** Those topics only appear in the 2025 AADS paper.
+## 2025 · Sr. No. 5707 · Set K · Algorithms and Advanced Data Structures 🆕
 
----
+| Field | Value |
+|---|---|
+| Course | B.Sc. (H) Computer Science |
+| Semester | V |
+| Scheme | DSC (NEP-UGCF-2022) |
+| Unique Paper Code | 2342013501 |
+| Duration · Max marks | 3 Hours · 90 |
+| Exam | Regular written end-semester exam |
+| Year | The paper prints no date. It is the Nov-Dec 2025 end-semester exam: Ramanujan College library files it under its 2025-2026 papers, and its PDF was made on 30 Dec 2025. |
+| PDF | [bsc-5-sem-computer-science-algorithms-and-advanced-data-structures-5707-2025.pdf](bsc-5-sem-computer-science-algorithms-and-advanced-data-structures-5707-2025.pdf) |
 
-## 2025 AADS (Sr. No. 1057, Set I, UPC 2342013501)
+**Instructions to candidates**
 
-**Name of the Paper:** Algorithms and Advanced Data Structures
-**Name of the Course:** B.Sc. (H) Computer Science
-**Semester:** V - DSC (NEP-UGCF-2022)
-**Duration:** 3 Hours | **Maximum Marks:** 90
-[This question paper contains 12 printed pages.]
-
-**Instructions for Candidates**
 1. Write your Roll No. on the top immediately on receipt of this question paper.
-2. This question paper has two sections **A** and **B**.
-3. Question **1** in **Section A** is compulsory.
-4. Attempt any **4** questions from **Section B**.
-5. Parts of a question must be attempted together.
-6. **Section A** carries **30** marks and each question in **Section B** carries **15** marks.
+2. This question paper has two sections A and B.
+3. Section A carries 30 marks and each question in Section B carries 15 marks.
+4. Section A is compulsory.
+5. Attempt any 4 questions from Section B.
+6. Parts of a question must be attempted together.
 
-(Section A = 30 marks; Section B = 4 x 15 = 60 marks; total 90. Section B offers 6 questions.)
+**Pattern:** Section A: Q1 compulsory, 7 parts (3+3+4+5+5+5+5) = 30 marks; Section B: attempt any 4 of Q2-Q7, 15 marks each (parts of 7 and 8) = 60 marks; total 90.
+
+> **Notes on this paper**
+> - The first AADS paper set on the new 4-unit guidelines: every part is on a syllabus topic, with no lists, vectors, sequences or hashing. English only; no Hindi text.
+> - Not in the clghub (dudelhi.com) dataset. The scan is from Ramanujan College library's website and carries its stamp.
+> - Each part's marks are printed at the right margin just below its last line.
+> - Marks offered add up to 30 + 6 x 15 = 120, of which 90 are attempted.
+> - Page 4 ends with '(1500)', the number of copies printed, not a mark.
 
 ### Section A
 
-**1. (a)** Analyze the performance of the following operations of the List data structure as specified by the Standard Template Library of C++: push_front(e), push_back(e), pop_front( ), and pop_back( ).
+**1(a)** Differentiate between the crawling and indexing phases of a search engine's workflow. **[3 marks]**
 
-Under what circumstances would you prefer a std::list over a std::vector? **(3+2)**
+*Unit 2 · Search engines, inverted files (GTM 12.5.4) · compare / differentiate*
 
-**(b)** Explain Kruskal's Algorithm for finding the Minimum Spanning Tree (MST) in an undirected weighted graph.
+**1(b)** In the VH-tree, what is the maximum number of horizontal pointers that can be traversed consecutively on a path from the root to a leaf? Justify your answer based on the tree's fundamental property. **[3 marks]**
 
-Discuss how the Union-Find data structure is used by Kruskal's algorithm to efficiently detect cycles during edge addition. **(3+2)**
+*Unit 3 · 2-4 trees and their red-black / vh-tree form: properties, height vs number of nodes (Drozdek 7.1.8, no insertion or deletion) · justify / comment*
 
-**(c)** Consider the following array:
+**1(c)** Consider a binary counter of 4 bits that starts from 0 and supports only an INCREMENT operation. Using the accounting method of amortized analysis, determine the amortized cost per INCREMENT operation. Assign a credit to each bit flip and explain how these credits are used to pay for expensive operations. **[4 marks]**
+
+*Unit 1 · Amortized analysis: aggregate and accounting methods (CLRS 16.1-16.2) · explain*
+
+**1(d)** The Subset-Sum problem is defined as: Given a set of integers and a target sum T, does there exist a subset whose elements add up to T? Describe a brute-force algorithm for Subset-Sum and state its time complexity. Why does this algorithm fall in NP class? **[5 marks]**
+
+*Unit 1 · P, NP and NP-completeness: efficient certification, definition of NP-complete (KT 8.3, 8.4 up to 8.12) · explain*
+
+**1(e)** Give an example of a dataset consisting of 7 elements that results in the worst case for Quick Sort. Using this dataset, Sort the array using Quick Sort (with the last element as the pivot). Sort the same array using Randomized Quick Sort (selecting a random pivot in each partition). Compare the impact of pivot selection on the performance in both cases. **[5 marks]**
+
+*Unit 4 · Randomized quicksort, pivot choice (CLRS 7.3) · compare / differentiate*
+
+**1(f)** What is meant by a residual graph G_f for a flow network G with a flow f and what is significance of a backward edge in this residual graph? Explain with the help of an example **[5 marks]**
+
+*Unit 2 · Network flows: Ford-Fulkerson, residual graphs, augmenting paths (KT 7.1) · explain*
+
+**1(g)** Write Kruskal's algorithm for finding Minimum Spanning Tree. Apply the same on the following weighted undirected graph. Clearly show every step of addition of selected edge to generate MST. **[5 marks]**
+
+*Figure (described):* Undirected weighted graph, vertices a, b, c, d, e; 8 edges: a-b (4), a-c (2), a-d (10), b-d (6), b-e (7), c-d (5), c-e (9), d-e (1).
+
+*Unit 3 · Kruskal's algorithm and minimum spanning trees (KT 4.6) · algorithm*
+
+### Section B
+
+**2(a)** Explain Independent Set and Vertex-Cover problems. Prove that Independent Set ≤_P Vertex-Cover. **[7 marks]**
+
+*Unit 1 · Polynomial-time reductions: Independent Set, Vertex Cover, Set Cover, Set Packing (KT 8.1) · proof*
+
+**2(b)** Apply Bellman-Ford algorithm to find the shortest path from a to all other vertices on the following weighted directed graph G. Show the distance progressions of all vertices after each iteration. When does Bellman-Ford algorithm fail? Justify your answer with proper example. **[8 marks]**
+
+*Figure (described):* Directed weighted graph, vertices a, b, c, d, e; edges a->b (4), a->d (2), d->b (-2), b->c (-1), c->e (-3), e->c (4), d->e (5). Source a.
+
+*Unit 3 · Bellman-Ford; shortest paths with negative edge weights (KT 6.8) · numerical*
+
+**3(a)** How the suffix trie of a string S of length n can be used to check if a pattern P of length m is a substring of S in O(m) time? Illustrate with the pattern "NAN" on the suffix trie for "BANANAS". Why is a suffix trie not the preferred data structure for large genomic sequences despite its powerful substring operations? **[7 marks]**
+
+*Unit 2 · Suffix tries (GTM 12.5.3) · explain*
+
+**3(b)** Using Knuth-Morris-Pratt (KMP) algorithm, construct the failure function for P = "ABAABAC" and find the first occurrence of the pattern P in the text string T = "ABABACABABABAABACABAC" clearly illustrating all shifts and comparisons. Compare the Brute Force and KMP algorithms in terms of time complexity. **[8 marks]**
+
+*Unit 2 · KMP algorithm and failure function (GTM 12.3.3) · numerical*
+
+**4(a)** Considering the set of words: {programmer, programming, progress, project, python, slack, stack, stream, string, structure, algorithm, algebra, alpha} make a standard trie to store these words. By converting it into a compressed trie, show how much space is saved. **[7 marks]**
+
+*Unit 2 · Standard and compressed tries (GTM 12.5.1-12.5.2) · numerical*
+
+**4(b)** What is the minimum number of keys allowed in the root node, non-root internal node, and leaf node in a B-Tree of order m? Create a B-tree of order 3 with help of operations (insert 10), (insert 20), (insert 5), (delete 10), (insert 15), (insert 25), (delete 5), (insert 30). Show the state of tree after each operation. **[8 marks]**
+
+*Unit 3 · B-trees: order, search, insertion, deletion, height (Drozdek 7.1.1) · numerical*
+
+**5(a)** What is meant by a partition being helpful in Randomized-Select and prove that probability of a partition being helpful is at least 1/2. Considering an unsorted array of integers A = {34, 17, 28, 12, 45, 19, 7, 72, 67, 4, 93, 52, 10, 86}, find 6th smallest element using Randomized-Select algorithm. Element at 1/4th location of resultant array is selected as pivot every time. **[7 marks]**
+
+*Unit 4 · Randomized select: i-th smallest in expected linear time (CLRS 9.2) · numerical*
+
+**5(b)** Consider the Union-Find data structure where Union procedure performs union by rank and Find procedure performs path compression. Prove that irrespective of the sequence of operations, the rank of any node is strictly less than its parent. Prove that the maximum rank of any node in a connected component containing n nodes is at most [log2n]. How does the performance change if Union procedure does not perform union by rank? **[8 marks]**
+
+*Unit 3 · Union-Find data structure (KT 4.6) · proof*
+
+**6(a)** A queue is implemented using two stacks, Stack1 and Stack2. ENQUEUE pushes elements onto Stack1. DEQUEUE pops from Stack2 if it's not empty; if Stack2 is empty, all elements from Stack1 are popped and pushed onto Stack2 before the DEQUEUE. Using the accounting method, assign an amortized cost of 3 for ENQUEUE and 1 for DEQUEUE. Show that these credits suffice to pay for all operations. Explain why the amortized cost per operation is O(1) even though some DEQUEUE operations may take O(n) time. **[7 marks]**
+
+*Unit 1 · Amortized analysis: aggregate and accounting methods (CLRS 16.1-16.2) · proof*
+
+**6(b)** Apply the Ford-Fulkerson algorithm to find maximum flow from S (Source) to T (Sink) in the following graph G. Show the residual graph after every augmentation step. How does the Ford-Fulkerson algorithm ensure that the flow is maximized. **[8 marks]**
+
+*Figure (described):* Flow network, directed, vertices S, A, B, C, D, T; capacities S->A (10), S->B (5), A->B (5), A->C (8), A->D (3), B->C (4), B->D (7), C->T (12), D->T (6). Source S, sink T.
+
+*Unit 2 · Network flows: Ford-Fulkerson, residual graphs, augmenting paths (KT 7.1) · numerical*
+
+**7(a)** Describe how a node's height is determined during insertion in a typical skip list implementation. What is the probability that a node will reach a height of exactly k? Using this, show that the expected number of nodes at level h is n/2^h. Trace the search path for the element 42 in the following skip list. **[7 marks]**
+
+*Figure (described):* Skip list, levels 3 to 0 (left to right, -inf to +inf): Level 3: -inf, 75, +inf. Level 2: -inf, 15, 75, +inf. Level 1: -inf, 15, 25, 75, +inf. Level 0: -inf, 15, 25, 42, 75, 90, +inf. (Drawn on page 4, top.)
+
+*Unit 4 · Skip lists: search, insertion, removal (GTM 9.4, 9.4.1) · numerical*
+
+**7(b)** Explain the process of deletion of a key in a B-Tree. Consider a B-Tree of order 4 with following initial structure: Delete 3 and 6 from the B-Tree and clearly show all the necessary steps involved in deleting these keys. **[8 marks]**
+
+*Figure (described):* B-tree of order 4, two levels. Root: [5 | 9 | empty]. Children left to right: [3 | empty | empty] (keys < 5), [6 | 8 | empty] (between 5 and 9), [11 | 15 | empty] (keys > 9).
+
+*Unit 3 · B-trees: order, search, insertion, deletion, height (Drozdek 7.1.1) · algorithm*
+
+---
+
+## 2024 · Sr. No. 1057 · Set I · Algorithms and Advanced Data Structures
+
+| Field | Value |
+|---|---|
+| Course | B.Sc. (H) Computer Science |
+| Semester | V |
+| Scheme | DSC (NEP-UGCF-2022) |
+| Unique Paper Code | 2342013501 |
+| Duration · Max marks | 3 Hours · 90 |
+| Exam | Regular written end-semester exam |
+| Year | The paper prints no date. It is the Dec 2024 end-semester exam: a library copy is stamped 13/12/2024, and Ramanujan College library's copy is dated 12 Dec 2024. Its file name says 2025 because the source site filed it under 2025. |
+| PDF | [bsc-5-sem-computer-science-algorithms-and-advanced-data-structures-1057-2025.pdf](bsc-5-sem-computer-science-algorithms-and-advanced-data-structures-1057-2025.pdf) |
+
+**Instructions to candidates**
+
+1. Write your Roll No. on the top immediately on receipt of this question paper.
+2. This question paper has two sections A and B.
+3. Question 1 in Section A is compulsory.
+4. Attempt any 4 questions from Section B.
+5. Parts of a question must be attempted together.
+6. Section A carries 30 marks and each question in Section B carries 15 marks.
+
+**Pattern:** Section A: Q1 compulsory, 7 parts (5+5+5+5+4+4+2) = 30 marks; Section B: attempt any 4 of Q2-Q7, 15 marks each (parts of 7 and 8) = 60 marks; total 90.
+
+> **Notes on this paper**
+> - The first AADS (DSC-13, NEP-UGCF-2022) paper. It was set on the old 7-unit syllabus: under the new 4-unit syllabus its list/vector/sequence and hashing parts (1(a), 1(e), 3(a), 5(a)) are outside, and 7(a) (amortized cost of an extendable array) is only related. English only; no Hindi text.
+> - Marks offered add up to 30 + 6 x 15 = 120, of which 90 are attempted.
+> - Some ceiling or floor brackets of the textbook formulas are printed as plain brackets: square brackets in 5(b) and 7(a), round parentheses in 1(e); see the notes on those parts.
+
+### Section A
+
+**1(a)** Analyze the performance of the following operations of the List data structure as specified by the Standard Template Library of C++: push_front(e), push_back(e), pop_front( ), and pop_back( ).
+
+Under what circumstances would you prefer a std::list over a std::vector?
+
+**[3+2 marks]**
+
+*outside syllabus · Lists, vectors and sequences (old Unit 1) · explain*
+
+**1(b)** Explain Kruskal's Algorithm for finding the Minimum Spanning Tree (MST) in an undirected weighted graph.
+
+Discuss how the Union-Find data structure is used by Kruskal's algorithm to efficiently detect cycles during edge addition.
+
+**[3+2 marks]**
+
+*Unit 3 · Kruskal's algorithm and minimum spanning trees (KT 4.6) · explain*
+
+**1(c)** Consider the following array:
 
 A = [6, 12, 23, 29, 31, 36, 42, 48, 59, 60]
 
-Compare the performance of Quicksort and Randomized Quicksort for sorting the given array, A. Explain the impact of pivot selection on the partitioning process for both the algorithms and how it influences the overall time complexity. **(3+2)**
+Compare the performance of Quicksort and Randomized Quicksort for sorting the given array, A. Explain the impact of pivot selection on the partitioning process for both the algorithms and how it influences the overall time complexity.
 
-**(d)** Given a residual graph, G with a flow, f and v(f) be the value of flow. The function bottleneck(p,f) for an augmenting path P is the minimum residual capacity with respect to the flow f. Argue that the bottleneck(P,f) always greater than zero.
+**[3+2 marks]**
+
+*Unit 4 · Randomized quicksort, pivot choice (CLRS 7.3) · compare / differentiate*
+
+**1(d)** Given a residual graph, G with a flow, f and v(f) be the value of flow. The function bottleneck(p,f) for an augmenting path P is the minimum residual capacity with respect to the flow f. Argue that the bottleneck(P,f) always greater than zero.
 
 If the v(f') is equal to the v(f) + bottleneck(P,f).
 
-Prove that v(f') is greater than v(f) and the capacity condition holds for f'. **(2+3)**
+Prove that v(f') is greater than v(f) and the capacity condition holds for f'.
 
-**(e)** Given the sequence of probes generated by quadratic probing for keys, K
+**[2+3 marks]**
 
-p(i) = h(K) + (-1)^(i-1) ((i + 1)/2)^2
+*Unit 2 · Network flows: Ford-Fulkerson, residual graphs, augmenting paths (KT 7.1) · proof*
+
+**1(e)** Given the sequence of probes generated by quadratic probing for keys, K
+
+$p(i) = h(K) + (-1)^{i-1}((i + 1)/2)^2$
 
 for i = 1, 2, ...., TSize - 1 i.e. h(K), h(K)+1, h(K)-1, h(K)+4, h(K)-4,...
 
 What happens if the table size, TSize is not prime?
 
-Can quadratic probing guarantee the use of all positions in the table for a non-prime table size? **(2+2)**
+Can quadratic probing guarantee the use of all positions in the table for a non-prime table size?
 
-[The formula is printed as `p(i) = h(K) + (-1)^{i-1}((i + 1)/2)^2`. In Drozdek this is ⌊(i+1)/2⌋², but no floor brackets are visible in the scan.]
+**[2+2 marks]**
 
-**(f)** Given that in a vh-tree, the shortest path to a leaf consists only of vertical links, and the longest path to another leaf may use both vertical and horizontal links alternately, derive the relationship between the longest path, path_longest and the shortest path, path_shortest. Given a vh-tree with height h, derive the minimum number of nodes n_min that the tree can have. **(2+2)**
+*outside syllabus · Hash tables (old Unit 2) · explain*
 
-**(g)** What is inverted index (or inverted file) with respect to search engines. **(2)**
+**1(f)** Given that in a vh-tree, the shortest path to a leaf consists only of vertical links, and the longest path to another leaf may use both vertical and horizontal links alternately, derive the relationship between the longest path, $path_{longest}$ and the shortest path, $path_{shortest}$. Given a vh-tree with height h, derive the minimum number of nodes $n_{min}$ that the tree can have. **[2+2 marks]**
+
+*Unit 3 · 2-4 trees and their red-black / vh-tree form: properties, height vs number of nodes (Drozdek 7.1.8, no insertion or deletion) · proof*
+
+**1(g)** What is inverted index (or inverted file) with respect to search engines. **[2 marks]**
+
+*Unit 2 · Search engines, inverted files (GTM 12.5.4) · definition*
 
 ### Section B
 
-**2. (a)** Given a text string T="ABABDABACDABABCABAB" and a pattern string P="ABABCABAB", perform the Knuth-Morris-Pratt (KMP) string matching algorithm to find first occurrence of P in T. Show the steps, including the construction of the failure table.
+**2(a)** Given a text string T="ABABDABACDABABCABAB" and a pattern string P="ABABCABAB", perform the Knuth-Morris-Pratt (KMP) string matching algorithm to find first occurrence of P in T. Show the steps, including the construction of the failure table.
 
-Compare the Brute Force and KMP algorithms in terms of time complexity. **(4+3)**
+Compare the Brute Force and KMP algorithms in terms of time complexity.
 
-[T is printed across a line break as "ABABDABACDABABCA / BAB", so T = ABABDABACDABABCABAB, 19 characters. P has 9 characters.]
+**[4+3 marks]**
 
-**(b)** Consider the following weighted directed graph with 4 nodes (A, B, C, D) with the following edges and weights :
+*Unit 2 · KMP algorithm and failure function (GTM 12.3.3) · numerical*
 
-A → B (weight 3)
-A → C (weight -2)
-B → D (weight 2)
-C → B (weight -1)
+**2(b)** Consider the following weighted directed graph with 4 nodes (A, B, C, D) with the following edges and weights :
+
+A → B (weight 3)  
+A → C (weight -2)  
+B → D (weight 2)  
+C → B (weight -1)  
 D → A (weight 1)
 
 Use the Bellman-Ford algorithm to find the shortest path from vertex A to D.
 
-Can we find the shortest path in a graph, if it contains a negative cycle? Support your answer with proper arguments. **(5+3)**
+Can we find the shortest path in a graph, if it contains a negative cycle? Support your answer with proper arguments.
 
-[No figure; the edges are given as text exactly as above. 4 vertices, 5 directed edges.]
+**[5+3 marks]**
 
-**3. (a)** Consider a hash table of size 8, with the following hash function:
+*Figure (described):* No drawing; the edges are given in the text. Directed weighted graph, 4 vertices A, B, C, D, 5 edges: A->B (3), A->C (-2), B->D (2), C->B (-1), D->A (1). Source A, target D.
 
-H(k) = (k mod8).
+*Unit 3 · Bellman-Ford; shortest paths with negative edge weights (KT 6.8) · numerical*
+
+**3(a)** Consider a hash table of size 8, with the following hash function:
+
+$H(k) = (k \bmod 8)$.
 
 Insert the following set of keys : {14, 30, 22, 10, 50, 60, 90} using the given hash function and for collision resolution use linear probing.
 
-Discuss the advantages and disadvantages of linear probing and quadratic probing in terms of collision handling and performance. **(4+3)**
+Discuss the advantages and disadvantages of linear probing and quadratic probing in terms of collision handling and performance.
 
-**(b)** Does the splitting of a node at the time of insertion always increase the height of the tree?
+**[4+3 marks]**
 
-Construct a B-tree of order 5 which is initially empty. Insert the following keys into the B-tree: 7,15,11,25,12,10,22,30,20,5,27,30,18. After each insertion, show the structure of the B-tree. What is the height of the final tree? **(2+6)**
+*outside syllabus · Hash tables (old Unit 2) · numerical*
 
-[Note: 30 appears twice in the key list as printed.]
+**3(b)** Does the splitting of a node at the time of insertion always increase the height of the tree?
 
-**4. (a)** Given the following set of words: ["cat", "bat", "rat", "at", "batman", "sat", "saturday", "rattle", "cattle", "ate", "battle", "satin"], Construct a standard trie to store these words.
+Construct a B-tree of order 5 which is initially empty. Insert the following keys into the B-tree: 7,15,11,25,12,10,22,30,20,5,27,30,18. After each insertion, show the structure of the B-tree. What is the height of the final tree?
 
-Also show the Compressed trie for the standard trie created above. What is the advantage of using a compressed trie? **(3+4)**
+**[2+6 marks]**
 
-**(b)** Consider the array implementation of the Union-Find data structure for set S of size n, where unions keep the name of the larger set. Prove the following :
+*Unit 3 · B-trees: order, search, insertion, deletion, height (Drozdek 7.1.1) · numerical*
 
-(i) Find operation takes O(1) time,
-(ii) MakeUnionFind(S) takes O(n) time, and
+**4(a)** Given the following set of words: ["cat", "bat", "rat", "at", "batman", "sat", "saturday", "rattle", "cattle", "ate", "battle", "satin"], Construct a standard trie to store these words.
+
+Also show the Compressed trie for the standard trie created above. What is the advantage of using a compressed trie?
+
+**[3+4 marks]**
+
+*Unit 2 · Standard and compressed tries (GTM 12.5.1-12.5.2) · numerical*
+
+**4(b)** Consider the array implementation of the Union-Find data structure for set S of size n, where unions keep the name of the larger set. Prove the following :
+
+(i) Find operation takes O(1) time,  
+(ii) MakeUnionFind(S) takes O(n) time, and  
 (iii) Sequence of k Union operations takes at most O(k log k) time.
 
-Explain the role of the "name of the larger set" optimization in the Union-Find data structure. How does this optimization reduce the height of the tree created during the union process? **(4+4)**
+Explain the role of the "name of the larger set" optimization in the Union-Find data structure. How does this optimization reduce the height of the tree created during the union process?
 
-**5. (a)** Give pseudo-code for the following operations of Sequence Abstract Data Type using an array implementation :
+**[4+4 marks]**
 
-(i) Insert from the back,
-(ii) Remove from the end,
+*Unit 3 · Union-Find data structure (KT 4.6) · proof*
+
+**5(a)** Give pseudo-code for the following operations of Sequence Abstract Data Type using an array implementation :
+
+(i) Insert from the back,  
+(ii) Remove from the end,  
 (iii) To access an element at any index
 
-What is the running time for each of these operations? **(7)**
+What is the running time for each of these operations?
 
-**(b)** Do we need to restrict the number of levels in a skip list? Justify your answer.
+**[7 marks]**
 
-Consider a skip list S with n elements and the insertion policy that restricts the top-level h to a fixed value h=max{10, 2[logn]}, where n is the current number of entries in the skip list.
+*outside syllabus · Lists, vectors and sequences (old Unit 1) · algorithm*
 
-How does the given policy impact the structure of the skip list during insertion?How does the condition [logn] < [log(n+1)] help allow an insertion to increase the height of the skip list by atmost one level? **(2+3+3)**
+**5(b)** Do we need to restrict the number of levels in a skip list? Justify your answer.
 
-[The square brackets are as printed; in Goodrich-Tamassia-Mount this is h = max{10, 2⌈log n⌉} and ⌈log n⌉ < ⌈log(n+1)⌉.]
+Consider a skip list S with n elements and the insertion policy that restricts the top-level h to a fixed value $h=\max\{10, 2[\log n]\}$, where n is the current number of entries in the skip list.
 
-**6. (a)** Consider the following unsorted array of integers:
+How does the given policy impact the structure of the skip list during insertion?How does the condition $[\log n] < [\log(n+1)]$ help allow an insertion to increase the height of the skip list by atmost one level?
+
+**[2+3+3 marks]**
+
+*Unit 4 · Skip lists: search, insertion, removal (GTM 9.4, 9.4.1) · explain*
+
+**6(a)** Consider the following unsorted array of integers:
 
 A = [39, 12, 57, 23, 89, 11, 4, 70, 18, 42, 35, 8, 61, 26]
 
 Find the i-th smallest element where i = 7 from the array A using the Randomized Select algorithm, where the first element of the resulting array is selected as the pivot.
 
-When do we say a partition is helpful and show that the probability of helpful partition is atleast ½. **(4+3)**
+When do we say a partition is helpful and show that the probability of helpful partition is atleast ½.
 
-**(b)** Consider the following directed graph, G with A, B, C, D, S, T as the nodes representing a flow network :
+**[4+3 marks]**
 
-S → A (capacity 10)
-S → C (capacity 10)
-A → B (capacity 4)
-A → C (capacity 2)
-A → D (capacity 8)
-B → T (capacity 10)
-C → D (capacity 9)
-D → B (capacity 6)
+*Unit 4 · Randomized select: i-th smallest in expected linear time (CLRS 9.2) · numerical*
+
+**6(b)** Consider the following directed graph, G with A, B, C, D, S, T as the nodes representing a flow network :
+
+S → A (capacity 10)  
+S → C (capacity 10)  
+A → B (capacity 4)  
+A → C (capacity 2)  
+A → D (capacity 8)  
+B → T (capacity 10)  
+C → D (capacity 9)  
+D → B (capacity 6)  
 D → T (capacity 10)
 
-Apply the Ford-Fulkerson algorithm to find the maximum flow from source S to sink T. How does the Ford Fulkerson algorithm ensure that the flow is maximized? **(8)**
+Apply the Ford-Fulkerson algorithm to find the maximum flow from source S to sink T. How does the Ford Fulkerson algorithm ensure that the flow is maximized?
 
-[No figure; the edges are given as text exactly as above. 6 vertices, 9 directed edges. Source S, sink T.]
+**[8 marks]**
 
-**7. (a)** Let V be a vector implemented by means of an extendable array A which is extended with [N/4] additional cells. Capacity of V increases from N to N + [N/4]. Initially V is empty and A has size N = 1, Show that the total time to perform a series of n push operations in V is O(n).
+*Figure (described):* No drawing; the edges are given in the text. Flow network (directed), 6 vertices S, A, B, C, D, T, 9 edges with capacities: S->A (10), S->C (10), A->B (4), A->C (2), A->D (8), B->T (10), C->D (9), D->B (6), D->T (10). Source S, sink T.
 
-If we extend the array from N to N + k where k is a constant, can the sequence of N push operations in V still be done in O(n) time. **(4+3)**
+*Unit 2 · Network flows: Ford-Fulkerson, residual graphs, augmenting paths (KT 7.1) · numerical*
 
-[Square brackets as printed; in Goodrich-Tamassia-Mount (exercise on extendable arrays) this is ⌈N/4⌉.]
+**7(a)** Let V be a vector implemented by means of an extendable array A which is extended with [N/4] additional cells. Capacity of V increases from N to N + [N/4]. Initially V is empty and A has size N = 1, Show that the total time to perform a series of n push operations in V is O(n).
 
-**(b)** Explain the deletion process in B-trees.Consider a B-tree of order 4 (maximum 3 keys per node) with the following initial structure:
+If we extend the array from N to N + k where k is a constant, can the sequence of N push operations in V still be done in O(n) time.
 
-[Figure: a B-tree of height 2 (two levels).
-Root node: [20 | 40 | (empty)].
-Three children, left to right:
-- left child of 20: [10 | (empty) | (empty)]
-- middle child (between 20 and 40): [30 | (empty) | (empty)]
-- right child of 40: [50 | 60 | 70]
-Each node is drawn with 3 key slots.]
+**[4+3 marks]**
 
-Delete the keys 30 and 50 from the B-tree. Show all the necessary steps involved in the deletion process. **(3+5)**
+*Unit 1 · Amortized analysis: aggregate and accounting methods (CLRS 16.1-16.2) (related) · proof*
 
----
+**7(b)** Explain the deletion process in B-trees.Consider a B-tree of order 4 (maximum 3 keys per node) with the following initial structure:
 
-## DAA papers (Semester IV): only questions relevant to AADS topics
+[Figure]
 
-These are older "Design and Analysis of Algorithms" papers. The DAA syllabus does not include Bellman-Ford, network flow, hashing, B-trees, tries, KMP or skip lists, so those never appear. What does appear is related material: shortest paths with negative weights (always about Dijkstra/BFS failing, which is the motivation for Bellman-Ford), MSTs with Kruskal, randomized select / quicksort pivot choice, naive string matching, and undirected cycle detection (which Union-Find solves).
+Delete the keys 30 and 50 from the B-tree. Show all the necessary steps involved in the deletion process.
 
-Paper index:
+**[3+5 marks]**
 
-| Year | Sr. No. / Set | UPC | Max marks |
-|---|---|---|---|
-| 2017 | 2796, GC-4 | 32341401 | 75 |
-| 2018 | 6512 | 32341401 | 75 |
-| 2019 | 2208, IC | 32341401 | 75 |
-| 2021 | Online exam (CBCS old course, admissions 2015-2018), no Sr. No. | 32341401 | 75 |
-| 2022 | 1143, A | 32341401 | 75 |
-| 2023 | 4523, E | 32341401 | 75 |
-| 2024 | 2944, H | 32341401 | 75 |
-| 2024 / 2025 | 4057, H (NEP DAA, DSC-10) | 2342012401 | 90 |
+*Figure (described):* B-tree of order 4 with two levels; each node is drawn with 3 key slots. Root: [20 | 40 | empty]. Children, left to right: [10 | empty | empty] (keys < 20), [30 | empty | empty] (between 20 and 40), [50 | 60 | 70] (keys > 40).
 
-### Shortest paths with negative edges / Bellman-Ford motivation
+![7(b) figure](images/bsc-5-sem-computer-science-algorithms-and-advanced-data-structures-1057-2025/q7-b-1.jpg)
 
-No DAA paper names Bellman-Ford. These are the closest questions.
-
-- **2017, Q6(b)** Will Dijkstra's algorithm still give shortest path between two vertices if the edge weights are allowed to be negative. If yes, justify your answer with an argument. If no give an example. **(4)**
-- **2024 (2944), Q1(i)** Does the Dijkstra's algorithm for the shortest path problem work for graphs with negative edge weights? Justify your claim. **(4)**
-- **2017, Q1(j)** Would you use BFS to find the shortest path betwe[en] two nodes in a weighted graph with arbitrary edge weights ? Justify your answer. **(3)** [last letters of "between" cut off at the scan edge]
-- **2022, Q1(f)** Would you use BFS to find the shortest path between two nodes in a weighted graph with arbitrary edge weights? Justify your answer with the help of a graph having at least 5 Vertices and at least 7 edges. **(3)**
-- **2023, Q7(a)** The BFS algorithm has been used to produce the shortest paths from a node s to all other nodes in a graph G. Can the Dijkstra's algorithm be used in place of BFS? In a different scenario, the Dijkstra's algorithm has been used to produce the shortest paths from a node s to all other nodes in a graph G'. Can BFS be used in place of the Dijkstra's algorithm? Explain your answers for both the scenarios. **(6)**
-- **2018, Q6(a)** Suppose we are given an instance of the Shortest s-t path problem on a directed graph G. We assume all the edge costs are positive and distinct. Let P be a minimum cost s-t path for this instance. Now suppose we replace each edge cost c_e by its square, c_e², thereby creating a new instance of the problem with the same graph but different costs. Is it necessary for P to still be a minimum cost s-t path for this new instance ? Explain. **(4)**
-- **2018, Q1(k)** Would you use DFS to find the shortest-path distance between two nodes in a graph ? Justify your answer. **(3)**
-- **2019, Q1(i)** Can Depth First Search algorithm be used to determine a shortest path from a source node to a destination node in an unweighted graph? Justify. **(3)**
-- **2023, Q3(a)** Let G = (V,E) be a directed unweighted graph. Given two vertices s and t in V, what is the time required to determine if there exists at least one s-t path in G? Can we use the DFS algorithm to find the shortest-path distance from the s to t? If yes, justify, otherwise give a counter example. **(6)**
-
-Single-source shortest path numericals (all weights positive, intended for Dijkstra, but Bellman-Ford can be practised on them):
-
-- **2021, Q2** A person named **Albert (denoted by A)** starts a food delivery service. The people who wish to avail this service register themselves with him by providing their address. He hires delivery boys to deliver food and assigns a different delivery boy to each registered person. To save time, he asks the delivery boys to use Scooters to deliver the food. The following diagram shows the time that a delivery boy takes to reach from one place to another. Consider that **B, C, X, Y** and **Z** are the registered people. The number on each edge represents the time (in minutes). Compute the **minimum** time to reach them all individually.
-
-  [Figure: directed graph, 6 vertices A, B, C, X, Y, Z, 9 edges:
-  A→B (weight 8), A→X (weight 3), X→B (weight 2), B→C (weight 2), X→C (weight 9), X→Y (weight 4), C→Y (weight 3), C→Z (weight 6), Y→Z (weight 7)]
-
-  Now, suppose all Scooters need to be serviced and are unavailable. The delivery boys need to use bicycles to reach the registered people. The amount of time taken to reach the destination using a bicycle is the square of the time taken to reach the destination using a Scooter. Will the delivery boys be reaching the respective destination using same route as computed above? Does this imply all such routes will never change in any such problem instance where the new edge weights are square of original edge weights? [Online exam; all questions carry equal marks, 75/4.]
-
-- **2022, Q8(a)** The following graph represents network of airports that are connected to each other. Each edge represents the distance (in multiples of 1000 miles) covered by the flight to travel from one airport to another and vertices represents the airports. A flight starts from airport *s* and has to reach destinations *c*, *d* and *e*. Run an efficient algorithm to find the route taken by the flight to each to its destinations in minimum possible time. Show all the intermediate steps taken by the algorithm.
-
-  Also derive its time complexity. **(5)**
-
-  [Figure: directed graph, 6 vertices s, a, b, c, d, e, 9 edges:
-  s→a (weight 1), s→b (weight 5), a→b (weight 2), a→c (weight 2), a→d (weight 1), b→d (weight 2), c→d (weight 3), c→e (weight 1), d→e (weight 2)]
-
-### Network flow / Ford-Fulkerson / min-cut
-
-**None.** No DAA paper (2017-2025) has any network flow question.
-
-### Union-Find / Kruskal / MST
-
-- **2019, Q1(f)** Give an example graph with 5 nodes that gives two different Minimum Spanning Trees when computed with Prim's algorithm and Kruskal's algorithm. **(4)**
-- **2024 (2944), Q5(b)** Give an example graph with 5 nodes that gives two different MSTs using Kruskal's Algorithm and Prim's Algorithm. **(4)**
-- **2022, Q1(e)** "The minimum spanning tree in a graph is not always unique." Justify. Give a graph with 5 nodes that has two different minimum spanning trees. **(2)**
-- **2018, Q3(b)** Can a graph G in which edge weights are not necessarily distinct, have more than one minimum spanning trees (MST). If yes, give an example; if no, justify. **(4)**
-- **2023, Q1(i)** We are given a weighted graph G in which edge weights are not necessarily distinct. Can graph G have more than one minimum spanning tree (MST)? If yes, give an example, else justify. **(4)**
-- **2024 (2944), Q5(a)** Let G(V, E) be a graph where V is the set of vertices and E is the set of edges. Let c(e) be the cost of edge e ε E and T be a Minimum Spanning Tree (MST) of G, with cost C_T. Will the MST of the graph G change if the cost of every edge is modified as follows : (i) 1 - c(e) (ii) c(e)² Explain your answer. **(6)**
-- **2024/2025 (4057), Q6(b)** Let T be the Minimum Spanning Tree (MST) with cost C corresponding to a graph G(V, E). Suppose c(e) denotes the non-negative edge cost for an edge e in E. In each of the following cases, indicate whether T and C will change if the edge costs are replaced with : (i) c(e)² (ii) 1 - c(e) Justify your answer. **(8)**
-- **2022, Q6(a)** "Prim's algorithm only include an edge in the Minimum Spanning tree when it is justified by the Cut property." State the Cut Property. Justify the above statement on the given graph showing cuts in all the intermediate steps. **(5)**
-
-  [Figure: undirected weighted graph, 7 vertices a-g, 9 edges:
-  a–c (10), a–b (28), c–d (25), b–e (14), b–f (16), d–e (24), d–g (22), e–g (18), f–g (12)]
-
-Undirected cycle detection (Union-Find is one standard answer):
-
-- **2017, Q2(a)** Give an efficient algorithm to check if a given undirected graph has a cycle. Discuss the time complexity of your algorithm. **(5)**
-- **2024 (2944), Q1(h)** Give an efficient algorithm to check if a given undirected graph has a cycle. Discuss the time complexity of your algorithm. **(4)**
-- **2024/2025 (4057), Q5(b)** Write an efficient algorithm to check if a given undirected graph has a cycle. Discuss the time complexity of your algorithm. **(8)**
-
-### Randomized Quicksort / Randomized Select (and pivot choice)
-
-- **2024 (2944), Q3(b)** Is it possible for the randomized version of **Quick sort** to show its worst-case behaviour on the following list of numbers? [1, 2, 3, 4, 5, 6, 7] If yes, indicate a sequence of pivots that may cause such behaviour. And if not, justify. **(4)**
-- **2017, Q5(c)** We use Randomized-Select to select the minimum element of the array A = <3, 2, 9, 0, 7>. Describe a sequence of partitions that would result in the worst case performance of the algorithm. **(3)**
-- **2022, Q4(b)** Suppose we use randomized select to select the minimum element of the array A = <4, 2, 1, 7, 8, 12, 3, 0, 9, 5, 10>. Describe a sequence of partitions that result in a worst case performance of randomized select. **(4)**
-- **2019, Q6(a)** In randomized-select algorithm randomized partition subroutine is used. If we replace the randomized partition by a partition subroutine which chooses the last element of the list as pivot and call the modified algorithm as the *select* algorithm. What affect does it have on the running time of the select algorithm? **(3)**
-- **2024 (2944), Q2(b)** Using the **Median of Medians** method, find the 5th smallest element in the following array : [48, 43, 38, 33, 28, 23, 18, 13, 8, 49, 44, 39, 34, 29, 24, 19, 14, 9, 50, 45] **(4)**
-- **2022, Q2(b)** Suppose you have an algorithm to find median of n elements of an unsorted array in O(n) time in the worst case. Now consider an implementation of Quicksort where you first find median using the above algorithm, then use median as pivot. What will be the time complexity of this modified Quicksort? Write down the recurrence relation to justify your time complexity (Median of n elements is the element whose rank is n/2 if n is even and it is (n+1)/2 if n is odd). **(5)**
-- **2024/2025 (4057), Q3(b)** Suppose there exists an O(n) time algorithm to find the 5th smallest element in an array of size n. Sort the following data using quick sort assuming 5th smallest element as the pivot. 7, 3, 5, 1, 2, 4, 6 Also, determine the time complexity of the algorithm. **(8)**
-- **2018, Q4(b)** For each of the following sorting algorithms give an input of size five for which it shows worst case behaviour : (i) Merge sort (ii) Quick sort. **(4)**
-- **2019, Q5(b)** If quick sort is run on an *n* sized array such that the array is always divided into 2 equal halves. How many times is the partition algorithm called? Explain briefly. **(3)**
-
-### String matching (naive only; no KMP in DAA)
-
-- **2017, Q1(g)** Discuss the run time complexity of the naive string matching algorithm. **(2)**
-- **2018, Q1(h)** Discuss the run time complexity of the naive string matching algorithm. **(2)**
-- **2019, Q2(b)** Give a scenario in which the naive string matching algorithm demonstrates its worst case behaviour. **(3)**
-
-### Hashing, B-trees, tries, skip lists
-
-**None** in any DAA paper.
-
-### Papers with nothing on AADS topics
-
-None of the 9 DAA files is completely empty of related material, but the coverage is thin:
-- **2021** (online): only Q2 (shortest path numerical).
-- **2023**: only MST uniqueness (1(i)) and BFS/DFS/Dijkstra shortest-path theory (3(a), 7(a)).
-- **2024/2025 (4057)**: only MST cost change (6(b)), cycle detection (5(b)) and quicksort with a selected pivot (3(b)).
-- **No DAA paper** has Bellman-Ford, network flow, hashing, B-trees, 2-4 trees, KMP, tries, skip lists, vectors/lists/sequences ADTs or search engines.
+*Unit 3 · B-trees: order, search, insertion, deletion, height (Drozdek 7.1.1) · numerical*
 
 ---
 
-## Topic analysis
-
-There is only **one** real AADS paper (2025). Its shape: Section A is 1 compulsory question with 7 parts (30 marks). Section B has 6 questions of 15 marks each (7 + 8 split); attempt 4. The marks below are what the paper **offers**, so they add up to 30 + 90 = 120, not 90.
-
-| AADS unit (syllabus) | 2025 AADS questions | Marks offered | DAA support (older papers) |
-|---|---|---|---|
-| 1. List and Iterator ADTs: Vectors, Lists, Sequences | 1(a) std::list ops vs vector (5); 5(a) Sequence ADT array pseudo-code (7); 7(a) extendable array grown by ⌈N/4⌉, amortised O(n) (7) | 19 | none |
-| 2. Hash tables: hash functions, collision resolution | 1(e) quadratic probing with non-prime TSize (4); 3(a) linear probing numerical, size 8, k mod 8 (7) | 11 | none |
-| 3. Strings: KMP, standard/compressed/suffix tries, search engines | 1(g) inverted index (2); 2(a) KMP numerical + failure table (7); 4(a) standard + compressed trie of 12 words (7) | 16 | naive string matching only (2017 1(g), 2018 1(h), 2019 2(b)) |
-| 4. 2-4 trees, B-trees | 1(f) vh-tree path_longest vs path_shortest, n_min (4); 3(b) B-tree order 5 insertion, 13 keys (8); 7(b) B-tree order 4 deletion of 30 and 50 (8) | 20 | none |
-| 5. Bellman-Ford; Union-Find, Kruskal | 1(b) Kruskal + Union-Find cycle check (5); **2(b) Bellman-Ford numerical + negative cycle (8)**; 4(b) array Union-Find proofs, O(k log k) (8) | 21 | Dijkstra/BFS with negative or arbitrary weights (2017 6(b), 1(j); 2022 1(f); 2023 7(a); 2024 1(i)); MST examples (2018, 2019, 2022, 2023, 2024); cycle detection (2017, 2024 x2) |
-| 6. Randomization: randomized quicksort, randomized select, skip lists | 1(c) quicksort vs randomized quicksort on a sorted array (5); 5(b) skip list level cap h = max{10, 2⌈log n⌉} (8); 6(a) Randomized Select, i = 7, 14 elements (7) | 20 | randomized select worst case (2017 5(c), 2022 4(b)); last-element pivot select (2019 6(a)); randomized quicksort worst case (2024 3(b)); median pivot (2022 2(b), 4057 3(b)) |
-| 7. Network flows: Ford-Fulkerson for max flow | **1(d) bottleneck > 0 and v(f') > v(f), capacity condition (5); 6(b) Ford-Fulkerson numerical, 6 nodes, 9 edges (8)** | 13 | **none** |
-
-Observations:
-- Every unit is tested, and every unit except Unit 2 has a numerical worth 7-8 marks.
-- Section B pairs topics, and you have to answer both parts: Q2 = KMP + **Bellman-Ford**, Q6 = Randomized Select + **Ford-Fulkerson**. The two class-test topics sit in two different Section B questions. Both are also in Section A (1(b) is Kruskal/Union-Find, which is the same unit as Bellman-Ford; 1(d) is flow theory).
-- Proofs follow Kleinberg-Tardos closely: 1(d) is KT (7.1) "bottleneck / augment gives a feasible flow with larger value". 4(b) is KT 4.6, the array Union-Find. 6(a)'s "helpful partition ... probability at least ½" is the KT 13.5 central-splitter argument. 5(b) and 7(a) are Goodrich-Tamassia-Mount. 1(e) and 1(f) are Drozdek (quadratic probing formula; vh-trees as the binary form of 2-4 trees).
-
-### Focus for the class test: Bellman-Ford (KT 6.8) and Network Flow / Ford-Fulkerson (KT 7.1)
-
-#### Every past question on Bellman-Ford
-
-Only one question names Bellman-Ford, in the 2025 AADS paper:
-
-**2025 AADS, Q2(b) (8 marks: 5 + 3)**
-> Consider the following weighted directed graph with 4 nodes (A, B, C, D) with the following edges and weights :
-> A → B (weight 3)
-> A → C (weight -2)
-> B → D (weight 2)
-> C → B (weight -1)
-> D → A (weight 1)
->
-> Use the Bellman-Ford algorithm to find the shortest path from vertex A to D.
->
-> Can we find the shortest path in a graph, if it contains a negative cycle? Support your answer with proper arguments. **(5+3)**
-
-Edge list: A→B (weight 3), A→C (weight -2), B→D (weight 2), C→B (weight -1), D→A (weight 1). It is a directed graph with 4 vertices and 5 edges. Both cycles go through D→A: A→B→D→A has weight 6 and A→C→B→D→A has weight 0, so there is no negative cycle.
-
-Related "why not Dijkstra/BFS" theory from DAA, which is the usual motivation for Bellman-Ford:
-- 2017 Q6(b) (4): Dijkstra with negative edge weights; justify or give an example.
-- 2024 (2944) Q1(i) (4): Does Dijkstra work with negative edge weights? Justify.
-- 2017 Q1(j) (3), 2022 Q1(f) (3): BFS for shortest path in a weighted graph with arbitrary edge weights (2022 asks for a graph with at least 5 vertices and 7 edges).
-- 2023 Q7(a) (6): BFS vs Dijkstra interchangeability.
-- 2018 Q6(a) (4), 2021 Q2 (second part): does the shortest path survive squaring all edge costs?
-- Shortest-path numericals that can be used for Bellman-Ford practice: 2021 Q2 (A→B 8, A→X 3, X→B 2, B→C 2, X→C 9, X→Y 4, C→Y 3, C→Z 6, Y→Z 7) and 2022 Q8(a) (s→a 1, s→b 5, a→b 2, a→c 2, a→d 1, b→d 2, c→d 3, c→e 1, d→e 2).
-
-#### Every past question on Network Flow / Ford-Fulkerson
-
-Two questions, both in the 2025 AADS paper. There are none in any DAA paper.
-
-**2025 AADS, Q1(d) (5 marks: 2 + 3), compulsory**
-> Given a residual graph, G with a flow, f and v(f) be the value of flow. The function bottleneck(p,f) for an augmenting path P is the minimum residual capacity with respect to the flow f. Argue that the bottleneck(P,f) always greater than zero.
->
-> If the v(f') is equal to the v(f) + bottleneck(P,f).
->
-> Prove that v(f') is greater than v(f) and the capacity condition holds for f'. **(2+3)**
-
-(This is KT 7.1: the augment(f, P) procedure, (7.1) f' is a flow in G, and (7.3) v(f') = v(f) + bottleneck(P, f) > v(f).)
-
-**2025 AADS, Q6(b) (8 marks)**
-> Consider the following directed graph, G with A, B, C, D, S, T as the nodes representing a flow network :
-> S → A (capacity 10)
-> S → C (capacity 10)
-> A → B (capacity 4)
-> A → C (capacity 2)
-> A → D (capacity 8)
-> B → T (capacity 10)
-> C → D (capacity 9)
-> D → B (capacity 6)
-> D → T (capacity 10)
->
-> Apply the Ford-Fulkerson algorithm to find the maximum flow from source S to sink T. How does the Ford Fulkerson algorithm ensure that the flow is maximized? **(8)**
-
-Edge list: S→A (capacity 10), S→C (capacity 10), A→B (capacity 4), A→C (capacity 2), A→D (capacity 8), B→T (capacity 10), C→D (capacity 9), D→B (capacity 6), D→T (capacity 10). It has 6 vertices and 9 directed edges.
-
-#### What the past papers suggest for a test on these two topics
-
-- **Bellman-Ford:** expect a small directed graph (4-6 nodes) with a few negative edges. You run |V|-1 rounds of relaxation and show the distance table after each round, then answer a theory question on negative cycles: why shortest paths are undefined, and how the extra n-th iteration detects them. Dijkstra-fails-on-negative-edges counterexamples have been asked 2-3 times in DAA. Have one ready.
-- **Ford-Fulkerson:** expect (1) a numerical on a 6-node network: list each augmenting path and its bottleneck, draw the residual graph after each augmentation, and give the final flow value, and ideally the min cut that certifies it. Also expect (2) the KT 7.1 proofs: bottleneck > 0, f' satisfies the capacity and conservation conditions, v(f') = v(f) + bottleneck. "How does FF ensure the flow is maximized" means stopping when no s-t path is left in the residual graph, plus max-flow = min-cut (KT 7.2).
+Built 2026-12-04 with `sem 5/tracker/render_banks.py` from the clghub PYQ dataset (dudelhi.com scans) for 2024 and Ramanujan College library's website for 2025, checked against the scans.

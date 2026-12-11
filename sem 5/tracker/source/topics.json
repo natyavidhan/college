@@ -1,0 +1,444 @@
+{
+ "AADS": {
+  "name": "Algorithms and Advanced Data Structures (DSC-13, UPC 2342013501)",
+  "units": {
+   "U1": "Unit 1 · Advanced Analysis of Algorithms (amortized analysis) and Intractability",
+   "U2": "Unit 2 · String Matching, Tries and Network Flows",
+   "U3": "Unit 3 · More on Trees (B-trees, 2-4 trees) and More on Graphs (Bellman-Ford, Union-Find, Kruskal)",
+   "U4": "Unit 4 · Randomization: Randomized Quicksort, Randomized Select, Skip Lists"
+  },
+  "topics": [
+   [
+    "aads.u1.amortized",
+    "U1",
+    "Amortized analysis: aggregate and accounting methods (CLRS 16.1-16.2)"
+   ],
+   [
+    "aads.u1.reductions",
+    "U1",
+    "Polynomial-time reductions: Independent Set, Vertex Cover, Set Cover, Set Packing (KT 8.1)"
+   ],
+   [
+    "aads.u1.np",
+    "U1",
+    "P, NP and NP-completeness: efficient certification, definition of NP-complete (KT 8.3, 8.4 up to 8.12)"
+   ],
+   [
+    "aads.u2.naive",
+    "U2",
+    "Brute-force string matching (GTM 12.3.1)"
+   ],
+   [
+    "aads.u2.kmp",
+    "U2",
+    "KMP algorithm and failure function (GTM 12.3.3)"
+   ],
+   [
+    "aads.u2.trie",
+    "U2",
+    "Standard and compressed tries (GTM 12.5.1-12.5.2)"
+   ],
+   [
+    "aads.u2.suffix",
+    "U2",
+    "Suffix tries (GTM 12.5.3)"
+   ],
+   [
+    "aads.u2.search",
+    "U2",
+    "Search engines, inverted files (GTM 12.5.4)"
+   ],
+   [
+    "aads.u2.flow",
+    "U2",
+    "Network flows: Ford-Fulkerson, residual graphs, augmenting paths (KT 7.1)"
+   ],
+   [
+    "aads.u3.btree",
+    "U3",
+    "B-trees: order, search, insertion, deletion, height (Drozdek 7.1.1)"
+   ],
+   [
+    "aads.u3.24tree",
+    "U3",
+    "2-4 trees and their red-black / vh-tree form: properties, height vs number of nodes (Drozdek 7.1.8, no insertion or deletion)"
+   ],
+   [
+    "aads.u3.bellman",
+    "U3",
+    "Bellman-Ford; shortest paths with negative edge weights (KT 6.8)"
+   ],
+   [
+    "aads.u3.unionfind",
+    "U3",
+    "Union-Find data structure (KT 4.6)"
+   ],
+   [
+    "aads.u3.kruskal",
+    "U3",
+    "Kruskal's algorithm and minimum spanning trees (KT 4.6)"
+   ],
+   [
+    "aads.u4.rquick",
+    "U4",
+    "Randomized quicksort, pivot choice (CLRS 7.3)"
+   ],
+   [
+    "aads.u4.rselect",
+    "U4",
+    "Randomized select: i-th smallest in expected linear time (CLRS 9.2)"
+   ],
+   [
+    "aads.u4.skiplist",
+    "U4",
+    "Skip lists: search, insertion, removal (GTM 9.4, 9.4.1)"
+   ]
+  ]
+ },
+ "SE": {
+  "name": "Software Engineering (DSC-15, UPC 2342013503)",
+  "units": {
+   "U1": "Unit 1 · Introduction and Process Models: layered approach, process framework, umbrella activities, waterfall, incremental, evolutionary (prototyping, spiral), agile, Scrum",
+   "U2": "Unit 2 · Requirements Analysis and Specification: use cases, SRS, flow-oriented model, data flow model",
+   "U3": "Unit 3 · Design Modeling: requirements to design, design process, abstraction, modularity, functional independence, structure charts",
+   "U4": "Unit 4 · Metrics and Estimation: function-based metrics, measurement, quality metrics, FP-based estimation, scheduling (timeline charts, tracking)",
+   "U5": "Unit 5 · Quality Control and Risk Management: QC and QA, process assessment and improvement, risks, identification, projection, RMMM",
+   "U6": "Unit 6 · Software Testing: strategy, unit, integration, validation, system testing, black-box, white-box, basis path testing"
+  },
+  "topics": [
+   [
+    "se.u1.intro",
+    "U1",
+    "Software engineering, layered approach, software characteristics and myths"
+   ],
+   [
+    "se.u1.process",
+    "U1",
+    "Process framework, framework and umbrella activities"
+   ],
+   [
+    "se.u1.waterfall",
+    "U1",
+    "Waterfall model (and V-model)"
+   ],
+   [
+    "se.u1.incremental",
+    "U1",
+    "Incremental model (and RAD)"
+   ],
+   [
+    "se.u1.evolutionary",
+    "U1",
+    "Evolutionary models: prototyping, spiral"
+   ],
+   [
+    "se.u1.agile",
+    "U1",
+    "Agile, Scrum, XP"
+   ],
+   [
+    "se.u1.choose",
+    "U1",
+    "Choosing / comparing process models for a scenario"
+   ],
+   [
+    "se.u2.reqeng",
+    "U2",
+    "Requirements engineering: process, elicitation, functional vs non-functional"
+   ],
+   [
+    "se.u2.usecase",
+    "U2",
+    "Use cases and use-case diagrams"
+   ],
+   [
+    "se.u2.srs",
+    "U2",
+    "SRS document: characteristics and structure"
+   ],
+   [
+    "se.u2.dfd",
+    "U2",
+    "DFDs, flow-oriented modelling, data dictionary"
+   ],
+   [
+    "se.u2.datamodel",
+    "U2",
+    "Other analysis models: ER / data modelling, class-based, behavioural"
+   ],
+   [
+    "se.u3.concepts",
+    "U3",
+    "Design process and concepts: abstraction, modularity, information hiding, refinement"
+   ],
+   [
+    "se.u3.cohesion",
+    "U3",
+    "Functional independence: cohesion and coupling"
+   ],
+   [
+    "se.u3.structurechart",
+    "U3",
+    "Structure charts, transform / transaction mapping"
+   ],
+   [
+    "se.u3.archdesign",
+    "U3",
+    "Requirements to design, architectural design, design quality"
+   ],
+   [
+    "se.u4.fp",
+    "U4",
+    "Function points: computing FP"
+   ],
+   [
+    "se.u4.metrics",
+    "U4",
+    "Software measurement and metrics (LOC, quality metrics, DRE)"
+   ],
+   [
+    "se.u4.estimation",
+    "U4",
+    "Project estimation: FP/LOC-based effort and cost (COCOMO is outside syllabus)"
+   ],
+   [
+    "se.u4.schedule",
+    "U4",
+    "Project scheduling: timeline / Gantt charts, PERT/CPM, tracking, earned value"
+   ],
+   [
+    "se.u5.quality",
+    "U5",
+    "Quality concepts, QC vs QA, SQA, reviews"
+   ],
+   [
+    "se.u5.process",
+    "U5",
+    "Process assessment and improvement: CMMI, ISO 9001"
+   ],
+   [
+    "se.u5.risk",
+    "U5",
+    "Risk management: types, identification, projection, risk table, RMMM"
+   ],
+   [
+    "se.u6.strategy",
+    "U6",
+    "Strategic approach to testing, verification vs validation, testing principles"
+   ],
+   [
+    "se.u6.levels",
+    "U6",
+    "Unit, integration, regression/smoke, validation (alpha/beta), system testing"
+   ],
+   [
+    "se.u6.blackbox",
+    "U6",
+    "Black-box testing: equivalence partitioning, boundary value analysis"
+   ],
+   [
+    "se.u6.whitebox",
+    "U6",
+    "White-box and basis path testing: flow graph, cyclomatic complexity, independent paths"
+   ],
+   [
+    "se.u6.debug",
+    "U6",
+    "Debugging"
+   ]
+  ]
+ },
+ "ML": {
+  "name": "Machine Learning (DSC-17 in UGCF; the paper Natya sits in Semester V)",
+  "units": {
+   "U1": "Unit 1 · Introduction: definitions, key elements, supervised and unsupervised learning, reinforcement learning, applications",
+   "U2": "Unit 2 · Preprocessing: feature scaling, feature selection, dimensionality reduction (PCA)",
+   "U3": "Unit 3 · Regression: linear regression (one / multiple variables), gradient descent, over-fitting, regularization, evaluation metrics",
+   "U4": "Unit 4 · Classification: decision trees, Naive Bayes, logistic regression, k-NN, perceptron, MLP, back-propagation, SVM, evaluation metrics",
+   "U5": "Unit 5 · Clustering: approaches, distance metrics, k-means, hierarchical clustering"
+  },
+  "topics": [
+   [
+    "ml.u1.basics",
+    "U1",
+    "ML definitions, key elements, supervised vs unsupervised, reinforcement learning, applications"
+   ],
+   [
+    "ml.u2.scaling",
+    "U2",
+    "Feature scaling: normalization, standardization"
+   ],
+   [
+    "ml.u2.selection",
+    "U2",
+    "Feature selection methods"
+   ],
+   [
+    "ml.u2.pca",
+    "U2",
+    "Dimensionality reduction, PCA"
+   ],
+   [
+    "ml.u3.linreg",
+    "U3",
+    "Linear regression and least squares (one / multiple variables)"
+   ],
+   [
+    "ml.u3.poly",
+    "U3",
+    "Polynomial regression"
+   ],
+   [
+    "ml.u3.gd",
+    "U3",
+    "Gradient descent"
+   ],
+   [
+    "ml.u3.overfit",
+    "U3",
+    "Over-fitting, bias-variance, regularization (ridge / lasso)"
+   ],
+   [
+    "ml.u3.metrics",
+    "U3",
+    "Regression evaluation metrics (MSE, RMSE, MAE, R²)"
+   ],
+   [
+    "ml.u4.dtree",
+    "U4",
+    "Decision trees: entropy, information gain, Gini"
+   ],
+   [
+    "ml.u4.nb",
+    "U4",
+    "Naive Bayes classifier"
+   ],
+   [
+    "ml.u4.logreg",
+    "U4",
+    "Logistic regression"
+   ],
+   [
+    "ml.u4.knn",
+    "U4",
+    "k-nearest neighbour classifier"
+   ],
+   [
+    "ml.u4.perceptron",
+    "U4",
+    "Perceptron (single layer), logic gates, weight update"
+   ],
+   [
+    "ml.u4.nn",
+    "U4",
+    "Multilayer perceptron, neural networks, activation functions, back-propagation"
+   ],
+   [
+    "ml.u4.svm",
+    "U4",
+    "Support Vector Machine"
+   ],
+   [
+    "ml.u4.metrics",
+    "U4",
+    "Classification metrics: confusion matrix, accuracy, precision, recall, F1, ROC/AUC"
+   ],
+   [
+    "ml.u5.approaches",
+    "U5",
+    "Clustering approaches"
+   ],
+   [
+    "ml.u5.distance",
+    "U5",
+    "Distance metrics"
+   ],
+   [
+    "ml.u5.kmeans",
+    "U5",
+    "K-means clustering"
+   ],
+   [
+    "ml.u5.hier",
+    "U5",
+    "Hierarchical clustering"
+   ]
+  ]
+ },
+ "DP": {
+  "name": "Data Privacy (DSE, UPC 2343010010)",
+  "units": {
+   "U1": "Unit 1 · Introduction to Data Privacy and Privacy Regulations: notion, history, types of sensitive data, privacy laws",
+   "U2": "Unit 2 · Data Privacy Attacks, Cryptography and Data Protection: attacks / breaches, impact, cryptography, symmetric and asymmetric encryption, hashing, digital signatures",
+   "U3": "Unit 3 · Data Collection, Use and Reuse: harms, data anonymization, techniques, challenges",
+   "U4": "Unit 4 · Ethical Considerations: privacy and surveillance, ethics of data collection and use, bias and discrimination"
+  },
+  "topics": [
+   [
+    "dp.u1.notion",
+    "U1",
+    "Notion of data privacy, privacy vs security, historical context"
+   ],
+   [
+    "dp.u1.sensitive",
+    "U1",
+    "Types of sensitive data: PII, quasi-identifiers, sensitive attributes"
+   ],
+   [
+    "dp.u1.stakeholders",
+    "U1",
+    "Stakeholders, data principals / fiduciaries / processors"
+   ],
+   [
+    "dp.u1.laws",
+    "U1",
+    "Privacy laws and regulations: GDPR, DPDP Act 2023, others"
+   ],
+   [
+    "dp.u2.cia",
+    "U2",
+    "Security goals: CIA triad, authenticity, accountability"
+   ],
+   [
+    "dp.u2.attacks",
+    "U2",
+    "Types of attacks and data breaches, impact of breaches"
+   ],
+   [
+    "dp.u2.crypto",
+    "U2",
+    "Cryptography: symmetric and asymmetric encryption, ciphers"
+   ],
+   [
+    "dp.u2.hashsig",
+    "U2",
+    "Hashing and digital signatures"
+   ],
+   [
+    "dp.u3.harms",
+    "U3",
+    "Harms of data collection, use and reuse"
+   ],
+   [
+    "dp.u3.anon",
+    "U3",
+    "Data anonymization: techniques and challenges"
+   ],
+   [
+    "dp.u4.surveillance",
+    "U4",
+    "Privacy and surveillance"
+   ],
+   [
+    "dp.u4.ethics",
+    "U4",
+    "Ethics of data collection and use"
+   ],
+   [
+    "dp.u4.bias",
+    "U4",
+    "Bias and discrimination in data analysis"
+   ]
+  ]
+ }
+}

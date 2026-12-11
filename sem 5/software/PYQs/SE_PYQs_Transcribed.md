@@ -238,7 +238,7 @@ Design the Boundary Value test cases.
 
 **1(iii)** Describe any three software characteristics. **[3 marks]**
 
-*Unit 1 · Software engineering, layered approach, software characteristics and myths · explain*
+*Unit 1 · Software engineering, layered approach, software characteristics and myths (related) · explain*
 
 **1(iv)** What is the difference between verification and validation? **[3 marks]**
 
@@ -258,7 +258,7 @@ Design the Boundary Value test cases.
 
 **1(viii)** Illustrate various phases of the Rapid Application Development (RAD) Model using a diagram. **[3 marks]**
 
-*Unit 1 · Incremental model (and RAD) · diagram*
+*Unit 1 · Incremental model (and RAD) (related) · diagram*
 
 **1(ix)** Discuss the disadvantages of counting Lines of Code(LOC) for size estimation. **[3 marks]**
 
@@ -319,7 +319,7 @@ Assuming all complexity values as average and the complexity adjustment value is
 
 **5(a)** Define Software Reliability? Discuss the three product quality factors introduced by McCall's Software Quality Model. **[8 marks]**
 
-*Unit 5 · Quality concepts, QC vs QA, SQA, reviews · explain*
+*Unit 5 · Quality concepts, QC vs QA, SQA, reviews (related) · explain*
 
 **5(b)** What is a Gantt chart? How does a Gantt chart help in scheduling and monitoring the progress of a software development project. Illustrate with an example? **[7 marks]**
 
@@ -439,7 +439,7 @@ Design the Boundary Value Test cases for the program.
 
 **1(x)** Describe any four of the ISO 9126 Quality Factors. **[4 marks]**
 
-*Unit 5 · Quality concepts, QC vs QA, SQA, reviews · explain*
+*Unit 5 · Quality concepts, QC vs QA, SQA, reviews (related) · explain*
 
 **1(xi)** Define Software Integrity. What will be the integrity of a software if the probability of threat is 0.30 and probability of security is 0.95? **[2+2 marks]**
 
@@ -864,7 +864,7 @@ The graph is printed at the top of PDF page 3, after the question text.
 
 **[4 marks]**
 
-*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) · explain*
+*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) (related) · explain*
 
 **6(a)** Compute the **Function Point value** for a project with the following information domain characteristics :
 
@@ -917,7 +917,7 @@ Design the boundary value test cases for the above program.
 
 **8(b)** Explain any FOUR key quality attributes as identified by ISO 9126 standards. **[4 marks]**
 
-*Unit 5 · Quality concepts, QC vs QA, SQA, reviews · explain*
+*Unit 5 · Quality concepts, QC vs QA, SQA, reviews (related) · explain*
 
 ---
 
@@ -1098,7 +1098,7 @@ Identify the type of cohesion involved in each of the following cases with suita
 
 **1(vii)** Explain with the help of a diagram failure curves for software. **[3 marks]**
 
-*Unit 1 · Software engineering, layered approach, software characteristics and myths · diagram*
+*Unit 1 · Software engineering, layered approach, software characteristics and myths (related) · diagram*
 
 **1(viii)** At the conclusion of a project, it has been determined that 30 errors were found during the modeling activity and 12 errors were found during the construction activity. What is the Defect Removal Efficiency for this activity? **[2 marks]**
 
@@ -1122,7 +1122,7 @@ Identify the type of cohesion involved in each of the following cases with suita
 
 **1(xiii)** What are the two approaches used for designing hierarchy of components when we are designing a software? **[2 marks]**
 
-*Unit 3 · Design process and concepts: abstraction, modularity, information hiding, refinement · explain*
+*Unit 3 · Design process and concepts: abstraction, modularity, information hiding, refinement (related) · explain*
 
 ### Section B
 
@@ -1136,7 +1136,7 @@ Identify the type of cohesion involved in each of the following cases with suita
 
 **3(a)** What are software reviews? Explain Defect Amplification Model when no reviews are conducted. **[5 marks]**
 
-*Unit 5 · Quality concepts, QC vs QA, SQA, reviews · explain*
+*Unit 5 · Quality concepts, QC vs QA, SQA, reviews (related) · explain*
 
 **3(b)** Differentiate between white box and black box testing methods. **[5 marks]**
 
@@ -1263,7 +1263,7 @@ End
 
 **1(e)** What are the advantages of Technical Reviews? **[2 marks]**
 
-*Unit 5 · Quality concepts, QC vs QA, SQA, reviews · explain*
+*Unit 5 · Quality concepts, QC vs QA, SQA, reviews (related) · explain*
 
 **1(f)** When do umbrella activities occur? List any *three* of them. **[3 marks]**
 
@@ -1279,7 +1279,7 @@ End
 
 **1(i)** Differentiate between top-down and bottom-up approaches in the case of software design. **[2 marks]**
 
-*Unit 3 · Design process and concepts: abstraction, modularity, information hiding, refinement · compare / differentiate*
+*Unit 3 · Design process and concepts: abstraction, modularity, information hiding, refinement (related) · compare / differentiate*
 
 **1(j)** A system has 5 external inputs, 8 external outputs, 3 external queries, manages 5 internal logical files, and interfaces with 3 different legacy systems (3 EIFs). All of these data are of high complexity (6, 7, 6, 15, 10) and the overall system is relatively simple. Compute Function Point for the system. **[3 marks]**
 
@@ -1291,7 +1291,7 @@ End
 
 **1(l)** Explain with the help of a diagram failure curves for software. **[3 marks]**
 
-*Unit 1 · Software engineering, layered approach, software characteristics and myths · diagram*
+*Unit 1 · Software engineering, layered approach, software characteristics and myths (related) · diagram*
 
 **1(m)** What is Smoke testing? **[2 marks]**
 
@@ -1400,7 +1400,7 @@ Some arrowheads are faint in the scan; the directions are those of the original 
 
 **7(c)** Defect amplification model.
 
-*Unit 5 · Quality concepts, QC vs QA, SQA, reviews · short note · Q7 carries 10 marks for any two of the three notes (presumably 5 each); not marked per note.*
+*Unit 5 · Quality concepts, QC vs QA, SQA, reviews (related) · short note · Q7 carries 10 marks for any two of the three notes (presumably 5 each); not marked per note.*
 
 ---
 
@@ -1433,7 +1433,7 @@ Some arrowheads are faint in the scan; the directions are those of the original 
 
 **1(i)** List any two characteristics of Software. **[2 marks]**
 
-*Unit 1 · Software engineering, layered approach, software characteristics and myths · explain*
+*Unit 1 · Software engineering, layered approach, software characteristics and myths (related) · explain*
 
 **1(ii)** State three steps for risk projection in software development ? **[3 marks]**
 
@@ -1477,7 +1477,7 @@ Some arrowheads are faint in the scan; the directions are those of the original 
 
 **1(xii)** Differentiate between private and public metrics. **[3 marks]**
 
-*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) · compare / differentiate*
+*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) (related) · compare / differentiate*
 
 ### Section B
 
@@ -1518,7 +1518,7 @@ Some arrowheads are faint in the scan; the directions are those of the original 
 
 **3(b)** Explain with an example, how defect amplification and removal model reduces the cost for defect removal. **[4 marks]**
 
-*Unit 5 · Quality concepts, QC vs QA, SQA, reviews · explain*
+*Unit 5 · Quality concepts, QC vs QA, SQA, reviews (related) · explain*
 
 **4(a)** Draw a Context level and level 1 data flow diagram for a distance education university. The enrolment process is as follows :
 
@@ -1621,11 +1621,11 @@ else if (num2 > num3)
 
 **1(i)** Software doesn't wear out but it does deteriorate. Justify the statement with the help of failure curve for software. **[3 marks]**
 
-*Unit 1 · Software engineering, layered approach, software characteristics and myths · justify / comment*
+*Unit 1 · Software engineering, layered approach, software characteristics and myths (related) · justify / comment*
 
 **1(ii)** Comment on the statement "Software is both a product and a vehicle that delivers a product." **[3 marks]**
 
-*Unit 1 · Software engineering, layered approach, software characteristics and myths · justify / comment*
+*Unit 1 · Software engineering, layered approach, software characteristics and myths (related) · justify / comment*
 
 **1(iii)** Give the problems that are sometimes encountered when the Waterfall Model is applied. **[3 marks]**
 
@@ -1657,7 +1657,7 @@ else if (num2 > num3)
 
 **1(x)** What is the difference between private and public uses for software metrics? **[3 marks]**
 
-*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) · compare / differentiate*
+*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) (related) · compare / differentiate*
 
 **1(xi)** Differentiate between a measure and a metric. **[2 marks]**
 
@@ -1831,7 +1831,7 @@ Assume the measurement parameters equally divided among low, average and high co
 
 **1(x)** What do you understand by Project Metrics? List any two advantages of Project Metrics. **[3 marks]**
 
-*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) · explain*
+*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) (related) · explain*
 
 **1(xi)** What are umbrella activities? List any two umbrella activities. **[3 marks]**
 
@@ -1893,7 +1893,7 @@ End
 
 **6(a)** Illustrate and explain the determinants for Software Quality and Organizational Performance. **[4 marks]**
 
-*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) · diagram*
+*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) (related) · diagram*
 
 **6(b)** Use the COCOMO II model to estimate the effort required to build software that produces 12 screens and 10 reports, and will require approximately 80 software components. Assume average complexity (screen-2, reports-5) and average developer/environment maturity as 13. Use the application composition model with object points. **[6 marks]**
 
@@ -2085,7 +2085,7 @@ Assume the measurement parameters equally divided among low, average and high co
 
 **7(i)** Error vs Defect **[10 marks]**
 
-*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) · compare / differentiate · Q7 carries 10 marks in total for any four of the five parts; marks per part are not printed (2.5 each if equal).*
+*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) (related) · compare / differentiate · Q7 carries 10 marks in total for any four of the five parts; marks per part are not printed (2.5 each if equal).*
 
 **7(ii)** Analysis and Design model **[10 marks]**
 
@@ -2164,7 +2164,7 @@ Assume the measurement parameters equally divided among low, average and high co
 
 **1(viii)** Differentiate between private and public metrics. **[3 marks]**
 
-*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) · compare / differentiate*
+*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) (related) · compare / differentiate*
 
 **1(ix)** Explain any three components of an SRS ? **[3 marks]**
 
@@ -2252,7 +2252,7 @@ Assume the measurement parameters equally divided among low, average and high co
 
 **5(b)** Explain the cost impact of the software defects using Defect Amplification model. **[4 marks]**
 
-*Unit 5 · Quality concepts, QC vs QA, SQA, reviews · explain*
+*Unit 5 · Quality concepts, QC vs QA, SQA, reviews (related) · explain*
 
 **Q6.** Differentiate between the following :
 
@@ -2355,7 +2355,7 @@ Assume the measurement parameters equally divided among low, average and high co
 
 **1(xii)** Differentiate between Private and Public process metrics. **[3 marks]**
 
-*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) · compare / differentiate*
+*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) (related) · compare / differentiate*
 
 ### Section B
 
@@ -2478,7 +2478,7 @@ Void F1()
 
 **1(c)** How the Fish-Bone Diagram helps in diagnosis of defects ? **[3 marks]**
 
-*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) · explain*
+*Unit 4 · Software measurement and metrics (LOC, quality metrics, DRE) (related) · explain*
 
 **1(d)** What does the Capability Maturity Model (CMM) determine ? Explain the five process maturity levels defined by Software Engineering Institute ? **[4 marks]**
 
@@ -2486,7 +2486,7 @@ Void F1()
 
 **1(e)** What is a State Transition Diagram (STD) ? Draw STD for photocopier software. **[4 marks]**
 
-*Unit 2 · Other analysis models: ER / data modelling, class-based, behavioural · construct / design*
+*Unit 2 · Other analysis models: ER / data modelling, class-based, behavioural (related) · construct / design*
 
 **2(a)** What do you understand by Risk Exposure? Explain how it can be computed. **[3 marks]**
 
@@ -2498,7 +2498,7 @@ Void F1()
 
 **2(c)** How structural partitioning can help to make software more maintainable ? **[3 marks]**
 
-*Unit 3 · Design process and concepts: abstraction, modularity, information hiding, refinement · explain*
+*Unit 3 · Design process and concepts: abstraction, modularity, information hiding, refinement (related) · explain*
 
 **3(a)** What is Regression Testing? How it can be used for incremental Software development ? **[4 marks]**
 
@@ -2580,7 +2580,7 @@ void Binary (boolean found)
 
 **8(a)** Develop an Entity/Relationship diagram that describe the data objects/relationships and attributes. **[5×2=10 marks]**
 
-*Unit 2 · Other analysis models: ER / data modelling, class-based, behavioural · construct / design · Printed (5×2=10) for Q8: 5 marks for each part.*
+*Unit 2 · Other analysis models: ER / data modelling, class-based, behavioural (related) · construct / design · Printed (5×2=10) for Q8: 5 marks for each part.*
 
 **8(b)** Develop a Context Level Model for the system. **[5×2=10 marks]**
 
@@ -2606,4 +2606,4 @@ void Binary (boolean found)
 
 ---
 
-Built 2026-12-01 from the clghub PYQ dataset, checked against the scans.
+Built 2026-12-04 with `sem 5/tracker/render_banks.py` from the clghub PYQ dataset, checked against the scans.

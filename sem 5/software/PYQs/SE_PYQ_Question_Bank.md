@@ -240,18 +240,18 @@ Asked in **12 of 15** papers · 2025, 2024, 2022, 2019, 2018, 2017, 2016, 2015, 
 **🔁 Asked 4 times:** 2024 (Sr. 2998) Q1(i) · 2022 (Sr. 1370) Q1(vii) · 2019 (Sr. 2209) Q7(iii) · 2014 (Sr. 6088) Q2(a)
 
 **2024 · Sr. 2998 · Q1(i) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · justify / comment · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · justify / comment · [PDF p. 1](bsc-4-sem-software-engineering-2998-2024.pdf#page=1)*
 
 > “Software Engineering is layered technology”. Justify the statement.
 
 ↳ **2022 · Sr. 1370 · Q1(vii) · 5 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · justify / comment · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · justify / comment · [PDF p. 1](bsc-4-sem-software-engineering-1370-2022.pdf#page=1)*
 
 > "Software Engineering is a layered technology".  
 > Justify the given statement.
 
 ↳ **2019 · Sr. 2209 · Q7(iii) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total; within Q7 write any two of (i)-(iii) · short note · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total; within Q7 write any two of (i)-(iii) · short note · [PDF p. 3](bsc-4-sem-software-engineering-2209-2019.pdf#page=3)*
 
 > Write short notes on :- **(Any two)**
 >
@@ -260,21 +260,21 @@ Asked in **12 of 15** papers · 2025, 2024, 2022, 2019, 2018, 2017, 2016, 2015, 
 📝 Q7 carries (10) for any two of the three notes (presumably 5 each); not marked per note.
 
 ↳ **2014 · Sr. 6088 · Q2(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 2](bsc-4-sem-software-engineering-6088-2014.pdf#page=2)*
 
 > Software Engineering is a layered Technology. Explain it.
 
 **🔁 Asked 2 times:** 2019 (Sr. 2209) Q1(vii) · 2018 (Sr. 6513) Q1(l)
 
 **2019 · Sr. 2209 · Q1(vii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · diagram · related to the syllabus topic, not named in it · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · diagram · related to the syllabus topic, not named in it · [PDF p. 1](bsc-4-sem-software-engineering-2209-2019.pdf#page=1)*
 
 > Explain with the help of a diagram failure curves for software.
 
 📝 Software characteristics (software does not wear out); not named in the current syllabus. Same question in 2018 (Sr. No. 6513) Q1(l).
 
 ↳ **2018 · Sr. 6513 · Q1(l) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · diagram · related to the syllabus topic, not named in it · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · diagram · related to the syllabus topic, not named in it · [PDF p. 1](bsc-4-sem-software-engineering-6513-2018.pdf#page=1)*
 
 > *(same wording as 2019 · Sr. 2209 · Q1(vii))*
 
@@ -283,64 +283,64 @@ Asked in **12 of 15** papers · 2025, 2024, 2022, 2019, 2018, 2017, 2016, 2015, 
 **🔁 Asked 2 times:** 2017 (Sr. 2797) Q1(i) · 2012 (Sr. 6619) Q1(a)
 
 **2017 · Sr. 2797 · Q1(i) · 2 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · explain · related to the syllabus topic, not named in it · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · explain · related to the syllabus topic, not named in it · [PDF p. 1](bsc-4-sem-software-engineering-2797-2017.pdf#page=1)*
 
 > List any two characteristics of Software.
 
 📝 Software characteristics are not named in the current syllabus.
 
 ↳ **2012 · Sr. 6619 · Q1(a) · 2 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · [PDF p. 1](bsc-4-sem-software-engineering-6619-2012.pdf#page=1)*
 
 > List any two important characteristics of Software ?
 
 **🔁 Asked 2 times:** 2017 (Sr. 793) Q1(ii) · 2016 (Sr. 5720) Q1(i)
 
 **2017 · Sr. 793 · Q1(ii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · justify / comment · related to the syllabus topic, not named in it · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · justify / comment · related to the syllabus topic, not named in it · [PDF p. 1](bsc-4-sem-software-engineering-793-20177.pdf#page=1)*
 
 > Comment on the statement "Software is both a product and a vehicle that delivers a product."
 
 📝 The dual role of software (Pressman ch. 1) is not named in the current syllabus.
 
 ↳ **2016 · Sr. 5720 · Q1(i) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · justify / comment · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · justify / comment · [PDF p. 1](bsc-4-sem-software-engineering-5720-2016.pdf#page=1)*
 
 > "Software is both a product and a vehicle that delivers a product". Justify the statement
 
 **2025 · Sr. 4271 · Q1(iii) · 3 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · explain · related to the syllabus topic, not named in it · PDF p. 2*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · explain · related to the syllabus topic, not named in it · [PDF p. 2](ug-4-sem-software-engineering-4271-2025.pdf#page=2)*
 
 > Describe any three software characteristics.
 
 📝 Software characteristics are not named in the DSC-15 syllabus; background for Unit 1.
 
 **2017 · Sr. 793 · Q1(i) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · justify / comment · related to the syllabus topic, not named in it · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · justify / comment · related to the syllabus topic, not named in it · [PDF p. 1](bsc-4-sem-software-engineering-793-20177.pdf#page=1)*
 
 > Software doesn't wear out but it does deteriorate. Justify the statement with the help of failure curve for software.
 
 📝 Software characteristics / failure curves are not named in the current syllabus. Compare 2019 (Sr. No. 2209) Q1(vii) and 2018 (Sr. No. 6513) Q1(l).
 
 **2016 · Sr. 5720 · Q2(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 1](bsc-4-sem-software-engineering-5720-2016.pdf#page=1)*
 
 > “Software Engineering is a layered technology.” What are these layers and state the significance of each layer?
 
 **2015 · Sr. 853 · Q1(i) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-853-2015.pdf#page=1)*
 
 > Define Software Engineering. Why is it called Layered Technology ?
 
 **2015 · Sr. 2381 · Q1(i) · 3 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · justify / comment · PDF p. 1*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · justify / comment · [PDF p. 1](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=1)*
 
 > Comment on the statement “Software does not wear out. Justify your answer by explaining bathtub failure curve for software.
 
 📝 The closing quotation mark is missing in the print.
 
 **2014 · Sr. 6088 · Q1(i) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · justify / comment · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · justify / comment · [PDF p. 1](bsc-4-sem-software-engineering-6088-2014.pdf#page=1)*
 
 > ‘Software is developed or engineered but does not wear out’. Justify this statement.
 
@@ -351,64 +351,64 @@ Asked in **8 of 15** papers · 2025, 2024, 2023, 2018, 2017, 2016, 2015 · 48.5 
 **🔁 Asked 3 times:** 2025 (Sr. 1114) Q1(j) · 2016 (Sr. 5720) Q1(xi) · 2015 (Sr. 853) Q2(b)
 
 **2025 · Sr. 1114 · Q1(j) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · explain · [PDF p. 2](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=2)*
 
 > What are umbrella activities ? Describe any two umbrella activities.
 
 ↳ **2016 · Sr. 5720 · Q1(xi) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-5720-2016.pdf#page=1)*
 
 > What are umbrella activities? List any two umbrella activities.
 
 ↳ **2015 · Sr. 853 · Q2(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 2](bsc-4-sem-software-engineering-853-2015.pdf#page=2)*
 
 > What are umbrella activities ? List any four umbrella activities.
 
 **🔁 Asked 2 times:** 2024 (Sr. 2998) Q2(b) · 2016 (Sr. 5720) Q2(b)
 
 **2024 · Sr. 2998 · Q2(b) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 2](bsc-4-sem-software-engineering-2998-2024.pdf#page=2)*
 
 > Briefly explain the generic process framework activities.
 
 ↳ **2016 · Sr. 5720 · Q2(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 1](bsc-4-sem-software-engineering-5720-2016.pdf#page=1)*
 
 > List the generic process framework activities.
 
 **2025 · Sr. 1114 · Q2(a) · 7.5 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · diagram · PDF p. 3*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · diagram · [PDF p. 3](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=3)*
 
 > Discuss the various process flows with the help of suitable diagrams.
 
 **2024 · Sr. 2998 · Q1(v) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-2998-2024.pdf#page=1)*
 
 > Discuss any three Process flows for software development.
 
 **2023 · Sr. 4679 · Q1(i) · 4 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · justify / comment · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · justify / comment · [PDF p. 1](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=1)*
 
 > What are umbrella activities? Are they applied evenly across the software development life cycle? Justify your answer.
 
 **2018 · Sr. 6513 · Q1(f) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-6513-2018.pdf#page=1)*
 
 > When do umbrella activities occur? List any *three* of them.
 
 **2017 · Sr. 2797 · Q1(v) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · diagram · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · diagram · [PDF p. 1](bsc-4-sem-software-engineering-2797-2017.pdf#page=1)*
 
 > State three types of process flow with the help of a neat diagram.
 
 **2015 · Sr. 2381 · Q1(ii) · 3 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · PDF p. 1*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · [PDF p. 1](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=1)*
 
 > Explain any three umbrella activities used in Software development Process.
 
 **2015 · Sr. 2381 · Q2(b) · 5 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 2*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 2](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=2)*
 
 > What are various generic process framework activities that are applicable to vast majority of software projects ?
 
@@ -419,22 +419,22 @@ Asked in **4 of 15** papers · 2025, 2018, 2017, 2015 · 17 marks offered · 4 q
 **🔁 Asked 2 times:** 2018 (Sr. 6513) Q1(d) · 2015 (Sr. 2381) Q1(iv)
 
 **2018 · Sr. 6513 · Q1(d) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-6513-2018.pdf#page=1)*
 
 > State the advantages and disadvantages (three each) of Waterfall model.
 
 ↳ **2015 · Sr. 2381 · Q1(iv) · 3 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · PDF p. 1*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · [PDF p. 1](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=1)*
 
 > What are disadvantages of waterfall model ?
 
 **2025 · Sr. 4271 · Q2(a) · 8 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · diagram · PDF p. 3*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · diagram · [PDF p. 3](ug-4-sem-software-engineering-4271-2025.pdf#page=3)*
 
 > Draw the Waterfall Model of software development and describe its phases. Also, discuss any three problems with Waterfall Model.
 
 **2017 · Sr. 793 · Q1(iii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · explain · [PDF p. 2](bsc-4-sem-software-engineering-793-20177.pdf#page=2)*
 
 > Give the problems that are sometimes encountered when the Waterfall Model is applied.
 
@@ -443,29 +443,29 @@ Asked in **4 of 15** papers · 2025, 2018, 2017, 2015 · 17 marks offered · 4 q
 Asked in **5 of 15** papers · 2025, 2023, 2018, 2016 · 18 marks offered · 5 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 1114 · Q1(b) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · explain · [PDF p. 1](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=1)*
 
 > Discuss the advantages of the Incremental process model.
 
 **2025 · Sr. 4271 · Q1(viii) · 3 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · diagram · related to the syllabus topic, not named in it · PDF p. 3*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · diagram · related to the syllabus topic, not named in it · [PDF p. 3](ug-4-sem-software-engineering-4271-2025.pdf#page=3)*
 
 > Illustrate various phases of the Rapid Application Development (RAD) Model using a diagram.
 
 📝 RAD is not named in the DSC-15 syllabus (it is usually taught as a variant of the incremental model).
 
 **2023 · Sr. 4679 · Q1(iii) · 4 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=1)*
 
 > What are Incremental Process Models? Explain the use of incremental process model with the help of an example.
 
 **2018 · Sr. 6513 · Q3(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · diagram · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · diagram · [PDF p. 1](bsc-4-sem-software-engineering-6513-2018.pdf#page=1)*
 
 > Explain the Incremental Model of software development process with the help of a diagram. Also state its two advantages.
 
 **2016 · Sr. 5720 · Q1(ii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-5720-2016.pdf#page=1)*
 
 > What is Rapid Application Development (RAD) Process Model? Under what circumstances, it is recommended.
 
@@ -476,32 +476,32 @@ Asked in **9 of 15** papers · 2023, 2022, 2019, 2018, 2017, 2015, 2014 · 36 ma
 **🔁 Asked 2 times:** 2017 (Sr. 793) Q2(a) · 2015 (Sr. 2381) Q2(a)
 
 **2017 · Sr. 793 · Q2(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · diagram · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · diagram · [PDF p. 2](bsc-4-sem-software-engineering-793-20177.pdf#page=2)*
 
 > Explain Spiral Model with suitable diagram suggested by Boehm. What is the significance of Anchor Point Milestones?
 
 ↳ **2015 · Sr. 2381 · Q2(a) · 5 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · diagram · PDF p. 2*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · diagram · [PDF p. 2](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=2)*
 
 > Explain spiral model with suitable diagram suggested by Boehm. What is the significance of anchor point milestones ?
 
 **2023 · Sr. 4679 · Q3(a) · 7 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · diagram · PDF p. 2*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · diagram · [PDF p. 2](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=2)*
 
 > Explain the spiral model for software development with the help of diagram. How does “project risk” factor affect this model.
 
 **2022 · Sr. 1370 · Q1(i) · 3 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-1370-2022.pdf#page=1)*
 
 > What is a prototyping model? When is it most appropriate to use prototyping model?
 
 **2019 · Sr. 2209 · Q1(xi) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · explain · [PDF p. 2](bsc-4-sem-software-engineering-2209-2019.pdf#page=2)*
 
 > State the advantages & disadvantages (three each) of Spiral model.
 
 **2019 · Sr. 2209 · Q7(ii) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total; within Q7 write any two of (i)-(iii) · short note · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total; within Q7 write any two of (i)-(iii) · short note · [PDF p. 3](bsc-4-sem-software-engineering-2209-2019.pdf#page=3)*
 
 > Write short notes on :- **(Any two)**
 >
@@ -510,22 +510,22 @@ Asked in **9 of 15** papers · 2023, 2022, 2019, 2018, 2017, 2015, 2014 · 36 ma
 📝 Q7 carries (10) for any two of the three notes (presumably 5 each); not marked per note.
 
 **2018 · Sr. 6513 · Q1(a) · 2 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-6513-2018.pdf#page=1)*
 
 > Why is the Spiral Model more realistic for the development of large scale systems?
 
 **2017 · Sr. 2797 · Q6(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · [PDF p. 3](bsc-4-sem-software-engineering-2797-2017.pdf#page=3)*
 
 > Explain prototyping model ? Give one advantage and one disadvantage of using prototyping model for software development.
 
 **2015 · Sr. 853 · Q1(ii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-853-2015.pdf#page=1)*
 
 > What is Prototyping Process Model ? Under what circumstances, it is recommended.
 
 **2014 · Sr. 6088 · Q1(ii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-6088-2014.pdf#page=1)*
 
 > Explain how the spiral model combines the iterative nature of prototyping and systematic aspects of the waterfall model.
 
@@ -536,31 +536,31 @@ Asked in **6 of 15** papers · 2025, 2024, 2023, 2022, 2015 · 33.5 marks offere
 **🔁 Asked 2 times:** 2023 (Sr. 4679) Q1(iv) · 2015 (Sr. 2381) Q1(v)
 
 **2023 · Sr. 4679 · Q1(iv) · 3 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=1)*
 
 > Explain any three agility principles.
 
 ↳ **2015 · Sr. 2381 · Q1(v) · 3 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · PDF p. 1*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · [PDF p. 1](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=1)*
 
 > *(same wording as 2023 · Sr. 4679 · Q1(iv))*
 
 **🔁 Asked 2 times:** 2023 (Sr. 4679) Q3(b) · 2022 (Sr. 1370) Q1(iv)
 
 **2023 · Sr. 4679 · Q3(b) · 3 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · explain · [PDF p. 2](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=2)*
 
 > Give three basic assumptionsthat an agile process is expected to handle.
 
 📝 'assumptionsthat' is printed without the space.
 
 ↳ **2022 · Sr. 1370 · Q1(iv) · 3 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-1370-2022.pdf#page=1)*
 
 > State three basic assumptions which an agile process is expected to handle.
 
 **2025 · Sr. 1114 · Q7(b) · 7.5 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · short note · PDF p. 5*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · short note · [PDF p. 5](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=5)*
 
 > Briefly explain the following :
 >
@@ -571,17 +571,17 @@ Asked in **6 of 15** papers · 2025, 2024, 2023, 2022, 2015 · 33.5 marks offere
 📝 (ii) Use cases belongs to Unit 2 (se.u2.usecase).
 
 **2025 · Sr. 4271 · Q2(b) · 7 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · diagram · PDF p. 3*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · diagram · [PDF p. 3](ug-4-sem-software-engineering-4271-2025.pdf#page=3)*
 
 > Illustrate the Scrum process flow with a suitable diagram and describe any two activities.
 
 **2024 · Sr. 2998 · Q1(ix) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · explain · [PDF p. 2](bsc-4-sem-software-engineering-2998-2024.pdf#page=2)*
 
 > What is an Agile process? List any two agility principles.
 
 **2022 · Sr. 1370 · Q1(viii) · 4 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-1370-2022.pdf#page=1)*
 
 > Explain any two development activities defined by the process patterns used in Scrum.
 
@@ -590,14 +590,14 @@ Asked in **6 of 15** papers · 2025, 2024, 2023, 2022, 2015 · 33.5 marks offere
 Asked in **5 of 15** papers · 2024, 2021, 2019, 2014, 2012 · 12 marks offered (+1 part marked only as a group) · 5 question parts
 
 **2024 · Sr. 2998 · Q1(iii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · case study · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · case study · [PDF p. 1](bsc-4-sem-software-engineering-2998-2024.pdf#page=1)*
 
 > A Company is developing a mobile application having 3 modules named A, B and C. Due to the urgency of launching the application, the customer wants the C module to be delivered and deployed first and then other modules may be required in successive versions.
 >
 > Which process model would be appropriate for this application and why?
 
 **2021 · B.Sc. (H) CS Sem IV · Q1 · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · CBCS · UPC 32341402_OC · Attempt any 4 of 6 (open-book) · case study · PDF p. 1*
+*B.Sc. (H) CS Sem IV · CBCS · UPC 32341402_OC · Attempt any 4 of 6 (open-book) · case study · [PDF p. 1](bsc-4-sem-software-engineering-32341402-2021.pdf#page=1)*
 
 > Suppose that you need to develop a Software. The members in the team have an average experience on similar projects and the technology is relatively new. The requirements may change anytime and are complex and unclear. Also, the software releases are frequent. Which SDLC model will you prefer in this case? Support your answer with appropriate reasons. Explain all phases of the model chosen with suitable diagram.
 >
@@ -606,19 +606,19 @@ Asked in **5 of 15** papers · 2024, 2021, 2019, 2014, 2012 · 12 marks offered 
 📝 Equal marks: 75/4 = 18.75 per question (all questions carry equal marks); no marks printed.
 
 **2019 · Sr. 2209 · Q1(i) · 2 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · compare / differentiate · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · compare / differentiate · [PDF p. 1](bsc-4-sem-software-engineering-2209-2019.pdf#page=1)*
 
 > Which of the following Software Process Model is more effective? Give one reason. Incremental Model or Linear sequential Model.
 
 **2014 · Sr. 6088 · Q2(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · case study · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · case study · [PDF p. 2](bsc-4-sem-software-engineering-6088-2014.pdf#page=2)*
 
 > Consider a scenario for a Software Project A as follows - requirements are well understood, project scope is constrained but the market deadline for the entire project is tight.
 >
 > Identify the process model best suited for this scenario. Give reasons.
 
 **2012 · Sr. 6619 · Q1(b) · 2 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · compare / differentiate · PDF p. 1*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · compare / differentiate · [PDF p. 1](bsc-4-sem-software-engineering-6619-2012.pdf#page=1)*
 
 > Which of the Incremental/Linear sequential Software Process Model is more effective and Why ?
 
@@ -633,37 +633,37 @@ Asked in **8 of 15** papers · 2025, 2024, 2023, 2022, 2017, 2015, 2014 · 39 ma
 **🔁 Asked 2 times:** 2025 (Sr. 1114) Q1(e) · 2017 (Sr. 2797) Q1(viii)
 
 **2025 · Sr. 1114 · Q1(e) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · diagram · PDF p. 2*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · diagram · [PDF p. 2](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=2)*
 
 > Illustrate the requirement process with the help of a suitable diagram.
 
 ↳ **2017 · Sr. 2797 · Q1(viii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · diagram · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · diagram · [PDF p. 1](bsc-4-sem-software-engineering-2797-2017.pdf#page=1)*
 
 > Explain requirement process with the help of a diagram.
 
 **2025 · Sr. 4271 · Q1(i) · 3 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · explain · PDF p. 2*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · explain · [PDF p. 2](ug-4-sem-software-engineering-4271-2025.pdf#page=2)*
 
 > Describe the crucial process steps of requirements engineering in brief.
 
 **2024 · Sr. 2998 · Q1(ii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-2998-2024.pdf#page=1)*
 
 > What do you understand by known, unknown and undreamt requirements?
 
 **2024 · Sr. 2998 · Q2(a) · 6 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · diagram · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · diagram · [PDF p. 2](bsc-4-sem-software-engineering-2998-2024.pdf#page=2)*
 
 > Explain the crucial steps of requirement engineering using a diagram.
 
 **2023 · Sr. 4679 · Q1(v) · 4 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=1)*
 
 > What is the significance of functional and non-functional requirements? Explain with the help of suitable examples.
 
 **2022 · Sr. 1370 · Q2 · 10 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · definition · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · definition · [PDF p. 1](bsc-4-sem-software-engineering-1370-2022.pdf#page=1)*
 
 > Explain the following terms :
 >
@@ -676,12 +676,12 @@ Asked in **8 of 15** papers · 2025, 2024, 2023, 2022, 2017, 2015, 2014 · 39 ma
 📝 Known / unknown / undreamt requirements follow the classification in K.K. Aggarwal & Yogesh Singh's Software Engineering.
 
 **2015 · Sr. 853 · Q1(iv) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-853-2015.pdf#page=1)*
 
 > What is Requirement Process ? What is its work product ?
 
 **2014 · Sr. 6088 · Q4(b) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 3](bsc-4-sem-software-engineering-6088-2014.pdf#page=3)*
 
 > What is Software Requirement Analysis ? Explain the various steps involved in software requirement process.
 
@@ -690,7 +690,7 @@ Asked in **8 of 15** papers · 2025, 2024, 2023, 2022, 2017, 2015, 2014 · 39 ma
 Asked in **2 of 15** papers · 2024, 2022 · 6 marks offered (+1 part marked only as a group) · 2 question parts
 
 **2024 · Sr. 2998 · Q4(b) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · construct / design · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · construct / design · [PDF p. 3](bsc-4-sem-software-engineering-2998-2024.pdf#page=3)*
 
 > A restaurant provides food services to the customers and generates the receipt for payment. The functional requirements of the restaurant are listed below :
 >
@@ -705,7 +705,7 @@ Asked in **2 of 15** papers · 2024, 2022 · 6 marks offered (+1 part marked onl
 📝 (2+4+4) = 10 marks is printed once for the whole of Q4, after the scenario; the paper does not say how the marks split between (a) and (b). Most likely: context diagram 2 + level-1 DFD 4 for (a), use case diagram 4 for (b). Printed at the top of the next printed page (right half of PDF page 3).
 
 **2022 · Sr. 1370 · Q7(a) · 6 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · construct / design · PDF p. 3*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · construct / design · [PDF p. 3](bsc-4-sem-software-engineering-1370-2022.pdf#page=3)*
 
 > Draw a use case diagram for an online shopping portal "ESHOP". The functional requirements are as given below :
 >
@@ -721,7 +721,7 @@ Asked in **2 of 15** papers · 2024, 2022 · 6 marks offered (+1 part marked onl
 Asked in **13 of 15** papers · 2025, 2023, 2022, 2021, 2019, 2018, 2017, 2016, 2015, 2014 · 42 marks offered (+2 parts marked only as a group) · 14 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 1114 · Q1(a) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · explain · [PDF p. 1](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=1)*
 
 > Describe the following characteristics of Software Requirement Specification (SRS) document :
 >
@@ -732,24 +732,24 @@ Asked in **13 of 15** papers · 2025, 2023, 2022, 2021, 2019, 2018, 2017, 2016, 
 > (iii) Unambiguous.
 
 **2025 · Sr. 4271 · Q7(b) · 7 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 8*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 8](ug-4-sem-software-engineering-4271-2025.pdf#page=8)*
 
 > Discuss the characteristics of a good Software Requirements Specification (SRS).
 
 **2023 · Sr. 4679 · Q8(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · explain · [PDF p. 3](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=3)*
 
 > What is software requirement specification (SRS)? How is it used to bridge the communication gap between the developer and the customer?
 
 **2022 · Sr. 1370 · Q1(iii) · 4 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-1370-2022.pdf#page=1)*
 
 > What is an SRS? List any 3 characteristics of SRS.
 
 📝 Printed '(1-3)', evidently a misprint for (1+3) = 4; with 4 marks Section A totals 35.
 
 **2021 · B.Sc. (H) CS Sem IV · Q3(i) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · CBCS · UPC 32341402_OC · Attempt any 4 of 6 (open-book) · justify / comment · PDF p. 1*
+*B.Sc. (H) CS Sem IV · CBCS · UPC 32341402_OC · Attempt any 4 of 6 (open-book) · justify / comment · [PDF p. 1](bsc-4-sem-software-engineering-32341402-2021.pdf#page=1)*
 
 > Which of the following requirements in Software Requirement Specification (SRS) document are ambiguous? Justify your answer.
 >
@@ -762,7 +762,7 @@ Asked in **13 of 15** papers · 2025, 2023, 2022, 2021, 2019, 2018, 2017, 2016, 
 📝 Q3 as a whole carries 75/4 = 18.75 marks (all questions carry equal marks); its two unlabelled halves, 3(i) and 3(ii), are not marked separately. First unlabelled half of Q3; the label (i) is added here. The second half, 3(ii), is a COCOMO-II question and must be answered with it.
 
 **2019 · Sr. 2209 · Q1(iv) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-2209-2019.pdf#page=1)*
 
 > Explain the following characteristics of SRS :
 >
@@ -770,42 +770,42 @@ Asked in **13 of 15** papers · 2025, 2023, 2022, 2021, 2019, 2018, 2017, 2016, 
 > (b) Traceable
 
 **2018 · Sr. 6513 · Q1(b) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-6513-2018.pdf#page=1)*
 
 > State six characteristics of a good SRS.
 
 **2017 · Sr. 2797 · Q1(iv) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · justify / comment · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · justify / comment · [PDF p. 1](bsc-4-sem-software-engineering-2797-2017.pdf#page=1)*
 
 > "A high quality SRS reduces the development cost". Comment.
 
 **2017 · Sr. 793 · Q1(iv) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · explain · [PDF p. 2](bsc-4-sem-software-engineering-793-20177.pdf#page=2)*
 
 > What are the advantages of Software Requirement Specification (SRS)?
 
 **2016 · Sr. 5720 · Q1(iv) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-5720-2016.pdf#page=1)*
 
 > List the characteristics of a good SRS (Software Requirement Specification).
 
 **2015 · Sr. 853 · Q1(iii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · justify / comment · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · justify / comment · [PDF p. 1](bsc-4-sem-software-engineering-853-2015.pdf#page=1)*
 
 > “A high quality SRS (Software Requirement Specification) is a pre-requisite to a high quality software.” – Justify the statement.
 
 **2015 · Sr. 2381 · Q1(ix) · 3 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · PDF p. 2*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · [PDF p. 2](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=2)*
 
 > Explain any three components of an SRS ?
 
 **2014 · Sr. 6088 · Q1(iii) · 2 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · definition · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · definition · [PDF p. 1](bsc-4-sem-software-engineering-6088-2014.pdf#page=1)*
 
 > What is SRS (Software Requirement Specification) ?
 
 **2014 · Sr. 6088 · Q6(i) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · short note · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · short note · [PDF p. 4](bsc-4-sem-software-engineering-6088-2014.pdf#page=4)*
 
 > Write a short note on :
 >
@@ -818,7 +818,7 @@ Asked in **13 of 15** papers · 2025, 2023, 2022, 2021, 2019, 2018, 2017, 2016, 
 Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 2016, 2015, 2014, 2012 · 110.5 marks offered (+2 parts marked only as a group) · 15 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 1114 · Q2(b) · 7.5 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · construct / design · PDF p. 3*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · construct / design · [PDF p. 3](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=3)*
 
 > A Rental Agency needs to develop software for the following requirements :
 >
@@ -837,7 +837,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 > Create a Context diagram and level-1 DFD for the Rental Agency.
 
 **2025 · Sr. 4271 · Q3(b) · 7 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · construct / design · PDF p. 4*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · construct / design · [PDF p. 4](ug-4-sem-software-engineering-4271-2025.pdf#page=4)*
 
 > A store is in the business of selling paints and hardware items. A number of reputed companies supply items to the store.
 >
@@ -854,7 +854,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 Also asks for a use case diagram (se.u2.usecase). The scenario runs from page 4 onto page 5.
 
 **2024 · Sr. 2998 · Q4(a) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · construct / design · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · construct / design · [PDF p. 3](bsc-4-sem-software-engineering-2998-2024.pdf#page=3)*
 
 > A restaurant provides food services to the customers and generates the receipt for payment. The functional requirements of the restaurant are listed below :
 >
@@ -869,7 +869,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 (2+4+4) = 10 marks is printed once for the whole of Q4, after the scenario; the paper does not say how the marks split between (a) and (b). Most likely: context diagram 2 + level-1 DFD 4 for (a), use case diagram 4 for (b).
 
 **2023 · Sr. 4679 · Q4 · 10 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · construct / design · PDF p. 2*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · construct / design · [PDF p. 2](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=2)*
 
 > Assume that you are asked to build a software system that :
 >
@@ -894,7 +894,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 (3+4+3) is printed after the opening line; presumably 3 (context diagram) + 4 (level-1 DFD) + 3 (data dictionary).
 
 **2022 · Sr. 1370 · Q3 · 10 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · construct / design · PDF p. 2*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · construct / design · [PDF p. 2](bsc-4-sem-software-engineering-1370-2022.pdf#page=2)*
 
 > The given system computes the salary of the employees and generates the salary slip. Create context level and level 1 DFD (Data Flow Diagram) of the given system.
 >
@@ -919,7 +919,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 Same paycheck scenario as the 2017 old-scheme paper (Sr. No. 793) Q6, which asks only for a level 1 DFD and data dictionary.
 
 **2021 · B.Sc. (H) CS Sem IV · Q2 · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · CBCS · UPC 32341402_OC · Attempt any 4 of 6 (open-book) · construct / design · PDF p. 1*
+*B.Sc. (H) CS Sem IV · CBCS · UPC 32341402_OC · Attempt any 4 of 6 (open-book) · construct / design · [PDF p. 1](bsc-4-sem-software-engineering-32341402-2021.pdf#page=1)*
 
 > Create a data flow diagram (level 0 and level 1) of the problem statement given below:
 >
@@ -930,7 +930,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 Equal marks: 75/4 = 18.75 per question (all questions carry equal marks); no marks printed.
 
 **2019 · Sr. 2209 · Q4(a) · 8 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · construct / design · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · construct / design · [PDF p. 2](bsc-4-sem-software-engineering-2209-2019.pdf#page=2)*
 
 > A supermarket develops the following software to encourage regular customers. For this,
 >
@@ -945,14 +945,14 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 Item 5 reads 'reset on the day of every year' as printed; 'last day' (as in Rajib Mall's Supermarket Prize Scheme example) is presumably meant. The task sentence is printed in bold on the next printed page.
 
 **2018 · Sr. 6513 · Q4(a) · 6 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · construct / design · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · construct / design · [PDF p. 2](bsc-4-sem-software-engineering-6513-2018.pdf#page=2)*
 
 > Draw a Context level and level 1 Data Flow Diagram for Retail Clothing Store in a mall.
 
 📝 No further description of the system is given; the processes have to be assumed.
 
 **2017 · Sr. 2797 · Q4(a) · 7 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · construct / design · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · construct / design · [PDF p. 2](bsc-4-sem-software-engineering-2797-2017.pdf#page=2)*
 
 > Draw a Context level and level 1 data flow diagram for a distance education university. The enrolment process is as follows :
 >
@@ -962,7 +962,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 > - If the course is unavailable, the student is sent a rejection letter.
 
 **2017 · Sr. 793 · Q6 · 10 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · construct / design · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · construct / design · [PDF p. 4](bsc-4-sem-software-engineering-793-20177.pdf#page=4)*
 
 > Create a level 1 DFD (Data Flow Diagram) and its associated data dictionary of a system that generates paycheck considering the following requirements:
 >
@@ -983,14 +983,14 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 Same paycheck scenario as 2022 (Sr. No. 1370) Q3, which also asks for a context-level DFD. The requirement list is printed on the next page.
 
 **2016 · Sr. 5720 · Q3 · 10 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · construct / design · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · construct / design · [PDF p. 2](bsc-4-sem-software-engineering-5720-2016.pdf#page=2)*
 
 > Draw a context Data Flow Diagram (DFD) and Level 1 DFD for Payroll Software. Also, develop Data Dictionary for the same.
 
 📝 3+4+3 presumably for the context DFD, the Level 1 DFD and the data dictionary. A similar payroll/paycheck DFD is asked in 2015 B.Tech (2381) Q3.
 
 **2015 · Sr. 853 · Q3 · 10 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · construct / design · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · construct / design · [PDF p. 2](bsc-4-sem-software-engineering-853-2015.pdf#page=2)*
 
 > Assume that you have to build a software system that :
 >
@@ -1001,7 +1001,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 > Draw a context diagram and level 1 DFD of the above requirements of the system.
 
 **2015 · Sr. 2381 · Q3 · 10 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · construct / design · PDF p. 2*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · construct / design · [PDF p. 2](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=2)*
 
 > - The basic input is the weekly timesheet  
 > - The source for the input is a worker  
@@ -1022,14 +1022,14 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 In the paper the question sentence comes first and the requirements (given in stem) follow; they continue on page 3, where the marks are printed. 3+4+3 presumably for the context DFD, the level 1 DFD and the data dictionary. Similar to 2016 (5720) Q3 (payroll software).
 
 **2014 · Sr. 6088 · Q3 · 10 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · construct / design · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · construct / design · [PDF p. 2](bsc-4-sem-software-engineering-6088-2014.pdf#page=2)*
 
 > Assume that you have to build an online admission system for your college.
 >
 > Draw a context diagram and level 1 DFD of the system. Also develop data dictionary for the same.
 
 **2012 · Sr. 6619 · Q8(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · construct / design · PDF p. 5*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · construct / design · [PDF p. 5](bsc-4-sem-software-engineering-6619-2012.pdf#page=5)*
 
 > Assume that you are asked to build a Web Based Order Processing System for a Computer Store.
 >
@@ -1042,14 +1042,14 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 Asked in **1 of 15** papers · 2012 · 9 marks offered · 2 question parts
 
 **2012 · Sr. 6619 · Q1(e) · 4 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · construct / design · related to the syllabus topic, not named in it · PDF p. 2*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · construct / design · related to the syllabus topic, not named in it · [PDF p. 2](bsc-4-sem-software-engineering-6619-2012.pdf#page=2)*
 
 > What is a State Transition Diagram (STD) ? Draw STD for photocopier software.
 
 📝 Behavioural modelling (state transition diagrams) is not named in the current syllabus.
 
 **2012 · Sr. 6619 · Q8(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · construct / design · related to the syllabus topic, not named in it · PDF p. 5*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · construct / design · related to the syllabus topic, not named in it · [PDF p. 5](bsc-4-sem-software-engineering-6619-2012.pdf#page=5)*
 
 > Assume that you are asked to build a Web Based Order Processing System for a Computer Store.
 >
@@ -1066,63 +1066,63 @@ Asked in **8 of 15** papers · 2025, 2024, 2019, 2018, 2016, 2015, 2012 · 37 ma
 **🔁 Asked 2 times:** 2025 (Sr. 1114) Q1(c) · 2025 (Sr. 4271) Q1(ii)
 
 **2025 · Sr. 1114 · Q1(c) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · compare / differentiate · PDF p. 1*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · compare / differentiate · [PDF p. 1](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=1)*
 
 > What is the difference between conceptual and technical design ?
 
 ↳ **2025 · Sr. 4271 · Q1(ii) · 3 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · compare / differentiate · PDF p. 2*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · compare / differentiate · [PDF p. 2](ug-4-sem-software-engineering-4271-2025.pdf#page=2)*
 
 > What is the difference between Conceptual Design and Technical Design?
 
 📝 Also asked in the 2025 Semester V paper 1114, Q1(c).
 
 **2025 · Sr. 1114 · Q1(d) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · explain · [PDF p. 2](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=2)*
 
 > What do you mean by design strategy ? Discuss the various types of design strategies in brief.
 
 **2025 · Sr. 4271 · Q4(a) · 8 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · compare / differentiate · PDF p. 5*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · compare / differentiate · [PDF p. 5](ug-4-sem-software-engineering-4271-2025.pdf#page=5)*
 
 > What are the objectives of a Software Design? Differentiate between Top-Down and Bottom-up strategies of design.
 
 **2024 · Sr. 2998 · Q1(vii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · compare / differentiate · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · compare / differentiate · [PDF p. 2](bsc-4-sem-software-engineering-2998-2024.pdf#page=2)*
 
 > Explain the difference between technical and conceptual design.
 
 **2019 · Sr. 2209 · Q1(xiii) · 2 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · explain · related to the syllabus topic, not named in it · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · explain · related to the syllabus topic, not named in it · [PDF p. 2](bsc-4-sem-software-engineering-2209-2019.pdf#page=2)*
 
 > What are the two approaches used for designing hierarchy of components when we are designing a software?
 
 📝 Compare 2018 (Sr. No. 6513) Q1(i) on top-down vs bottom-up design.
 
 **2018 · Sr. 6513 · Q1(i) · 2 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · compare / differentiate · related to the syllabus topic, not named in it · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · compare / differentiate · related to the syllabus topic, not named in it · [PDF p. 1](bsc-4-sem-software-engineering-6513-2018.pdf#page=1)*
 
 > Differentiate between top-down and bottom-up approaches in the case of software design.
 
 📝 Compare 2019 (Sr. No. 2209) Q1(xiii).
 
 **2016 · Sr. 5720 · Q1(vi) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-5720-2016.pdf#page=1)*
 
 > Explain the use of Problem Partitioning in Software Design.
 
 **2016 · Sr. 5720 · Q4(a) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 2](bsc-4-sem-software-engineering-5720-2016.pdf#page=2)*
 
 > What is the significance of Abstraction in Software Design? Describe the two common abstraction mechanisms for software system design?
 
 **2015 · Sr. 2381 · Q1(vi) · 3 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · compare / differentiate · PDF p. 1*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · compare / differentiate · [PDF p. 1](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=1)*
 
 > Differentiate between functional abstraction and data abstraction.
 
 **2012 · Sr. 6619 · Q2(c) · 3 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · related to the syllabus topic, not named in it · PDF p. 2*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · related to the syllabus topic, not named in it · [PDF p. 2](bsc-4-sem-software-engineering-6619-2012.pdf#page=2)*
 
 > How structural partitioning can help to make software more maintainable ?
 
@@ -1135,24 +1135,24 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 **🔁 Asked 3 times:** 2019 (Sr. 2209) Q2(a) · 2017 (Sr. 2797) Q2(a) · 2015 (Sr. 853) Q1(viii)
 
 **2019 · Sr. 2209 · Q2(a) · 6 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · explain · [PDF p. 2](bsc-4-sem-software-engineering-2209-2019.pdf#page=2)*
 
 > What is cohesion? Discuss briefly any three levels of Cohesion?
 
 ↳ **2017 · Sr. 2797 · Q2(a) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · [PDF p. 2](bsc-4-sem-software-engineering-2797-2017.pdf#page=2)*
 
 > What is Cohesion ? State any three levels of Cohesion.
 
 ↳ **2015 · Sr. 853 · Q1(viii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · [PDF p. 2](bsc-4-sem-software-engineering-853-2015.pdf#page=2)*
 
 > Explain any three levels of Cohesion.
 
 **🔁 Asked 3 times:** 2017 (Sr. 793) Q3(d) · 2015 (Sr. 2381) Q6(b) · 2012 (Sr. 6619) Q9(d)
 
 **2017 · Sr. 793 · Q3(d) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7); all four parts of Q3 are answered · compare / differentiate · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7); all four parts of Q3 are answered · compare / differentiate · [PDF p. 3](bsc-4-sem-software-engineering-793-20177.pdf#page=3)*
 
 > Differentiate the followings:
 >
@@ -1161,7 +1161,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 Q3 carries 10 marks for all four parts together; parts not marked separately.
 
 ↳ **2015 · Sr. 2381 · Q6(b) · marks not printed separately**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · compare / differentiate · PDF p. 4*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · compare / differentiate · [PDF p. 4](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=4)*
 
 > Differentiate between the following :
 >
@@ -1170,7 +1170,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 Q6 carries 10 marks in total for all four parts; marks per part are not printed (2.5 each if equal).
 
 ↳ **2012 · Sr. 6619 · Q9(d) · 2.5 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · compare / differentiate · PDF p. 6*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · compare / differentiate · [PDF p. 6](bsc-4-sem-software-engineering-6619-2012.pdf#page=6)*
 
 > Differentiate among the following:
 >
@@ -1181,43 +1181,43 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 **🔁 Asked 2 times:** 2025 (Sr. 1114) Q1(i) · 2024 (Sr. 2998) Q1(viii)
 
 **2025 · Sr. 1114 · Q1(i) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · definition · PDF p. 2*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · definition · [PDF p. 2](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=2)*
 
 > What is coupling ? List different types of coupling.
 
 📝 Coupling is asked again, for 7.5 marks, in 3(a) of this paper.
 
 ↳ **2024 · Sr. 2998 · Q1(viii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · explain · [PDF p. 2](bsc-4-sem-software-engineering-2998-2024.pdf#page=2)*
 
 > What is coupling? Explain briefly any two types of coupling.
 
 **🔁 Asked 2 times:** 2025 (Sr. 1114) Q3(a) · 2025 (Sr. 4271) Q4(b)
 
 **2025 · Sr. 1114 · Q3(a) · 7.5 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 3](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=3)*
 
 > What is coupling ? Discuss any five types of coupling.
 
 📝 A shorter version is 1(i) of this paper.
 
 ↳ **2025 · Sr. 4271 · Q4(b) · 7 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 5*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 5](ug-4-sem-software-engineering-4271-2025.pdf#page=5)*
 
 > What do you understand by Module Coupling? Discuss any five types of coupling.
 
 **2025 · Sr. 4271 · Q1(vii) · 3 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · explain · PDF p. 2*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · explain · [PDF p. 2](ug-4-sem-software-engineering-4271-2025.pdf#page=2)*
 
 > Discuss any three types of Module Cohesion.
 
 **2023 · Sr. 4679 · Q1(vi) · 4 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · justify / comment · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · justify / comment · [PDF p. 1](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=1)*
 
 > “A software engineer must design the modules with the goal of high cohesion and low coupling”. Justify this statement.
 
 **2023 · Sr. 4679 · Q7 · 10 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · compare / differentiate · PDF p. 3*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · compare / differentiate · [PDF p. 3](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=3)*
 
 > Differentiate between the following :
 >
@@ -1234,12 +1234,12 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 10 marks for all five pairs; not split by pair. The five pairs span several units: (i) se.u3.cohesion, (ii) se.u6.strategy, (iii) se.u5.risk, (iv) se.u4.schedule, (v) se.u6.levels.
 
 **2022 · Sr. 1370 · Q1(ix) · 5 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-1370-2022.pdf#page=1)*
 
 > What is Cohesion? Explain any three different types of cohesion.
 
 **2021 · B.Sc. (H) CS Sem IV · Q6 · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · CBCS · UPC 32341402_OC · Attempt any 4 of 6 (open-book) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · CBCS · UPC 32341402_OC · Attempt any 4 of 6 (open-book) · explain · [PDF p. 2](bsc-4-sem-software-engineering-32341402-2021.pdf#page=2)*
 
 > Why cohesion should be high and coupling should be low in a software design? Justify and explain with appropriate examples?
 >
@@ -1254,12 +1254,12 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 Equal marks: 75/4 = 18.75 per question (all questions carry equal marks); no marks printed.
 
 **2018 · Sr. 6513 · Q1(h) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-6513-2018.pdf#page=1)*
 
 > How does interface complexity affect coupling?
 
 **2018 · Sr. 6513 · Q7(a) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7); within Q7 write any two of (a)-(c) · short note · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7); within Q7 write any two of (a)-(c) · short note · [PDF p. 3](bsc-4-sem-software-engineering-6513-2018.pdf#page=3)*
 
 > Write short notes on any *two*:
 >
@@ -1268,12 +1268,12 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 Q7 carries 10 marks for any two of the three notes (presumably 5 each); not marked per note.
 
 **2017 · Sr. 793 · Q1(xii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · explain · [PDF p. 2](bsc-4-sem-software-engineering-793-20177.pdf#page=2)*
 
 > State the factors that affect coupling between the modules.
 
 **2016 · Sr. 5720 · Q7(b) · 2.5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · [PDF p. 2](bsc-4-sem-software-engineering-5720-2016.pdf#page=2)*
 
 > Differentiate among the followings (Attempt any four):
 >
@@ -1282,17 +1282,17 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 Printed 2.5x4 for Q7: attempt any four of the five parts, 2.5 marks each.
 
 **2015 · Sr. 2381 · Q1(vii) · 3 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · PDF p. 1*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · [PDF p. 1](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=1)*
 
 > What are the factors effecting coupling ?
 
 **2014 · Sr. 6088 · Q1(iv) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-6088-2014.pdf#page=1)*
 
 > How does the coupling and cohesion affect the quality of the Software ?
 
 **2014 · Sr. 6088 · Q6(iv) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · short note · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · short note · [PDF p. 4](bsc-4-sem-software-engineering-6088-2014.pdf#page=4)*
 
 > Write a short note on :
 >
@@ -1305,19 +1305,19 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 Asked in **8 of 15** papers · 2025, 2024, 2019, 2018, 2017, 2016 · 40.5 marks offered · 8 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 1114 · Q3(b) · 7.5 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · construct / design · PDF p. 3*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · construct / design · [PDF p. 3](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=3)*
 
 > What is the purpose of using a structure chart ? Prepare a structure chart for the following problem :
 >
 > A system requires a user to login by entering User ID and Password. The system searches for the User ID and the Password for a match. The system allows the user to input the correct password. If the user enters the correct password, the message “Login Authorised” is output. If the password is incorrect, a warning message “Access Denied” is output.
 
 **2025 · Sr. 4271 · Q1(v) · 3 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · explain · PDF p. 2*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · explain · [PDF p. 2](ug-4-sem-software-engineering-4271-2025.pdf#page=2)*
 
 > Describe any three notations used in a Structure Chart.
 
 **2024 · Sr. 2998 · Q3(a) · 6 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · construct / design · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · construct / design · [PDF p. 2](bsc-4-sem-software-engineering-2998-2024.pdf#page=2)*
 
 > What do you understand by a structure chart? Prepare a structure chart for handling email server. The email server contains following modules :
 >
@@ -1327,12 +1327,12 @@ Asked in **8 of 15** papers · 2025, 2024, 2019, 2018, 2017, 2016 · 40.5 marks 
 > - Compose messages module repetitively calls to Send messages submodule.
 
 **2019 · Sr. 2209 · Q4(b) · 2 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · definition · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · definition · [PDF p. 3](bsc-4-sem-software-engineering-2209-2019.pdf#page=3)*
 
 > What is Transform Mapping?
 
 **2018 · Sr. 6513 · Q6(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · construct / design · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · construct / design · [PDF p. 2](bsc-4-sem-software-engineering-6513-2018.pdf#page=2)*
 
 > What is Transform Mapping? Perform first level factoring for the DFD given below.
 >
@@ -1362,7 +1362,7 @@ Asked in **8 of 15** papers · 2025, 2024, 2019, 2018, 2017, 2016 · 40.5 marks 
 📝 Same DFD as 2017 (Sr. No. 2797) Q3(a), which asks for second level factoring.
 
 **2017 · Sr. 2797 · Q3(a) · 6 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · construct / design · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · construct / design · [PDF p. 2](bsc-4-sem-software-engineering-2797-2017.pdf#page=2)*
 
 > What is Transform Mapping ? Perform second level factoring for the DFD given below.
 >
@@ -1392,12 +1392,12 @@ Asked in **8 of 15** papers · 2025, 2024, 2019, 2018, 2017, 2016 · 40.5 marks 
 📝 Same DFD as 2018 (Sr. No. 6513) Q6(a), which asks for first level factoring.
 
 **2017 · Sr. 793 · Q7(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · construct / design · PDF p. 6*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · construct / design · [PDF p. 6](bsc-4-sem-software-engineering-793-20177.pdf#page=6)*
 
 > What is the significance of structure chart in function oriented design? Supplement your answer with an example of structure chart of the sort program.
 
 **2016 · Sr. 5720 · Q4(b) · 6 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 2](bsc-4-sem-software-engineering-5720-2016.pdf#page=2)*
 
 > What do you understand by Structured Design Methodology (SDM)? Illustrate the steps involved in SDM with the help of an example.
 
@@ -1408,7 +1408,7 @@ Asked in **4 of 15** papers · 2016, 2015, 2014 · 5.5 marks offered (+2 parts m
 **🔁 Asked 3 times:** 2016 (Sr. 5720) Q7(e) · 2015 (Sr. 853) Q7(ii) · 2015 (Sr. 2381) Q6(d)
 
 **2016 · Sr. 5720 · Q7(e) · 2.5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · [PDF p. 2](bsc-4-sem-software-engineering-5720-2016.pdf#page=2)*
 
 > Differentiate among the followings (Attempt any four):
 >
@@ -1417,7 +1417,7 @@ Asked in **4 of 15** papers · 2016, 2015, 2014 · 5.5 marks offered (+2 parts m
 📝 Printed 2.5x4 for Q7: attempt any four of the five parts, 2.5 marks each.
 
 ↳ **2015 · Sr. 853 · Q7(ii) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · [PDF p. 4](bsc-4-sem-software-engineering-853-2015.pdf#page=4)*
 
 > Write differences between the followings (Attempt any four) :
 >
@@ -1426,7 +1426,7 @@ Asked in **4 of 15** papers · 2016, 2015, 2014 · 5.5 marks offered (+2 parts m
 📝 Q7 carries 10 marks in total for any four of the five parts; marks per part are not printed (2.5 each if equal).
 
 ↳ **2015 · Sr. 2381 · Q6(d) · marks not printed separately**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · compare / differentiate · PDF p. 4*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · compare / differentiate · [PDF p. 4](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=4)*
 
 > Differentiate between the following :
 >
@@ -1435,7 +1435,7 @@ Asked in **4 of 15** papers · 2016, 2015, 2014 · 5.5 marks offered (+2 parts m
 📝 Q6 carries 10 marks in total for all four parts; marks per part are not printed (2.5 each if equal).
 
 **2014 · Sr. 6088 · Q1(xi) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · compare / differentiate · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · compare / differentiate · [PDF p. 2](bsc-4-sem-software-engineering-6088-2014.pdf#page=2)*
 
 > What is the fundamental difference in activities of analysis and design phases of software process ?
 
@@ -1446,7 +1446,7 @@ Asked in **4 of 15** papers · 2016, 2015, 2014 · 5.5 marks offered (+2 parts m
 Asked in **10 of 15** papers · 2025, 2023, 2022, 2019, 2018, 2017, 2015 · 47 marks offered · 10 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 1114 · Q1(f) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · numerical · PDF p. 2*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · numerical · [PDF p. 2](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=2)*
 
 > Consider a software project with the following information domain values :
 >
@@ -1463,7 +1463,7 @@ Asked in **10 of 15** papers · 2025, 2023, 2022, 2019, 2018, 2017, 2015 · 47 m
 > All these values are of average complexity with 4, 5, 4, 10 and 7 respectively. Assume the complexity adjustment value is 1.25. Compute Function Points for the system.
 
 **2025 · Sr. 4271 · Q3(a) · 8 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · numerical · PDF p. 3*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · numerical · [PDF p. 3](ug-4-sem-software-engineering-4271-2025.pdf#page=3)*
 
 > Compute the Function Point value for a project with the following information domain characteristics :
 >
@@ -1481,7 +1481,7 @@ Asked in **10 of 15** papers · 2025, 2023, 2022, 2019, 2018, 2017, 2015 · 47 m
 📝 The question starts on page 3; the table and the assumption are on page 4. 'inquirers' is as printed (for inquiries). The given complexity adjustment value 1.75 is above the usual maximum of 1.35; use it as given.
 
 **2023 · Sr. 4679 · Q5(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · numerical · PDF p. 3*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · numerical · [PDF p. 3](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=3)*
 
 > Compute the Function Point value for a project with the following information domain characteristics :
 >
@@ -1499,7 +1499,7 @@ Asked in **10 of 15** papers · 2025, 2023, 2022, 2019, 2018, 2017, 2015 · 47 m
 📝 The given complexity adjustment value 1.5 is above the usual maximum of 1.35; use it as given.
 
 **2022 · Sr. 1370 · Q6(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · numerical · PDF p. 3*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · numerical · [PDF p. 3](bsc-4-sem-software-engineering-1370-2022.pdf#page=3)*
 
 > Compute the **Function Point value** for a project with the following information domain characteristics :
 >
@@ -1516,28 +1516,28 @@ Asked in **10 of 15** papers · 2025, 2023, 2022, 2019, 2018, 2017, 2015 · 47 m
 📝 Same template as the 2017 old-scheme paper (Sr. No. 793) Q5(a), with different counts.
 
 **2019 · Sr. 2209 · Q1(x) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · numerical · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · numerical · [PDF p. 2](bsc-4-sem-software-engineering-2209-2019.pdf#page=2)*
 
 > A system has 2 external inputs, 5 external outputs, 3 external queries, manages 5 internal logical files, and interfaces with 3 external legacy systems. All of these data are of simple complexity 3, 4, 3, 7, and 5 respectively. The overall system is relatively simple. Compute Function Point for the system.
 
 📝 No value-adjustment figures are given; 'relatively simple' has to be turned into assumed adjustment values. Similar to 2018 (Sr. No. 6513) Q1(j) and 2017 (Sr. No. 2797) Q1(x).
 
 **2018 · Sr. 6513 · Q1(j) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · numerical · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · numerical · [PDF p. 1](bsc-4-sem-software-engineering-6513-2018.pdf#page=1)*
 
 > A system has 5 external inputs, 8 external outputs, 3 external queries, manages 5 internal logical files, and interfaces with 3 different legacy systems (3 EIFs). All of these data are of high complexity (6, 7, 6, 15, 10) and the overall system is relatively simple. Compute Function Point for the system.
 
 📝 Similar to 2019 (Sr. No. 2209) Q1(x) and 2017 (Sr. No. 2797) Q1(x).
 
 **2017 · Sr. 2797 · Q1(x) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · numerical · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · numerical · [PDF p. 1](bsc-4-sem-software-engineering-2797-2017.pdf#page=1)*
 
 > A system has 3 external inputs, 6 external outputs, 2 external queries, 4 internal logical files, and interfaces with 2 different legacy systems (2 EIFs). All of these data are of average complexity (4, 5, 4, 10, 7) and the overall system is relatively simple. Compute Function Point for the system.
 
 📝 Similar to 2018 (Sr. No. 6513) Q1(j) and 2019 (Sr. No. 2209) Q1(x).
 
 **2017 · Sr. 793 · Q5(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · numerical · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · numerical · [PDF p. 4](bsc-4-sem-software-engineering-793-20177.pdf#page=4)*
 
 > Compute the Function Point value for a project with the following information domain characteristics:
 >
@@ -1554,7 +1554,7 @@ Asked in **10 of 15** papers · 2025, 2023, 2022, 2019, 2018, 2017, 2015 · 47 m
 📝 Same template as 2022 (Sr. No. 1370) Q6(a), with different counts.
 
 **2015 · Sr. 853 · Q5(a) · 6 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · numerical · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · numerical · [PDF p. 3](bsc-4-sem-software-engineering-853-2015.pdf#page=3)*
 
 > Compute the Function Point value for a project with the following information domain characteristics :
 >
@@ -1571,7 +1571,7 @@ Asked in **10 of 15** papers · 2025, 2023, 2022, 2019, 2018, 2017, 2015 · 47 m
 📝 “Weighing factors” as printed. The user-inquiry weights are printed as 3/6/9 (the usual table has 3/4/6). In the printed table “Weighing factors” spans the Low, Average and High columns.
 
 **2015 · Sr. 2381 · Q5(a) · 6 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · numerical · PDF p. 3*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · numerical · [PDF p. 3](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=3)*
 
 > Compute Function Point value for a project with the following information domain characteristics :
 >
@@ -1594,7 +1594,7 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 **🔁 Asked 3 times:** 2024 (Sr. 2998) Q7(d) · 2017 (Sr. 2797) Q1(ix) · 2016 (Sr. 5720) Q1(ix)
 
 **2024 · Sr. 2998 · Q7(d) · 2.5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · short note · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · short note · [PDF p. 4](bsc-4-sem-software-engineering-2998-2024.pdf#page=4)*
 
 > Briefly explain any four of following :
 >
@@ -1603,50 +1603,50 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 📝 Q7 is marked (2.5×4): any four of the five parts, 2.5 marks each.
 
 ↳ **2017 · Sr. 2797 · Q1(ix) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · short note · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · short note · [PDF p. 1](bsc-4-sem-software-engineering-2797-2017.pdf#page=1)*
 
 > Write short note on Defect Removal Efficiency.
 
 ↳ **2016 · Sr. 5720 · Q1(ix) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · definition · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · definition · [PDF p. 1](bsc-4-sem-software-engineering-5720-2016.pdf#page=1)*
 
 > Define DRE (Defect Removal Efficiency).
 
 **🔁 Asked 3 times:** 2018 (Sr. 6513) Q4(b) · 2016 (Sr. 5720) Q1(xii) · 2014 (Sr. 6088) Q7(a)
 
 **2018 · Sr. 6513 · Q4(b) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · [PDF p. 2](bsc-4-sem-software-engineering-6513-2018.pdf#page=2)*
 
 > Explain four different measures of Software Quality.
 
 ↳ **2016 · Sr. 5720 · Q1(xii) · 2 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-5720-2016.pdf#page=1)*
 
 > Explain any two measures of software quality.
 
 ↳ **2014 · Sr. 6088 · Q7(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 4](bsc-4-sem-software-engineering-6088-2014.pdf#page=4)*
 
 > What are the different measures of Software Quality ?
 
 **🔁 Asked 3 times:** 2017 (Sr. 2797) Q1(xii) · 2017 (Sr. 793) Q1(x) · 2015 (Sr. 2381) Q1(viii)
 
 **2017 · Sr. 2797 · Q1(xii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · compare / differentiate · related to the syllabus topic, not named in it · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · compare / differentiate · related to the syllabus topic, not named in it · [PDF p. 1](bsc-4-sem-software-engineering-2797-2017.pdf#page=1)*
 
 > Differentiate between private and public metrics.
 
 📝 Private vs public use of process metrics is not named in the current syllabus. Compare the 2017 old-scheme paper (Sr. No. 793) Q1(x).
 
 ↳ **2017 · Sr. 793 · Q1(x) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · compare / differentiate · related to the syllabus topic, not named in it · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · compare / differentiate · related to the syllabus topic, not named in it · [PDF p. 2](bsc-4-sem-software-engineering-793-20177.pdf#page=2)*
 
 > What is the difference between private and public uses for software metrics?
 
 📝 Private vs public use of process metrics is not named in the current syllabus. Compare 2017 (Sr. No. 2797) Q1(xii).
 
 ↳ **2015 · Sr. 2381 · Q1(viii) · 3 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · compare / differentiate · related to the syllabus topic, not named in it · PDF p. 2*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · compare / differentiate · related to the syllabus topic, not named in it · [PDF p. 2](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=2)*
 
 > *(same wording as 2017 · Sr. 2797 · Q1(xii))*
 
@@ -1655,7 +1655,7 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 **🔁 Asked 3 times:** 2017 (Sr. 793) Q3(c) · 2016 (Sr. 5720) Q7(c) · 2015 (Sr. 853) Q7(iii)
 
 **2017 · Sr. 793 · Q3(c) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7); all four parts of Q3 are answered · compare / differentiate · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7); all four parts of Q3 are answered · compare / differentiate · [PDF p. 3](bsc-4-sem-software-engineering-793-20177.pdf#page=3)*
 
 > Differentiate the followings:
 >
@@ -1664,7 +1664,7 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 📝 Q3 carries 10 marks for all four parts together; parts not marked separately.
 
 ↳ **2016 · Sr. 5720 · Q7(c) · 2.5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · [PDF p. 2](bsc-4-sem-software-engineering-5720-2016.pdf#page=2)*
 
 > Differentiate among the followings (Attempt any four):
 >
@@ -1673,7 +1673,7 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 📝 Printed 2.5x4 for Q7: attempt any four of the five parts, 2.5 marks each.
 
 ↳ **2015 · Sr. 853 · Q7(iii) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · [PDF p. 4](bsc-4-sem-software-engineering-853-2015.pdf#page=4)*
 
 > Write differences between the followings (Attempt any four) :
 >
@@ -1684,34 +1684,34 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 **🔁 Asked 2 times:** 2022 (Sr. 1370) Q5(a) · 2015 (Sr. 2381) Q4(b)
 
 **2022 · Sr. 1370 · Q5(a) · 6 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · explain · PDF p. 3*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · explain · [PDF p. 3](bsc-4-sem-software-engineering-1370-2022.pdf#page=3)*
 
 > How are maintainability and integrity of the software used as a measure of software quality?
 
 📝 Same two measures as 2017 (Sr. No. 2797) Q4(b).
 
 ↳ **2015 · Sr. 2381 · Q4(b) · 4 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 3*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 3](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=3)*
 
 > Explain how maintainability and integrity of the software are used as a measure of software quality.
 
 **2025 · Sr. 4271 · Q1(ix) · 3 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · explain · PDF p. 3*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · explain · [PDF p. 3](ug-4-sem-software-engineering-4271-2025.pdf#page=3)*
 
 > Discuss the disadvantages of counting Lines of Code(LOC) for size estimation.
 
 **2024 · Sr. 2998 · Q1(xi) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · numerical · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · numerical · [PDF p. 2](bsc-4-sem-software-engineering-2998-2024.pdf#page=2)*
 
 > Define Software Integrity. What will be the integrity of a software if the probability of threat is 0.30 and probability of security is 0.95?
 
 **2023 · Sr. 4679 · Q5(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · numerical · PDF p. 3*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · numerical · [PDF p. 3](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=3)*
 
 > At the end of a project, it has been determined that 20 errors were found during the analysis phase and 10 errors were found during the design phase that were traceable to errors that were not discovered in the analysis phase. What is the DRE for the analysis phase?
 
 **2022 · Sr. 1370 · Q5(b) · 4 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · explain · related to the syllabus topic, not named in it · PDF p. 3*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · explain · related to the syllabus topic, not named in it · [PDF p. 3](bsc-4-sem-software-engineering-1370-2022.pdf#page=3)*
 
 > Explain the following metric to determine the specification quality :-
 >
@@ -1721,19 +1721,19 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 📝 Pressman's metrics for specification quality (Davis et al.), from the product-metrics chapter; not named in the current syllabus.
 
 **2022 · Sr. 1370 · Q6(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · numerical · PDF p. 3*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · numerical · [PDF p. 3](bsc-4-sem-software-engineering-1370-2022.pdf#page=3)*
 
 > At the conclusion of a project, it has been determined that 30 errors were found during the modelling activity and 12 errors were found during the construction activity that were traceable to errors that were not discovered in the modelling activity. What is the DRE for the modelling activity?
 
 📝 Same data as 2019 (Sr. No. 2209) Q1(viii) and the 2017 old-scheme paper (Sr. No. 793) Q5(b).
 
 **2019 · Sr. 2209 · Q1(ii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · compare / differentiate · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · compare / differentiate · [PDF p. 1](bsc-4-sem-software-engineering-2209-2019.pdf#page=1)*
 
 > Write the difference between Direct and Indirect metric. Give one example for both the metrics.
 
 **2019 · Sr. 2209 · Q1(vi) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-2209-2019.pdf#page=1)*
 
 > Explain the following two measures of Software Quality :
 >
@@ -1741,14 +1741,14 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 > (b) Correctness
 
 **2019 · Sr. 2209 · Q1(viii) · 2 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · numerical · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · numerical · [PDF p. 1](bsc-4-sem-software-engineering-2209-2019.pdf#page=1)*
 
 > At the conclusion of a project, it has been determined that 30 errors were found during the modeling activity and 12 errors were found during the construction activity. What is the Defect Removal Efficiency for this activity?
 
 📝 Same data as 2022 (Sr. No. 1370) Q6(b), but this version omits that the 12 errors were traceable to the modeling activity.
 
 **2017 · Sr. 2797 · Q4(b) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · [PDF p. 2](bsc-4-sem-software-engineering-2797-2017.pdf#page=2)*
 
 > Explain the following two measures of Software Quality:
 >
@@ -1758,50 +1758,50 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 📝 Same two measures as 2022 (Sr. No. 1370) Q5(a).
 
 **2017 · Sr. 793 · Q1(xi) · 2 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · compare / differentiate · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · compare / differentiate · [PDF p. 2](bsc-4-sem-software-engineering-793-20177.pdf#page=2)*
 
 > Differentiate between a measure and a metric.
 
 **2017 · Sr. 793 · Q4(b) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · [PDF p. 4](bsc-4-sem-software-engineering-793-20177.pdf#page=4)*
 
 > How integrity of a system is defined with reference to measuring Quality?
 
 **2017 · Sr. 793 · Q5(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · numerical · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · numerical · [PDF p. 4](bsc-4-sem-software-engineering-793-20177.pdf#page=4)*
 
 > Explain the use of DRE as a quality metric? At the conclusion of a project, it has been determined that 30 errors were found during the modeling activity and 12 errors were found during the construction activities that were traceable to errors that were not discovered in the modeling activity. What is the DRE for the modeling activity?
 
 📝 Same data as 2022 (Sr. No. 1370) Q6(b) and 2019 (Sr. No. 2209) Q1(viii).
 
 **2016 · Sr. 5720 · Q1(x) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · related to the syllabus topic, not named in it · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · related to the syllabus topic, not named in it · [PDF p. 1](bsc-4-sem-software-engineering-5720-2016.pdf#page=1)*
 
 > What do you understand by Project Metrics? List any two advantages of Project Metrics.
 
 📝 Project metrics come from Pressman's Process and Project Metrics chapter; not named in the current syllabus.
 
 **2016 · Sr. 5720 · Q6(a) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · diagram · related to the syllabus topic, not named in it · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · diagram · related to the syllabus topic, not named in it · [PDF p. 2](bsc-4-sem-software-engineering-5720-2016.pdf#page=2)*
 
 > Illustrate and explain the determinants for Software Quality and Organizational Performance.
 
 📝 Pressman's process triangle (process at the centre, linked to people, product and technology, inside environmental, business and customer conditions) from the Process and Project Metrics chapter; not named in the current syllabus.
 
 **2015 · Sr. 853 · Q1(v) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-853-2015.pdf#page=1)*
 
 > What are the various metrics for Software Quality ? Explain any one.
 
 **2015 · Sr. 853 · Q1(ix) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · [PDF p. 2](bsc-4-sem-software-engineering-853-2015.pdf#page=2)*
 
 > What is Defect Removal Efficiency (DRE) ? How it is used to access the team’s ability to find errors, as they are passed to the next framework activity ?
 
 📝 “access” is printed for “assess”.
 
 **2015 · Sr. 853 · Q7(i) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · related to the syllabus topic, not named in it · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · related to the syllabus topic, not named in it · [PDF p. 4](bsc-4-sem-software-engineering-853-2015.pdf#page=4)*
 
 > Write differences between the followings (Attempt any four) :
 >
@@ -1810,19 +1810,19 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 📝 Q7 carries 10 marks in total for any four of the five parts; marks per part are not printed (2.5 each if equal). Pressman calls a problem found before delivery an error and one found after delivery a defect; the distinction is used in DRE.
 
 **2014 · Sr. 6088 · Q1(vii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · compare / differentiate · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · compare / differentiate · [PDF p. 2](bsc-4-sem-software-engineering-6088-2014.pdf#page=2)*
 
 > What is the difference between measure, metric and indicator in context of the Software Project ?
 
 **2014 · Sr. 6088 · Q1(xii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · compare / differentiate · related to the syllabus topic, not named in it · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · compare / differentiate · related to the syllabus topic, not named in it · [PDF p. 2](bsc-4-sem-software-engineering-6088-2014.pdf#page=2)*
 
 > Differentiate between Private and Public process metrics.
 
 📝 Private vs public process metrics (Pressman, Process and Project Metrics); not named in the current syllabus. Same as 2015 B.Tech (2381) Q1(viii).
 
 **2012 · Sr. 6619 · Q1(c) · 3 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · related to the syllabus topic, not named in it · PDF p. 1*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · related to the syllabus topic, not named in it · [PDF p. 1](bsc-4-sem-software-engineering-6619-2012.pdf#page=1)*
 
 > How the Fish-Bone Diagram helps in diagnosis of defects ?
 
@@ -1833,22 +1833,22 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 Asked in **5 of 15** papers · 2019, 2017, 2016, 2015 · 16 marks offered · 5 question parts
 
 **2019 · Sr. 2209 · Q1(ix) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · explain · [PDF p. 2](bsc-4-sem-software-engineering-2209-2019.pdf#page=2)*
 
 > Write any three ways to achieve reliable cost and effort estimates.
 
 **2017 · Sr. 2797 · Q1(xi) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-2797-2017.pdf#page=1)*
 
 > How do we compute the "expected value" for software size ?
 
 **2016 · Sr. 5720 · Q1(iii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-5720-2016.pdf#page=1)*
 
 > Explain software sizing in context of software Project Estimation.
 
 **2015 · Sr. 853 · Q5(b) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · numerical · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · numerical · [PDF p. 3](bsc-4-sem-software-engineering-853-2015.pdf#page=3)*
 
 > Compute the Function Point value for a project with the following information domain characteristics :
 >
@@ -1867,7 +1867,7 @@ Asked in **5 of 15** papers · 2019, 2017, 2016, 2015 · 16 marks offered · 5 q
 📝 Uses the FP value from Q5(a); the stem repeats Q5(a).
 
 **2015 · Sr. 2381 · Q1(x) · 3 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · PDF p. 2*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · [PDF p. 2](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=2)*
 
 > Explain the drawbacks of both LOC and FP (Function Point) used as an estimation variables.
 
@@ -1878,28 +1878,28 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 **🔁 Asked 4 times:** 2019 (Sr. 2209) Q1(v) · 2018 (Sr. 6513) Q1(k) · 2015 (Sr. 853) Q6(a) · 2014 (Sr. 6088) Q1(viii)
 
 **2019 · Sr. 2209 · Q1(v) · 2 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-2209-2019.pdf#page=1)*
 
 > State the significance of a Gantt Chart for scheduling and monitoring a software project.
 
 📝 Same question in 2018 (Sr. No. 6513) Q1(k).
 
 ↳ **2018 · Sr. 6513 · Q1(k) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-6513-2018.pdf#page=1)*
 
 > *(same wording as 2019 · Sr. 2209 · Q1(v))*
 
 📝 Same question in 2019 (Sr. No. 2209) Q1(v), for 2 marks there.
 
 ↳ **2015 · Sr. 853 · Q6(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 4](bsc-4-sem-software-engineering-853-2015.pdf#page=4)*
 
 > *(same wording as 2019 · Sr. 2209 · Q1(v))*
 
 📝 Same as 2014 (6088) Q1(viii).
 
 ↳ **2014 · Sr. 6088 · Q1(viii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · explain · [PDF p. 2](bsc-4-sem-software-engineering-6088-2014.pdf#page=2)*
 
 > *(same wording as 2019 · Sr. 2209 · Q1(v))*
 
@@ -1908,51 +1908,51 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 **🔁 Asked 2 times:** 2023 (Sr. 4679) Q1(ii) · 2017 (Sr. 793) Q1(vii)
 
 **2023 · Sr. 4679 · Q1(ii) · 4 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=1)*
 
 > What do you understand by Time-Line Chart? How is it used in project scheduling?
 
 ↳ **2017 · Sr. 793 · Q1(vii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · explain · [PDF p. 2](bsc-4-sem-software-engineering-793-20177.pdf#page=2)*
 
 > How time-line chart is used for Project Scheduling and tracking?
 
 **🔁 Asked 2 times:** 2022 (Sr. 1370) Q1(ii) · 2016 (Sr. 5720) Q1(v)
 
 **2022 · Sr. 1370 · Q1(ii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-1370-2022.pdf#page=1)*
 
 > What is Gantt chart? How is it used for project scheduling?
 
 ↳ **2016 · Sr. 5720 · Q1(v) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-5720-2016.pdf#page=1)*
 
 > What is the significance of Gantt Chart in Project Scheduling?
 
 **2025 · Sr. 1114 · Q4(a) · 7.5 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · construct / design · PDF p. 4*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · construct / design · [PDF p. 4](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=4)*
 
 > Draw a Timeline chart for developing an online course registration system for a University. Give three ways of tracking a project schedule.
 
 **2025 · Sr. 4271 · Q5(b) · 7 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 6*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 6](ug-4-sem-software-engineering-4271-2025.pdf#page=6)*
 
 > What is a Gantt chart? How does a Gantt chart help in scheduling and monitoring the progress of a software development project. Illustrate with an example?
 
 📝 A Gantt chart is the timeline chart of the syllabus.
 
 **2024 · Sr. 2998 · Q3(b) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · diagram · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · diagram · [PDF p. 2](bsc-4-sem-software-engineering-2998-2024.pdf#page=2)*
 
 > How project scheduling facilitates the software development team? Draw Timeline Chart to illustrate project scheduling with an example.
 
 **2017 · Sr. 2797 · Q1(vi) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-2797-2017.pdf#page=1)*
 
 > How time-line chart helps in scheduling for software development? Show with an example.
 
 **2014 · Sr. 6088 · Q6(iii) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · short note · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · short note · [PDF p. 4](bsc-4-sem-software-engineering-6088-2014.pdf#page=4)*
 
 > Write a short note on :
 >
@@ -1961,7 +1961,7 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 📝 Q6 carries 10 marks in total for all four short notes; marks per note are not printed (2.5 each if equal).
 
 **2012 · Sr. 6619 · Q2(b) · 4 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · [PDF p. 2](bsc-4-sem-software-engineering-6619-2012.pdf#page=2)*
 
 > What is the significance of Timeline Charts in Project Scheduling ? Give suitable example of a Timeline chart.
 
@@ -1972,7 +1972,7 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 Asked in **12 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2015, 2014 · 63 marks offered (+2 parts marked only as a group) · 17 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 1114 · Q1(g) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · explain · [PDF p. 2](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=2)*
 
 > Discuss how the following activities help in achieving high quality for the soflware :
 >
@@ -1983,26 +1983,26 @@ Asked in **12 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2015, 
 📝 'soflware' is a misprint in the paper for 'software'.
 
 **2025 · Sr. 1114 · Q7(a) · 7.5 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 5*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 5](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=5)*
 
 > Discuss any seven elements of Software Quality Assurance (SQA).
 
 **2025 · Sr. 4271 · Q5(a) · 8 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · explain · related to the syllabus topic, not named in it · PDF p. 5*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · explain · related to the syllabus topic, not named in it · [PDF p. 5](ug-4-sem-software-engineering-4271-2025.pdf#page=5)*
 
 > Define Software Reliability? Discuss the three product quality factors introduced by McCall's Software Quality Model.
 
 📝 McCall's quality factors are not named in the DSC-15 syllabus (closest: quality concepts and metrics for software quality). The 'define software reliability' part is outside the syllabus (x:Software reliability).
 
 **2024 · Sr. 2998 · Q1(x) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · explain · related to the syllabus topic, not named in it · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · explain · related to the syllabus topic, not named in it · [PDF p. 2](bsc-4-sem-software-engineering-2998-2024.pdf#page=2)*
 
 > Describe any four of the ISO 9126 Quality Factors.
 
 📝 ISO 9126 quality factors are not named in the DSC-15 syllabus (closest: quality concepts and metrics for software quality).
 
 **2024 · Sr. 2998 · Q7(a) · 2.5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · short note · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · short note · [PDF p. 4](bsc-4-sem-software-engineering-2998-2024.pdf#page=4)*
 
 > Briefly explain any four of following :
 >
@@ -2011,33 +2011,33 @@ Asked in **12 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2015, 
 📝 Q7 is marked (2.5×4): any four of the five parts, 2.5 marks each.
 
 **2023 · Sr. 4679 · Q6(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · explain · [PDF p. 3](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=3)*
 
 > Describe any five activities of software quality assurance that focuses on the management of the software quality.
 
 **2022 · Sr. 1370 · Q8(b) · 4 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · explain · related to the syllabus topic, not named in it · PDF p. 4*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · explain · related to the syllabus topic, not named in it · [PDF p. 4](bsc-4-sem-software-engineering-1370-2022.pdf#page=4)*
 
 > Explain any FOUR key quality attributes as identified by ISO 9126 standards.
 
 📝 ISO 9126 quality factors (Pressman, Quality Concepts); not named in the current syllabus.
 
 **2019 · Sr. 2209 · Q3(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · explain · related to the syllabus topic, not named in it · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · explain · related to the syllabus topic, not named in it · [PDF p. 2](bsc-4-sem-software-engineering-2209-2019.pdf#page=2)*
 
 > What are software reviews? Explain Defect Amplification Model when no reviews are conducted.
 
 📝 Reviews and the defect amplification model (Pressman, Review Techniques) are not named in the current syllabus.
 
 **2018 · Sr. 6513 · Q1(e) · 2 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · explain · related to the syllabus topic, not named in it · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · explain · related to the syllabus topic, not named in it · [PDF p. 1](bsc-4-sem-software-engineering-6513-2018.pdf#page=1)*
 
 > What are the advantages of Technical Reviews?
 
 📝 Technical reviews (Pressman, Review Techniques) are not named in the current syllabus.
 
 **2018 · Sr. 6513 · Q7(b) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7); within Q7 write any two of (a)-(c) · short note · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7); within Q7 write any two of (a)-(c) · short note · [PDF p. 3](bsc-4-sem-software-engineering-6513-2018.pdf#page=3)*
 
 > Write short notes on any *two*:
 >
@@ -2046,7 +2046,7 @@ Asked in **12 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2015, 
 📝 Q7 carries 10 marks for any two of the three notes (presumably 5 each); not marked per note.
 
 **2018 · Sr. 6513 · Q7(c) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7); within Q7 write any two of (a)-(c) · short note · related to the syllabus topic, not named in it · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7); within Q7 write any two of (a)-(c) · short note · related to the syllabus topic, not named in it · [PDF p. 3](bsc-4-sem-software-engineering-6513-2018.pdf#page=3)*
 
 > Write short notes on any *two*:
 >
@@ -2055,36 +2055,36 @@ Asked in **12 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2015, 
 📝 Q7 carries 10 marks for any two of the three notes (presumably 5 each); not marked per note. The defect amplification model (Pressman, Review Techniques) is not named in the current syllabus.
 
 **2017 · Sr. 2797 · Q3(b) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · related to the syllabus topic, not named in it · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · related to the syllabus topic, not named in it · [PDF p. 2](bsc-4-sem-software-engineering-2797-2017.pdf#page=2)*
 
 > Explain with an example, how defect amplification and removal model reduces the cost for defect removal.
 
 📝 The defect amplification model (Pressman, Review Techniques) is not named in the current syllabus.
 
 **2017 · Sr. 793 · Q1(ix) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · explain · [PDF p. 2](bsc-4-sem-software-engineering-793-20177.pdf#page=2)*
 
 > Illustrate any three activities related to Software Quality Assurance.
 
 **2015 · Sr. 853 · Q1(x) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · [PDF p. 2](bsc-4-sem-software-engineering-853-2015.pdf#page=2)*
 
 > Briefly explain any three roles of an SQA (Software Quality Assurance) group.
 
 **2015 · Sr. 2381 · Q5(b) · 4 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · explain · related to the syllabus topic, not named in it · PDF p. 4*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · explain · related to the syllabus topic, not named in it · [PDF p. 4](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=4)*
 
 > Explain the cost impact of the software defects using Defect Amplification model.
 
 📝 The defect amplification model is from Pressman's Review Techniques chapter; not named in the current syllabus.
 
 **2014 · Sr. 6088 · Q1(ix) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · definition · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · definition · [PDF p. 2](bsc-4-sem-software-engineering-6088-2014.pdf#page=2)*
 
 > What is software quality control ?
 
 **2014 · Sr. 6088 · Q7(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 4](bsc-4-sem-software-engineering-6088-2014.pdf#page=4)*
 
 > What is Software Quality Assurance (SQA) ? List the activities performed by SQA group.
 
@@ -2095,21 +2095,21 @@ Asked in **9 of 15** papers · 2024, 2023, 2022, 2019, 2018, 2017, 2015, 2012 ·
 **🔁 Asked 2 times:** 2017 (Sr. 793) Q2(b) · 2015 (Sr. 853) Q2(a)
 
 **2017 · Sr. 793 · Q2(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · [PDF p. 3](bsc-4-sem-software-engineering-793-20177.pdf#page=3)*
 
 > What does the Capability Maturity Model Integration (CMMI) determine? Explain its five capability levels.
 
 📝 Pressman lists six CMMI capability levels (0-5); the staged representation has five maturity levels (1-5).
 
 ↳ **2015 · Sr. 853 · Q2(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 2](bsc-4-sem-software-engineering-853-2015.pdf#page=2)*
 
 > What does the Capability Maturity Model Integration (CMMI) determine ? Explain its five capability levels.
 
 📝 Pressman lists six CMMI capability levels (0 to 5); the question says five.
 
 **2024 · Sr. 2998 · Q7(e) · 2.5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · short note · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · short note · [PDF p. 4](bsc-4-sem-software-engineering-2998-2024.pdf#page=4)*
 
 > Briefly explain any four of following :
 >
@@ -2118,34 +2118,34 @@ Asked in **9 of 15** papers · 2024, 2023, 2022, 2019, 2018, 2017, 2015, 2012 ·
 📝 Q7 is marked (2.5×4): any four of the five parts, 2.5 marks each.
 
 **2023 · Sr. 4679 · Q1(ix) · 4 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · definition · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · definition · [PDF p. 1](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=1)*
 
 > Define the five capability levels of CMMI.
 
 📝 CMMI (as in Pressman) has six capability levels, 0 Incomplete to 5 Optimized, and five maturity levels (1-5); the question says five capability levels.
 
 **2022 · Sr. 1370 · Q1(vi) · 5 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-1370-2022.pdf#page=1)*
 
 > What do you understand by CMMI? Explain the various levels of CMMI.
 
 **2019 · Sr. 2209 · Q2(b) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · explain · [PDF p. 2](bsc-4-sem-software-engineering-2209-2019.pdf#page=2)*
 
 > Explain briefly the first four layers of CMMI.
 
 **2018 · Sr. 6513 · Q2(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · [PDF p. 1](bsc-4-sem-software-engineering-6513-2018.pdf#page=1)*
 
 > What is Capability Maturity Model Integration (CMMI)? Explain the various layers of CMMI in detail.
 
 **2017 · Sr. 2797 · Q2(b) · 6 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · [PDF p. 2](bsc-4-sem-software-engineering-2797-2017.pdf#page=2)*
 
 > Explain the six process maturity levels in CMMI.
 
 **2012 · Sr. 6619 · Q1(d) · 4 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · [PDF p. 2](bsc-4-sem-software-engineering-6619-2012.pdf#page=2)*
 
 > What does the Capability Maturity Model (CMM) determine ? Explain the five process maturity levels defined by Software Engineering Institute ?
 
@@ -2156,36 +2156,36 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 **🔁 Asked 2 times:** 2024 (Sr. 2998) Q1(iv) · 2016 (Sr. 5720) Q1(viii)
 
 **2024 · Sr. 2998 · Q1(iv) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-2998-2024.pdf#page=1)*
 
 > What types of risk are you likely to encounter as software is built?
 
 ↳ **2016 · Sr. 5720 · Q1(viii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-5720-2016.pdf#page=1)*
 
 > What types of risks are likely to encounter as software is built?
 
 **🔁 Asked 2 times:** 2022 (Sr. 1370) Q1(v) · 2015 (Sr. 2381) Q1(xii)
 
 **2022 · Sr. 1370 · Q1(v) · 3 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-1370-2022.pdf#page=1)*
 
 > What is risk exposure? How is Risk Exposure determined?
 
 ↳ **2015 · Sr. 2381 · Q1(xii) · 3 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · PDF p. 2*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · [PDF p. 2](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=2)*
 
 > What is risk exposure ? How is Risk Exposure determined ?
 
 **🔁 Asked 2 times:** 2019 (Sr. 2209) Q1(iii) · 2015 (Sr. 2381) Q6(c)
 
 **2019 · Sr. 2209 · Q1(iii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-2209-2019.pdf#page=1)*
 
 > What do you mean by Reactive and Proactive risk strategies?
 
 ↳ **2015 · Sr. 2381 · Q6(c) · marks not printed separately**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · compare / differentiate · PDF p. 4*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · compare / differentiate · [PDF p. 4](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=4)*
 
 > Differentiate between the following :
 >
@@ -2194,22 +2194,22 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 Q6 carries 10 marks in total for all four parts; marks per part are not printed (2.5 each if equal).
 
 **2025 · Sr. 1114 · Q5(a) · 7.5 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · construct / design · PDF p. 4*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · construct / design · [PDF p. 4](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=4)*
 
 > Draw the risk table with at least three entries and discuss its components in brief. Make the necessary assumptions.
 
 **2025 · Sr. 1114 · Q6(a) · 7.5 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 4*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 4](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=4)*
 
 > How can Risk Mitigation, Monitoring, and Management (RMMM) be applied to “staff turnover” risk ? Discuss in brief.
 
 **2025 · Sr. 4271 · Q1(vi) · 3 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · explain · PDF p. 2*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · explain · [PDF p. 2](ug-4-sem-software-engineering-4271-2025.pdf#page=2)*
 
 > What is Risk? Discuss any two typical software risks.
 
 **2024 · Sr. 2998 · Q7(c) · 2.5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · short note · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · short note · [PDF p. 4](bsc-4-sem-software-engineering-2998-2024.pdf#page=4)*
 
 > Briefly explain any four of following :
 >
@@ -2218,17 +2218,17 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 Q7 is marked (2.5×4): any four of the five parts, 2.5 marks each.
 
 **2023 · Sr. 4679 · Q1(viii) · 4 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=1)*
 
 > How do you assess Impact of the Risk? Give the formula for determining the overall Risk Exposure (RE).
 
 **2023 · Sr. 4679 · Q6(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · explain · [PDF p. 3](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=3)*
 
 > What are the characteristics of Risk? Explain different type of risks considered during the software project.
 
 **2021 · B.Sc. (H) CS Sem IV · Q4 · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · CBCS · UPC 32341402_OC · Attempt any 4 of 6 (open-book) · numerical · PDF p. 2*
+*B.Sc. (H) CS Sem IV · CBCS · UPC 32341402_OC · Attempt any 4 of 6 (open-book) · numerical · [PDF p. 2](bsc-4-sem-software-engineering-32341402-2021.pdf#page=2)*
 
 > Investor A, Investor B and Investor C are offering different investment plans.
 >
@@ -2242,71 +2242,71 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 Equal marks: 75/4 = 18.75 per question (all questions carry equal marks); no marks printed. Risk exposure comparison (probability × loss), then strategies for dealing with risk.
 
 **2019 · Sr. 2209 · Q5(b) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · numerical · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · numerical · [PDF p. 3](bsc-4-sem-software-engineering-2209-2019.pdf#page=3)*
 
 > What do you understand by Risk Exposure? In a component based system 60 reusable software components were planned. From these components only 70 percent can be used, rest have to be developed from the scratch. Cost for each LOC is \$14.00. The probability of this risk occurrence is 80%. Compute Risk Exposure.
 
 📝 The average size of a component is not given (Pressman's original example assumes 100 LOC per component).
 
 **2018 · Sr. 6513 · Q1(c) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-6513-2018.pdf#page=1)*
 
 > How do we assess the consequences of risk? How is overall risk exposure determined?
 
 **2018 · Sr. 6513 · Q5(b) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · [PDF p. 2](bsc-4-sem-software-engineering-6513-2018.pdf#page=2)*
 
 > What are the components of a risk table? How is it constructed?
 
 **2017 · Sr. 2797 · Q1(ii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · explain · [PDF p. 1](bsc-4-sem-software-engineering-2797-2017.pdf#page=1)*
 
 > State three steps for risk projection in software development ?
 
 **2017 · Sr. 2797 · Q5(b) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · [PDF p. 3](bsc-4-sem-software-engineering-2797-2017.pdf#page=3)*
 
 > Explain RMMM with the help of an example.
 
 **2017 · Sr. 793 · Q7(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · PDF p. 6*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · [PDF p. 6](bsc-4-sem-software-engineering-793-20177.pdf#page=6)*
 
 > Enumerate the possible steps to be taken by a software team to mitigate a risk.
 
 **2015 · Sr. 853 · Q1(vii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-853-2015.pdf#page=1)*
 
 > Explain the reactive and the proactive risk strategies to deal with software development risks.
 
 **2015 · Sr. 853 · Q6(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 4](bsc-4-sem-software-engineering-853-2015.pdf#page=4)*
 
 > How does the consequences of a risk in a software project assessed ?
 
 📝 Risk projection: assessing the impact of a risk (risk table, risk exposure).
 
 **2015 · Sr. 2381 · Q1(iii) · 2 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · PDF p. 1*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · [PDF p. 1](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=1)*
 
 > What is the significance of creating a risk table ?
 
 **2014 · Sr. 6088 · Q1(vi) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · explain · [PDF p. 2](bsc-4-sem-software-engineering-6088-2014.pdf#page=2)*
 
 > Explain the various steps taken in proactive risk strategy.
 
 **2014 · Sr. 6088 · Q5(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 3](bsc-4-sem-software-engineering-6088-2014.pdf#page=3)*
 
 > What is Risk Mitigation, Monitoring and Management plan ? Explain Pareto 80-20 rule to Software Risk.
 
 **2012 · Sr. 6619 · Q2(a) · 3 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · [PDF p. 2](bsc-4-sem-software-engineering-6619-2012.pdf#page=2)*
 
 > What do you understand by Risk Exposure? Explain how it can be computed.
 
 **2012 · Sr. 6619 · Q5(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · explain · [PDF p. 3](bsc-4-sem-software-engineering-6619-2012.pdf#page=3)*
 
 > How the RMMM plan contributes as an effective strategy for Risk Analysis activities.
 
@@ -2319,12 +2319,12 @@ Asked in **10 of 15** papers · 2025, 2024, 2023, 2018, 2017, 2016, 2015, 2014, 
 **🔁 Asked 5 times:** 2025 (Sr. 4271) Q1(iv) · 2024 (Sr. 2998) Q7(b) · 2017 (Sr. 793) Q3(a) · 2016 (Sr. 5720) Q7(d) · 2012 (Sr. 6619) Q9(a)
 
 **2025 · Sr. 4271 · Q1(iv) · 3 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · compare / differentiate · PDF p. 2*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · compare / differentiate · [PDF p. 2](ug-4-sem-software-engineering-4271-2025.pdf#page=2)*
 
 > What is the difference between verification and validation?
 
 ↳ **2024 · Sr. 2998 · Q7(b) · 2.5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · short note · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · short note · [PDF p. 4](bsc-4-sem-software-engineering-2998-2024.pdf#page=4)*
 
 > Briefly explain any four of following :
 >
@@ -2333,7 +2333,7 @@ Asked in **10 of 15** papers · 2025, 2024, 2023, 2018, 2017, 2016, 2015, 2014, 
 📝 Q7 is marked (2.5×4): any four of the five parts, 2.5 marks each.
 
 ↳ **2017 · Sr. 793 · Q3(a) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7); all four parts of Q3 are answered · compare / differentiate · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7); all four parts of Q3 are answered · compare / differentiate · [PDF p. 3](bsc-4-sem-software-engineering-793-20177.pdf#page=3)*
 
 > Differentiate the followings:
 >
@@ -2342,7 +2342,7 @@ Asked in **10 of 15** papers · 2025, 2024, 2023, 2018, 2017, 2016, 2015, 2014, 
 📝 Q3 carries 10 marks for all four parts together; parts not marked separately.
 
 ↳ **2016 · Sr. 5720 · Q7(d) · 2.5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · [PDF p. 2](bsc-4-sem-software-engineering-5720-2016.pdf#page=2)*
 
 > Differentiate among the followings (Attempt any four):
 >
@@ -2351,7 +2351,7 @@ Asked in **10 of 15** papers · 2025, 2024, 2023, 2018, 2017, 2016, 2015, 2014, 
 📝 Printed 2.5x4 for Q7: attempt any four of the five parts, 2.5 marks each.
 
 ↳ **2012 · Sr. 6619 · Q9(a) · 2.5 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · compare / differentiate · PDF p. 6*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · compare / differentiate · [PDF p. 6](bsc-4-sem-software-engineering-6619-2012.pdf#page=6)*
 
 > Differentiate among the following:
 >
@@ -2360,7 +2360,7 @@ Asked in **10 of 15** papers · 2025, 2024, 2023, 2018, 2017, 2016, 2015, 2014, 
 📝 Printed (4×2.5= 10) for Q9: 2.5 marks for each part.
 
 **2025 · Sr. 1114 · Q4(b) · 7.5 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · compare / differentiate · PDF p. 4*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · compare / differentiate · [PDF p. 4](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=4)*
 
 > Differentiate between the following :
 >
@@ -2375,22 +2375,22 @@ Asked in **10 of 15** papers · 2025, 2024, 2023, 2018, 2017, 2016, 2015, 2014, 
 📝 All four pairs are Unit 6: stubs and drivers also fit se.u6.levels; white-box vs black-box fits se.u6.whitebox / se.u6.blackbox.
 
 **2023 · Sr. 4679 · Q1(vii) · 4 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=1)*
 
 > Illustrate the importance of testing. Explain why software fails after it has passed the acceptance testing?
 
 **2018 · Sr. 6513 · Q2(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · diagram · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · diagram · [PDF p. 1](bsc-4-sem-software-engineering-6513-2018.pdf#page=1)*
 
 > Explain testing strategy with the help of neat diagram.
 
 **2015 · Sr. 853 · Q1(xi) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · [PDF p. 2](bsc-4-sem-software-engineering-853-2015.pdf#page=2)*
 
 > What is verification and validation ? Explain with reference to Software testing.
 
 **2014 · Sr. 6088 · Q1(x) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · explain · [PDF p. 2](bsc-4-sem-software-engineering-6088-2014.pdf#page=2)*
 
 > What is the overall strategy for software testing ?
 
@@ -2401,17 +2401,17 @@ Asked in **13 of 15** papers · 2025, 2024, 2022, 2019, 2018, 2017, 2016, 2015, 
 **🔁 Asked 8 times:** 2025 (Sr. 4271) Q1(x) · 2024 (Sr. 2998) Q1(vi) · 2017 (Sr. 793) Q3(b) · 2016 (Sr. 5720) Q7(a) · 2015 (Sr. 853) Q7(iv) · 2015 (Sr. 2381) Q6(a) · 2014 (Sr. 6088) Q6(ii) · 2012 (Sr. 6619) Q9(c)
 
 **2025 · Sr. 4271 · Q1(x) · 3 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · compare / differentiate · PDF p. 3*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section A: compulsory · compare / differentiate · [PDF p. 3](ug-4-sem-software-engineering-4271-2025.pdf#page=3)*
 
 > Differentiate between Alpha and beta testing.
 
 ↳ **2024 · Sr. 2998 · Q1(vi) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · compare / differentiate · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section A: compulsory · compare / differentiate · [PDF p. 2](bsc-4-sem-software-engineering-2998-2024.pdf#page=2)*
 
 > *(same wording as 2025 · Sr. 4271 · Q1(x))*
 
 ↳ **2017 · Sr. 793 · Q3(b) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7); all four parts of Q3 are answered · compare / differentiate · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7); all four parts of Q3 are answered · compare / differentiate · [PDF p. 3](bsc-4-sem-software-engineering-793-20177.pdf#page=3)*
 
 > Differentiate the followings:
 >
@@ -2420,7 +2420,7 @@ Asked in **13 of 15** papers · 2025, 2024, 2022, 2019, 2018, 2017, 2016, 2015, 
 📝 Q3 carries 10 marks for all four parts together; parts not marked separately.
 
 ↳ **2016 · Sr. 5720 · Q7(a) · 2.5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · [PDF p. 2](bsc-4-sem-software-engineering-5720-2016.pdf#page=2)*
 
 > Differentiate among the followings (Attempt any four):
 >
@@ -2429,7 +2429,7 @@ Asked in **13 of 15** papers · 2025, 2024, 2022, 2019, 2018, 2017, 2016, 2015, 
 📝 Printed 2.5x4 for Q7: attempt any four of the five parts, 2.5 marks each.
 
 ↳ **2015 · Sr. 853 · Q7(iv) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · [PDF p. 4](bsc-4-sem-software-engineering-853-2015.pdf#page=4)*
 
 > Write differences between the followings (Attempt any four) :
 >
@@ -2438,7 +2438,7 @@ Asked in **13 of 15** papers · 2025, 2024, 2022, 2019, 2018, 2017, 2016, 2015, 
 📝 Q7 carries 10 marks in total for any four of the five parts; marks per part are not printed (2.5 each if equal).
 
 ↳ **2015 · Sr. 2381 · Q6(a) · marks not printed separately**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · compare / differentiate · PDF p. 4*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · compare / differentiate · [PDF p. 4](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=4)*
 
 > Differentiate between the following :
 >
@@ -2447,7 +2447,7 @@ Asked in **13 of 15** papers · 2025, 2024, 2022, 2019, 2018, 2017, 2016, 2015, 
 📝 Q6 carries 10 marks in total for all four parts; marks per part are not printed (2.5 each if equal).
 
 ↳ **2014 · Sr. 6088 · Q6(ii) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · short note · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · short note · [PDF p. 4](bsc-4-sem-software-engineering-6088-2014.pdf#page=4)*
 
 > Write a short note on :
 >
@@ -2456,7 +2456,7 @@ Asked in **13 of 15** papers · 2025, 2024, 2022, 2019, 2018, 2017, 2016, 2015, 
 📝 Q6 carries 10 marks in total for all four short notes; marks per note are not printed (2.5 each if equal).
 
 ↳ **2012 · Sr. 6619 · Q9(c) · 2.5 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · compare / differentiate · PDF p. 6*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · compare / differentiate · [PDF p. 6](bsc-4-sem-software-engineering-6619-2012.pdf#page=6)*
 
 > Differentiate among the following:
 >
@@ -2467,12 +2467,12 @@ Asked in **13 of 15** papers · 2025, 2024, 2022, 2019, 2018, 2017, 2016, 2015, 
 **🔁 Asked 2 times:** 2018 (Sr. 6513) Q1(m) · 2017 (Sr. 793) Q1(vi)
 
 **2018 · Sr. 6513 · Q1(m) · 2 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · definition · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · definition · [PDF p. 1](bsc-4-sem-software-engineering-6513-2018.pdf#page=1)*
 
 > What is Smoke testing?
 
 ↳ **2017 · Sr. 793 · Q1(vi) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · explain · [PDF p. 2](bsc-4-sem-software-engineering-793-20177.pdf#page=2)*
 
 > Explain Smoke testing?
 
@@ -2481,24 +2481,24 @@ Asked in **13 of 15** papers · 2025, 2024, 2022, 2019, 2018, 2017, 2016, 2015, 
 **🔁 Asked 2 times:** 2017 (Sr. 2797) Q1(iii) · 2015 (Sr. 2381) Q1(xi)
 
 **2017 · Sr. 2797 · Q1(iii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · definition · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · definition · [PDF p. 1](bsc-4-sem-software-engineering-2797-2017.pdf#page=1)*
 
 > What is Regression Testing ?
 
 ↳ **2015 · Sr. 2381 · Q1(xi) · 3 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · PDF p. 2*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section A: compulsory · explain · [PDF p. 2](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=2)*
 
 > Explain regression testing.
 
 **🔁 Asked 2 times:** 2017 (Sr. 2797) Q1(vii) · 2015 (Sr. 853) Q7(v)
 
 **2017 · Sr. 2797 · Q1(vii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · compare / differentiate · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Compulsory (Section A) · compare / differentiate · [PDF p. 1](bsc-4-sem-software-engineering-2797-2017.pdf#page=1)*
 
 > Differentiate between top-down and bottom-up integration testing.
 
 ↳ **2015 · Sr. 853 · Q7(v) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7; within Q7 attempt any 4 of the 5 parts · compare / differentiate · [PDF p. 4](bsc-4-sem-software-engineering-853-2015.pdf#page=4)*
 
 > Write differences between the followings (Attempt any four) :
 >
@@ -2507,29 +2507,29 @@ Asked in **13 of 15** papers · 2025, 2024, 2022, 2019, 2018, 2017, 2016, 2015, 
 📝 Q7 carries 10 marks in total for any four of the five parts; marks per part are not printed (2.5 each if equal).
 
 **2025 · Sr. 1114 · Q1(h) · 3 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section A: compulsory · explain · [PDF p. 2](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=2)*
 
 > Describe the various levels of software testing in brief.
 
 **2024 · Sr. 2998 · Q6(b) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 4*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 4](bsc-4-sem-software-engineering-2998-2024.pdf#page=4)*
 
 > What do you understand by Integration testing? Briefly describe various types of Integration testing.
 
 **2022 · Sr. 1370 · Q8(a) · 6 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · explain · PDF p. 4*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · explain · [PDF p. 4](bsc-4-sem-software-engineering-1370-2022.pdf#page=4)*
 
 > What is top down and bottom approach for integration testing? Explain the use of Stubs and Drivers in the context of Integration Testing. Illustrate with an example.
 
 📝 'bottom approach' as printed (bottom-up is meant).
 
 **2019 · Sr. 2209 · Q1(xii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Compulsory (Section A) · explain · [PDF p. 2](bsc-4-sem-software-engineering-2209-2019.pdf#page=2)*
 
 > List different types of System Testing.
 
 **2019 · Sr. 2209 · Q7(i) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total; within Q7 write any two of (i)-(iii) · short note · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total; within Q7 write any two of (i)-(iii) · short note · [PDF p. 3](bsc-4-sem-software-engineering-2209-2019.pdf#page=3)*
 
 > Write short notes on :- **(Any two)**
 >
@@ -2538,37 +2538,37 @@ Asked in **13 of 15** papers · 2025, 2024, 2022, 2019, 2018, 2017, 2016, 2015, 
 📝 Q7 carries (10) for any two of the three notes (presumably 5 each); not marked per note.
 
 **2018 · Sr. 6513 · Q1(g) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · compare / differentiate · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Compulsory (Section A) · compare / differentiate · [PDF p. 1](bsc-4-sem-software-engineering-6513-2018.pdf#page=1)*
 
 > What is the difference between an Alpha Test and a Beta Test?
 
 **2017 · Sr. 2797 · Q7(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · [PDF p. 3](bsc-4-sem-software-engineering-2797-2017.pdf#page=3)*
 
 > Explain Unit Testing. How stubs and drivers are used in Unit Testing ?
 
 **2017 · Sr. 793 · Q1(viii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · explain · [PDF p. 2](bsc-4-sem-software-engineering-793-20177.pdf#page=2)*
 
 > Explain the use of Stubs and Drivers in the context of Unit Testing.
 
 **2016 · Sr. 5720 · Q1(vii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section A: compulsory · explain · [PDF p. 1](bsc-4-sem-software-engineering-5720-2016.pdf#page=1)*
 
 > What do you understand by Smoke Testing? List the activities involved in Smoke Testing Approach.
 
 **2015 · Sr. 2381 · Q7(a) · 4 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 4*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 4](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=4)*
 
 > Define Unit Testing. Explain any three considerations of unit testing.
 
 **2012 · Sr. 6619 · Q3(a) · 4 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · [PDF p. 2](bsc-4-sem-software-engineering-6619-2012.pdf#page=2)*
 
 > What is Regression Testing? How it can be used for incremental Software development ?
 
 **2012 · Sr. 6619 · Q9(b) · 2.5 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · compare / differentiate · PDF p. 6*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · compare / differentiate · [PDF p. 6](bsc-4-sem-software-engineering-6619-2012.pdf#page=6)*
 
 > Differentiate among the following:
 >
@@ -2583,21 +2583,21 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 **🔁 Asked 3 times:** 2019 (Sr. 2209) Q3(b) · 2015 (Sr. 853) Q4(b) · 2014 (Sr. 6088) Q1(v)
 
 **2019 · Sr. 2209 · Q3(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · compare / differentiate · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · compare / differentiate · [PDF p. 2](bsc-4-sem-software-engineering-2209-2019.pdf#page=2)*
 
 > Differentiate between white box and black box testing methods.
 
 📝 Also covers white-box testing (se.u6.whitebox).
 
 ↳ **2015 · Sr. 853 · Q4(b) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 3](bsc-4-sem-software-engineering-853-2015.pdf#page=3)*
 
 > Explain white box and black box testing methods:
 
 📝 Also covers white-box testing (se.u6.whitebox).
 
 ↳ **2014 · Sr. 6088 · Q1(v) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · compare / differentiate · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section A: compulsory · compare / differentiate · [PDF p. 1](bsc-4-sem-software-engineering-6088-2014.pdf#page=1)*
 
 > What is the difference between White Box and Black Box Testing ?
 
@@ -2606,14 +2606,14 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 **🔁 Asked 2 times:** 2019 (Sr. 2209) Q6(a) · 2018 (Sr. 6513) Q3(b)
 
 **2019 · Sr. 2209 · Q6(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · explain · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · explain · [PDF p. 3](bsc-4-sem-software-engineering-2209-2019.pdf#page=3)*
 
 > What is boundary value testing? State the guidelines to create boundary value testing for test cases with two examples.
 
 📝 Same question in 2018 (Sr. No. 6513) Q3(b).
 
 ↳ **2018 · Sr. 6513 · Q3(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · [PDF p. 2](bsc-4-sem-software-engineering-6513-2018.pdf#page=2)*
 
 > *(same wording as 2019 · Sr. 2209 · Q6(a))*
 
@@ -2622,17 +2622,17 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 **🔁 Asked 2 times:** 2017 (Sr. 2797) Q6(b) · 2012 (Sr. 6619) Q6(b)
 
 **2017 · Sr. 2797 · Q6(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · explain · [PDF p. 3](bsc-4-sem-software-engineering-2797-2017.pdf#page=3)*
 
 > What is equivalence class partitioning testing ? State the guidelines to create equivalence class partitioning test cases with two examples.
 
 ↳ **2012 · Sr. 6619 · Q6(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · explain · PDF p. 4*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · explain · [PDF p. 4](bsc-4-sem-software-engineering-6619-2012.pdf#page=4)*
 
 > Define Equivalence Class Partitioning used in Software Testing. Describe the guidelines to create Equivalence Class Partitioning test cases.
 
 **2025 · Sr. 1114 · Q6(b) · 7.5 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · construct / design · PDF p. 5*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · construct / design · [PDF p. 5](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=5)*
 
 > Consider a simple program to classify a triangle. Its inputs is a triple of positive integers (say $x, y, z$) and the date type for input parameters ensures that these will be integers greater than 0 and less than or equal to 100.
 >
@@ -2645,7 +2645,7 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 📝 Printed as is: 'date type' is a misprint for 'data type'; 'Its inputs is' is also as printed.
 
 **2025 · Sr. 4271 · Q6(b) · 7 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · construct / design · PDF p. 7*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · construct / design · [PDF p. 7](ug-4-sem-software-engineering-4271-2025.pdf#page=7)*
 
 > Consider a program for computing the function $f(a,b)$ where the input variables a and b are in the range
 >
@@ -2658,7 +2658,7 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 📝 Ranges are printed as 10<=a<=25 and 5<=b<=50.
 
 **2024 · Sr. 2998 · Q5 · 10 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 3](bsc-4-sem-software-engineering-2998-2024.pdf#page=3)*
 
 > What do you understand by Black Box testing? Briefly explain any two approaches of black box testing.
 >
@@ -2673,7 +2673,7 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 📝 (2+4+4) is printed after the first paragraph and covers the whole question: presumably 2 (black box testing) + 4 (two approaches) + 4 (boundary value test cases). Ranges are printed as 5 <= a <= 15 and 15 <= b <= 30.
 
 **2023 · Sr. 4679 · Q8(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · construct / design · PDF p. 3*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · construct / design · [PDF p. 3](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=3)*
 
 > Consider a program for computing the function $f(a,b)$ where the input variables a and b are in the range
 >
@@ -2686,7 +2686,7 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 📝 Ranges are printed as 2<=a<=5 and 1<=b<=10.
 
 **2022 · Sr. 1370 · Q7(b) · 4 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · numerical · PDF p. 4*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · numerical · [PDF p. 4](bsc-4-sem-software-engineering-1370-2022.pdf#page=4)*
 
 > Consider a program for computing the function $f(x,y)$, where the input boundaries of $x$ and $y$ are given below :
 >
@@ -2699,19 +2699,19 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 📝 The bounds are printed as '1<=x<=10' and '10<=y<=20.' (the OCR misread them as strict inequalities).
 
 **2017 · Sr. 793 · Q1(v) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Compulsory (Section A) · explain · [PDF p. 2](bsc-4-sem-software-engineering-793-20177.pdf#page=2)*
 
 > Enumerate guidelines to design test cases for Boundary Value Analysis.
 
 **2016 · Sr. 5720 · Q5(a) · 4 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · explain · [PDF p. 2](bsc-4-sem-software-engineering-5720-2016.pdf#page=2)*
 
 > Explain two different approaches to test a software?
 
 📝 The two approaches are black-box and white-box testing; also covers se.u6.whitebox.
 
 **2015 · Sr. 853 · Q1(xii) · 3 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · explain · [PDF p. 2](bsc-4-sem-software-engineering-853-2015.pdf#page=2)*
 
 > What is Boundary Value Analysis (BVA) ? What are the guidelines to create BVA test cases ?
 
@@ -2720,7 +2720,7 @@ Asked in **13 of 15** papers · 2025, 2024, 2023, 2022, 2019, 2018, 2017, 2016, 
 Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 2016, 2015, 2014, 2012 · 101.5 marks offered (+1 part marked only as a group) · 16 question parts · 🆕 on a current-syllabus paper
 
 **2025 · Sr. 1114 · Q5(b) · 7.5 marks** 🆕  
-*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · numerical · PDF p. 4*
+*B.Sc. (H) CS Sem V · NEP · UPC 2342013503 · Sr. 1114 · Section B: attempt any 4 of Q2-Q7 · numerical · [PDF p. 4](bsc-5-sem-computer-science-software-engineering-1114-2025.pdf#page=4)*
 
 > Find the cyclomatic complexity of the graph given below using three different methods and find all independent paths.
 >
@@ -2729,7 +2729,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 > ![Q5(b) figure](images/bsc-5-sem-computer-science-software-engineering-1114-2025/q5-b-1.jpg)
 
 **2025 · Sr. 4271 · Q6(a) · 8 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · numerical · PDF p. 6*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · numerical · [PDF p. 6](ug-4-sem-software-engineering-4271-2025.pdf#page=6)*
 
 > For the code segment given below, draw a Control Flow graph and mark the regions. Compute the Cyclomatic Complexity from the flow graph using three different methods. Also, list the independent paths.
 >
@@ -2753,7 +2753,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 The code runs from page 6 onto page 7; indentation follows the print.
 
 **2024 · Sr. 2998 · Q6(a) · 6 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · numerical · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2998 (set H) · Section B: attempt any 4 of Q2-Q7 · numerical · [PDF p. 3](bsc-4-sem-software-engineering-2998-2024.pdf#page=3)*
 
 > Create a flow graph to find the cyclomatic complexity of the following code using three different methods, also show the number of independent paths and regions.
 >
@@ -2777,7 +2777,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 The question text is on PDF page 3 and the code on PDF page 4. The initialisation line prints 'count even' without the underscore (the variable is count_even elsewhere).
 
 **2023 · Sr. 4679 · Q2 · 10 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · numerical · PDF p. 2*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 4679 (set E) · Section B: attempt any 4 of Q2-Q8 · numerical · [PDF p. 2](bsc-4-sem-software-engineering-dsc-4679-2023.pdf#page=2)*
 
 > What is the purpose of computing cyclomatic complexity? Compute cyclomatic complexity using 3 different methods. List all the independent paths in the given graph.
 >
@@ -2786,7 +2786,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 > ![Q2 figure](images/bsc-4-sem-software-engineering-dsc-4679-2023/qpassage1-1.jpg)
 
 **2022 · Sr. 1370 · Q4 · 10 marks**  
-*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · numerical · PDF p. 2*
+*B.Sc. (H) CS Sem IV · DSC · UPC 32341402 · Sr. 1370 (set A) · Section B: attempt any 4 of 7 (Q2-Q8) · numerical · [PDF p. 2](bsc-4-sem-software-engineering-1370-2022.pdf#page=2)*
 
 > Compute the **Cyclomatic Complexity** of the given flow graph using three different methods. Identify all the regions and list all the **independent paths** of the flow graph :
 >
@@ -2811,7 +2811,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 > ![Q4 figure](images/bsc-4-sem-software-engineering-1370-2022/q4-1.jpg)
 
 **2021 · B.Sc. (H) CS Sem IV · Q5 · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · CBCS · UPC 32341402_OC · Attempt any 4 of 6 (open-book) · numerical · PDF p. 2*
+*B.Sc. (H) CS Sem IV · CBCS · UPC 32341402_OC · Attempt any 4 of 6 (open-book) · numerical · [PDF p. 2](bsc-4-sem-software-engineering-32341402-2021.pdf#page=2)*
 
 > Consider the program given below for calculating the factorial of a number. It consists of main() program and the module fact(). Draw the control flow graph of the program. Compute the Cyclomatic Complexity for both main() and fact() independently. Also compute the Cyclomatic complexity of the complete program and find all independent paths.
 >
@@ -2841,7 +2841,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 Equal marks: 75/4 = 18.75 per question (all questions carry equal marks); no marks printed. Line 3 of fact() is printed 'i=p×i;' (p=p*i is presumably meant); the flow graph is the same either way.
 
 **2019 · Sr. 2209 · Q5(a) · 6 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · numerical · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · numerical · [PDF p. 3](bsc-4-sem-software-engineering-2209-2019.pdf#page=3)*
 
 > Use the flow graph to find Cyclomatic Complexity of the following code. Also Write the independent paths and show the regions :
 >
@@ -2866,7 +2866,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 > ```
 
 **2018 · Sr. 6513 · Q5(a) · 6 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · numerical · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · numerical · [PDF p. 2](bsc-4-sem-software-engineering-6513-2018.pdf#page=2)*
 
 > Use the flow graph to find Cyclomatic Complexity of the following code. Also show the no. of independent paths and regions:
 >
@@ -2897,7 +2897,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 'return0;' as printed. The code continues onto the next printed page.
 
 **2017 · Sr. 2797 · Q5(a) · 7 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · numerical · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · numerical · [PDF p. 2](bsc-4-sem-software-engineering-2797-2017.pdf#page=2)*
 
 > Use the flow graph to find Cyclomatic Complexity of the following code. Also show the no. of independent paths and regions :
 >
@@ -2928,7 +2928,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 The '(a)' label is not printed; the RMMM part that follows is printed as (b). The code continues onto the next printed page.
 
 **2017 · Sr. 793 · Q4(a) · 7 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · numerical · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 793 (set G) · Section B: attempt any 4 of 6 (Q2-Q7) · numerical · [PDF p. 3](bsc-4-sem-software-engineering-793-20177.pdf#page=3)*
 
 > What are the various methods to compute McCabe's Cyclomatic Complexity. Compute Cyclomatic complexity of following code. Also show all independent paths and regions by providing Control Flow Graph.
 >
@@ -2946,7 +2946,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 Code printed with errors: 'intcompute- gcd' (int compute_gcd) and 'else y=y=x;' (presumably y=y-x); the flow graph is unaffected.
 
 **2016 · Sr. 5720 · Q5(b) · 6 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · numerical · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · numerical · [PDF p. 2](bsc-4-sem-software-engineering-5720-2016.pdf#page=2)*
 
 > Create a flow graph to find the cyclomatic complexity of the following code. Also show the no. of independent paths and regions:
 >
@@ -2971,7 +2971,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 As printed, the loop adds 1 to Sumeven/Sumodd (it counts even and odd elements). Same program as 2014 (6088) Q4(a), which uses esum/osum.
 
 **2015 · Sr. 853 · Q4(a) · 6 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · numerical · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section B: attempt any 4 of Q2-Q7 · numerical · [PDF p. 2](bsc-4-sem-software-engineering-853-2015.pdf#page=2)*
 
 > Create a flow graph to find the cyclomatic complexity of the following code. Also show the no. of independent paths and regions :
 >
@@ -2991,7 +2991,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 The question starts on page 2; the code and its marks are on page 3.
 
 **2015 · Sr. 2381 · Q4(a) · 6 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · numerical · PDF p. 3*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · numerical · [PDF p. 3](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=3)*
 
 > Create a flow graph to find the cyclomatic complexity of the following code. Also show all the independent paths and regions :
 >
@@ -3010,7 +3010,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 > ```
 
 **2014 · Sr. 6088 · Q4(a) · 6 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · numerical · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · numerical · [PDF p. 2](bsc-4-sem-software-engineering-6088-2014.pdf#page=2)*
 
 > Use the flow graph to find the cyclomatic complexity of the following code. Also show the no. of independent paths and regions :
 >
@@ -3035,7 +3035,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 The question starts on page 2; the code and its marks are on page 3. As printed, the loop adds 1 to esum/osum (it counts even and odd elements). Same program as 2016 (5720) Q5(b), which uses Sumeven/Sumodd.
 
 **2012 · Sr. 6619 · Q7(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · construct / design · PDF p. 4*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · construct / design · [PDF p. 4](bsc-4-sem-software-engineering-6619-2012.pdf#page=4)*
 
 > Consider the following code:
 >
@@ -3072,7 +3072,7 @@ Asked in **15 of 15** papers · 2025, 2024, 2023, 2022, 2021, 2019, 2018, 2017, 
 📝 The code runs from page 4 to page 5; parts (a) and (b) are printed on page 5. Printing errors kept as printed: no semicolon after found=false, missing '(' in mid=top+bott)/2;, '=' instead of '==' in if(a[mid]=x), capital A in A[mid], and size is never declared.
 
 **2012 · Sr. 6619 · Q7(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · numerical · PDF p. 4*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · numerical · [PDF p. 4](bsc-4-sem-software-engineering-6619-2012.pdf#page=4)*
 
 > Consider the following code:
 >
@@ -3123,28 +3123,28 @@ Asked in **10 of 15** papers · 2025, 2021, 2019, 2018, 2017, 2016, 2015, 2014, 
 **🔁 Asked 2 times:** 2016 (Sr. 5720) Q6(b) · 2015 (Sr. 2381) Q7(b)
 
 **2016 · Sr. 5720 · Q6(b) · 6 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · numerical · outside the current syllabus · PDF p. 2*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 5720 (set F) · Section B: attempt any 4 of Q2-Q7 · numerical · outside the current syllabus · [PDF p. 2](bsc-4-sem-software-engineering-5720-2016.pdf#page=2)*
 
 > Use the COCOMO II model to estimate the effort required to build software that produces 12 screens and 10 reports, and will require approximately 80 software components. Assume average complexity (screen-2, reports-5) and average developer/environment maturity as 13. Use the application composition model with object points.
 
 📝 Same question as 2015 B.Tech (2381) Q7(b).
 
 ↳ **2015 · Sr. 2381 · Q7(b) · 6 marks**  
-*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · numerical · outside the current syllabus · PDF p. 4*
+*B.Tech CS Sem IV · UPC 2341402 · Sr. 2381 (set F-4) · Section B: attempt any 4 of Q2-Q7 · numerical · outside the current syllabus · [PDF p. 4](btech-4-sem-cs-software-engineering-2381-2015.pdf#page=4)*
 
 > Use the COCOMO II model to estimate effort required to build software that produces 12 screens and 10 reports, and will require approximately 80 software components. Assume average complexity (screen-2, reports-5) and average developer/environment maturity as 13. Use the application composition model with object points.
 
 📝 Same question as 2016 (5720) Q6(b).
 
 **2025 · Sr. 4271 · Q7(a) · 8 marks** 🆕  
-*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · compare / differentiate · outside the current syllabus · PDF p. 7*
+*DSE/GE paper Sem IV · UPC 2343012010 · Sr. 4271 (set H) · Section B: attempt any 4 of Q2-Q7 · compare / differentiate · outside the current syllabus · [PDF p. 7](ug-4-sem-software-engineering-4271-2025.pdf#page=7)*
 
 > Compare the Organic, Semidetached, and Embedded modes of the Basic Constructive Cost Model(COCOMO). Also, discuss the basic equation for computing the effort and development time for a software project.
 
 📝 COCOMO is outside the current DSC-15 syllabus (its estimation topic is FP-based).
 
 **2021 · B.Sc. (H) CS Sem IV · Q3(ii) · marks not printed separately**  
-*B.Sc. (H) CS Sem IV · CBCS · UPC 32341402_OC · Attempt any 4 of 6 (open-book) · numerical · outside the current syllabus · PDF p. 1*
+*B.Sc. (H) CS Sem IV · CBCS · UPC 32341402_OC · Attempt any 4 of 6 (open-book) · numerical · outside the current syllabus · [PDF p. 1](bsc-4-sem-software-engineering-32341402-2021.pdf#page=1)*
 
 > Explain various stages of COCOMO-II Model. Consider a database application project with the following characteristics:
 >
@@ -3156,38 +3156,38 @@ Asked in **10 of 15** papers · 2025, 2021, 2019, 2018, 2017, 2016, 2015, 2014, 
 📝 Q3 as a whole carries 75/4 = 18.75 marks (all questions carry equal marks); its two unlabelled halves, 3(i) and 3(ii), are not marked separately. Second unlabelled half of Q3; the label (ii) is added here. COCOMO is outside the current syllabus.
 
 **2019 · Sr. 2209 · Q6(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · numerical · outside the current syllabus · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2209 (set IC) · Section B: printed 'attempt any five' of Q2-Q7 (6 questions); only four fit the 75-mark total · numerical · outside the current syllabus · [PDF p. 3](bsc-4-sem-software-engineering-2209-2019.pdf#page=3)*
 
 > Use the COCOMO II model to estimate the effort required to build software that produces 10 screens and 8 reports, and will require approximately 80 software components. Assume average complexity Screen-2, Reports-5, 3CGL components-10 and average/developer/environment maturity as 13. Use the application composition model with object points.
 
 📝 '3CGL' as printed (3GL is meant). Near-identical to 2018 (Sr. No. 6513) Q6(b), which has 70 components.
 
 **2018 · Sr. 6513 · Q6(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · numerical · outside the current syllabus · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 6513 (set HC) · Section B: attempt any 4 of 6 (Q2-Q7) · numerical · outside the current syllabus · [PDF p. 3](bsc-4-sem-software-engineering-6513-2018.pdf#page=3)*
 
 > Use the COCOMO II model to estimate the effort required to build software that produces 10 screens and 8 reports, and will require approximately 70 software components. Assume average complexity (Screen-2, Reports-5, 3CGL components-10) and average/developer/environment maturity as 13. Use the application composition model with object points.
 
 📝 '3CGL' as printed (3GL is meant). Near-identical to 2019 (Sr. No. 2209) Q6(b) (80 components there) and 2017 (Sr. No. 2797) Q7(b).
 
 **2017 · Sr. 2797 · Q7(b) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · numerical · outside the current syllabus · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 32341402 · Sr. 2797 (set GC-4) · Section B: attempt any 4 of 6 (Q2-Q7) · numerical · outside the current syllabus · [PDF p. 3](bsc-4-sem-software-engineering-2797-2017.pdf#page=3)*
 
 > Use the COCOMO II model to estimate the effort required to build software that produces 10 screens and 8 reports, and will require approximately 70 software components. Assume that the software has average complexity (Screen-2, Reports-5, 3GL component-10) and average/developer/environment maturity as 13. This system is Component based development so the percent of reuse (%reuse) is 50%. Use the Application Composition model with object points.
 
 📝 Same problem as 2018 (Sr. No. 6513) Q6(b), plus 50% reuse.
 
 **2015 · Sr. 853 · Q1(vi) · 2 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · definition · outside the current syllabus · PDF p. 1*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 853 (set E) · Section A: compulsory · definition · outside the current syllabus · [PDF p. 1](bsc-4-sem-software-engineering-853-2015.pdf#page=1)*
 
 > What is an ‘object point’ in the COCOMO II Model ?
 
 **2014 · Sr. 6088 · Q5(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · numerical · outside the current syllabus · PDF p. 3*
+*B.Sc. (H) CS Sem IV · UPC 234405 · Sr. 6088 (set D) · Section B: attempt any 4 of Q2-Q7 · numerical · outside the current syllabus · [PDF p. 3](bsc-4-sem-software-engineering-6088-2014.pdf#page=3)*
 
 > Using the COCOMO II Model, estimate the effort required to build the software that produce the 10 screens, 14 reports and require 45 3GL components. Assume that the complexity is difficult with weights 3,8,10 respectively and the productivity rate is high 25. The % reuse of component is zero.
 
 **2012 · Sr. 6619 · Q5(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · numerical · outside the current syllabus · PDF p. 3*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · numerical · outside the current syllabus · [PDF p. 3](bsc-4-sem-software-engineering-6619-2012.pdf#page=3)*
 
 > Using COCOMO II Model, estimate the effort required to build a software that produces 14 screens, 12 reports and will require 85 3GL components. Assume that the complexity is difficult with weights as 3,8,10 respectively and the productivity rate is 13. The software is developed using component based development process model and hence 30% of the components are reused.
 
@@ -3196,12 +3196,12 @@ Asked in **10 of 15** papers · 2025, 2021, 2019, 2018, 2017, 2016, 2015, 2014, 
 Asked in **1 of 15** papers · 2012 · 8 marks offered · 2 question parts
 
 **2012 · Sr. 6619 · Q3(b) · 3 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · outside the current syllabus · PDF p. 2*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · outside the current syllabus · [PDF p. 2](bsc-4-sem-software-engineering-6619-2012.pdf#page=2)*
 
 > How Status Reporting in Software Configuration Management plays a vital role in the success of large Software development project ? Describe in your own words.
 
 **2012 · Sr. 6619 · Q6(a) · 5 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · explain · outside the current syllabus · PDF p. 4*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · explain · outside the current syllabus · [PDF p. 4](bsc-4-sem-software-engineering-6619-2012.pdf#page=4)*
 
 > What are the steps involved in Change Control Process for Software Configuration Management?
 
@@ -3210,7 +3210,7 @@ Asked in **1 of 15** papers · 2012 · 8 marks offered · 2 question parts
 Asked in **1 of 15** papers · 2012 · 3 marks offered · 1 question part
 
 **2012 · Sr. 6619 · Q3(c) · 3 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · outside the current syllabus · PDF p. 3*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section A: compulsory (Q1-Q3) · explain · outside the current syllabus · [PDF p. 3](bsc-4-sem-software-engineering-6619-2012.pdf#page=3)*
 
 > What do you understand by the term Software Reliability ? How it is related to Software availability ? Explain.
 
@@ -3219,7 +3219,7 @@ Asked in **1 of 15** papers · 2012 · 3 marks offered · 1 question part
 Asked in **1 of 15** papers · 2012 · 7 marks offered · 1 question part
 
 **2012 · Sr. 6619 · Q4(a) · 7 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · explain · outside the current syllabus · PDF p. 3*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · explain · outside the current syllabus · [PDF p. 3](bsc-4-sem-software-engineering-6619-2012.pdf#page=3)*
 
 > Describe the Component Based Development process model in detail.
 
@@ -3228,10 +3228,10 @@ Asked in **1 of 15** papers · 2012 · 7 marks offered · 1 question part
 Asked in **1 of 15** papers · 2012 · 3 marks offered · 1 question part
 
 **2012 · Sr. 6619 · Q4(b) · 3 marks**  
-*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · explain · outside the current syllabus · PDF p. 3*
+*B.Sc. (H) CS Sem IV · Sr. 6619 (set B) · Section B: attempt any 4 of Q4-Q9 · explain · outside the current syllabus · [PDF p. 3](bsc-4-sem-software-engineering-6619-2012.pdf#page=3)*
 
 > What are the different "Organizational Paradigms" for Software Engineering teams?
 
 ---
 
-Built 2026-12-01. Source: the clghub PYQ dataset (dudelhi.com scans, PaddleOCR-VL), with every question checked against the page images. Question counts are leaf parts: 1(a), 1(b), ... each count once.
+Built 2026-12-04 with `sem 5/tracker/render_banks.py`. Source: the clghub PYQ dataset (dudelhi.com scans, PaddleOCR-VL), with every question checked against the page images. Question counts are leaf parts: 1(a), 1(b), ... each count once.

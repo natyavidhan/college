@@ -1,0 +1,52 @@
+{
+ "paper_id": "bsc-3-sem-algorithms-6591-2011",
+ "subject": "AADS",
+ "coverage": "relevant-only",
+ "year": 2011,
+ "year_note": "",
+ "sr_no": "6591",
+ "set": "B",
+ "upc": "",
+ "paper_name": "Algorithms",
+ "course": "B.Sc. (Hons.) Computer Science",
+ "semester": "III",
+ "scheme": "",
+ "admissions": "Admissions of 2001 to 2009",
+ "duration": "3 Hours",
+ "max_marks": 75,
+ "exam_type": "Regular written end-semester exam",
+ "instructions": [
+  "Write your Roll No. on the top immediately on receipt of this question paper.",
+  "Attempt all questions.",
+  "Parts of a question should be attempted together."
+ ],
+ "pattern": "Attempt all 6 questions: Q1 14, Q2 10, Q3 17, Q4 13, Q5 16, Q6 5 marks (total 75)",
+ "notes": [
+  "Relevant-only extract for AADS: this is an older Paper CS 301: Algorithms paper (different syllabus); only its AADS-relevant question is included (3(b)). The rest (LU decomposition, DP binomial coefficient, 0-1 knapsack, topological sort, Prim's algorithm, max-heap insertion, bucket sort, the worst-case linear-time SELECT algorithm, binomial heaps, red-black insertion, OS-tree augmentation, optimal BST, the potential method for a MULTIPOP stack, memoization, coin change) is left out.",
+  "The front page reads 'B.Sc. (Hons.) COMPUTER SCIENCE / III Semester, Paper - CS 301 : ALGORITHMS'; no Unique Paper Code or year is printed. 'B' printed below 'Your Roll No.' is recorded as the set.",
+  "The crop files are misnamed: q7-b-1.jpg is the figure of 2(b) (Prim), q7-a-1.jpg the DAG of 2(a) and q8-a-1.jpg the max-heap of 3(a); the paper has only 6 questions."
+ ],
+ "also_filed_as": [],
+ "questions": [
+  {
+   "label": "3(b)",
+   "q": 3,
+   "section": "",
+   "choice": "Compulsory (attempt all questions)",
+   "marks": 5,
+   "marks_printed": "(5)",
+   "marks_note": "",
+   "stem": "",
+   "text": "Prove that the worst-case running time of RANDOMIZED-QUICKSORT is $O(n^2)$.",
+   "figure": "",
+   "images": [],
+   "page": 3,
+   "unit": "U4",
+   "topic": "aads.u4.rquick",
+   "qtype": "proof",
+   "relevance": "related",
+   "note": "The worst-case proof is CLRS 7.4.1 (outside the listed section 7.3); it is the same proof as for quicksort with a fixed pivot."
+  }
+ ],
+ "file": "sem 4/DAA/PYQs/6591-2011.pdf"
+}
